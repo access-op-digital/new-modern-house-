@@ -284,6 +284,9 @@ img{max-width:100%;display:block}
 .mhnq .q-fit{margin:0;padding:10px 12px;background:#f0f0f0;font-size:13.5px;line-height:1.45}
 .mhnq .q-res img{display:block;width:200px;height:200px;object-fit:cover;background:#f0f0f0}
 .mhnq [hidden]{display:none!important}
+.mhnq .q-live{position:absolute;width:1px;height:1px;margin:-1px;padding:0;border:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.mhnq .q-pick:focus:not(:focus-visible){outline:none}
+.mhnq .q-pick:focus-visible{outline:3px solid #f36a10;outline-offset:2px}
 @container (max-width:600px){
   .mhnq .q-box{padding:16px 14px 18px;min-height:470px}
   .mhnq .q-title{font-size:19px}
@@ -298,6 +301,7 @@ img{max-width:100%;display:block}
   <p class="q-title" id="mhnq-style-title">Iconic or timeless. Express yourself.</p>
   <p class="q-sub">Find your font in 2 questions.</p>
   <div class="q-bar" aria-hidden="true"><span></span><span></span></div>
+  <p class="q-live" role="status" aria-live="polite"></p>
   <fieldset data-step="1">
     <legend><span class="q-step">Question 1 of 2</span>What style is your home?</legend>
     <div class="q-opts">
@@ -339,15 +343,19 @@ img{max-width:100%;display:block}
 (function(){
   var root=document.currentScript.closest('.mhnq'),D=JSON.parse(root.querySelector('script[type="application/json"]').textContent);
   var steps=[].slice.call(root.querySelectorAll('[data-step]')),bar=[].slice.call(root.querySelectorAll('.q-bar span')),N=D.qs.length,ans=[];
-  function go(n){steps.forEach(function(s){s.hidden=s.dataset.step!==String(n)});bar.forEach(function(b,i){b.className=(n==='r'||i<n)?'on':''});root.querySelector('.q-bar').hidden=n==='r';}
+  function go(n,user){steps.forEach(function(s){s.hidden=s.dataset.step!==String(n)});bar.forEach(function(b,i){b.className=(n==='r'||i<n)?'on':''});root.querySelector('.q-bar').hidden=n==='r';
+    if(!user)return;var s=steps.filter(function(x){return !x.hidden})[0],live=root.querySelector('.q-live'),t;
+    if(n==='r'){var p=s.querySelector('.q-pick');t='Your result: '+[].map.call(p.childNodes,function(c){return c.textContent.trim()}).filter(Boolean).join(', ');p.setAttribute('tabindex','-1');p.focus({preventScroll:true});}
+    else{t=s.querySelector('legend').textContent.replace(/^(Question \d+ of \d+)/,'$1: ');var f=s.querySelector('input:checked')||s.querySelector('input');if(f)f.focus({preventScroll:true});}
+    live.textContent='';setTimeout(function(){live.textContent=t},60);}
   function stepOf(el){return +el.closest('[data-step]').dataset.step}
   root.addEventListener('change',function(e){var t=e.target;if(t.type!=='radio')return;var k=stepOf(t)-1;ans[k]=+t.value;t.closest('fieldset').querySelector('[data-next]').disabled=false});
   root.addEventListener('input',function(e){var t=e.target;if(t.type!=='number')return;var k=stepOf(t)-1,v=Math.round(+t.value);ans[k]=v>0?v:null;t.closest('fieldset').querySelector('[data-next]').disabled=!(v>0)});
   root.addEventListener('click',function(e){var b=e.target.closest('[data-go]');if(!b)return;e.preventDefault();var g=b.dataset.go,k=stepOf(b);
-    if(g==='next')return k<N?go(k+1):result();
-    if(g==='back')return go(k-1);
+    if(g==='next')return k<N?go(k+1,true):result();
+    if(g==='back')return go(k-1,true);
     if(g==='restart'){root.querySelector('form').reset();ans=[];D.qs.forEach(function(q,i){if(q.type==='number')ans[i]=q.value});
-      [].forEach.call(root.querySelectorAll('[data-next]'),function(x){x.disabled=x.dataset.num!=='1'});go(1);}});
+      [].forEach.call(root.querySelectorAll('[data-next]'),function(x){x.disabled=x.dataset.num!=='1'});go(1,true);}});
   D.qs.forEach(function(q,i){if(q.type==='number')ans[i]=q.value});
   function pick(){
     var n=D.rows.length,score=[],ok=[],why=[],notes=[],set=null,perQ=[],i,k;
@@ -380,7 +388,7 @@ img{max-width:100%;display:block}
     f.textContent=fit.join(' ');f.hidden=!fit.length;
     var im=o.querySelector('img');im.src=r.img;im.alt=r.label+' '+D.alt;
     var b=o.querySelector('.q-btn');b.textContent=D.cta.replace('{label}',r.label).replace('{lower}',r.label.toLowerCase());b.href=r.href;
-    go('r');
+    go('r',true);
   }
   go(1);
 })();
