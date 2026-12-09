@@ -264,9 +264,15 @@ img{max-width:100%;display:block}
 .mhnq label.q-field{display:block;font-size:14px;line-height:1.35}
 .mhnq label.q-field input{display:block;width:100%;margin-top:6px;min-height:44px;padding:8px 10px;border:1px solid #b9b9b9;font:inherit;font-size:16px;color:#393838;background:#fff}
 .mhnq .q-hint{margin:6px 0 0;font-size:12.5px;color:#767676}
-.mhnq .q-nav{display:flex;align-items:center;gap:16px;margin-top:auto;padding-top:16px}
+.mhnq .q-nav{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:auto;padding-top:16px}
 .mhnq .q-btn{display:inline-block;padding:12px 24px;border:0;background:#393838;color:#fff;font:400 14px/1.2 Muli,Helvetica,Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;text-decoration:none}
 .mhnq .q-btn:hover{background:#f36a10;color:#000}
+.mhnq .q-next{margin-left:auto}
+.mhnq .q-ghost{background:#fff;color:#393838;box-shadow:inset 0 0 0 1px #393838}
+.mhnq .q-ghost:hover{background:#e4e4e4;color:#393838}
+.mhnq .q-btn:disabled,.mhnq .q-btn:disabled:hover{background:#c9c9c9;color:#fff;cursor:not-allowed}
+.mhnq .q-skip{margin-left:auto}
+.mhnq .q-skip+.q-next{margin-left:0}
 .mhnq a.q-btn,.mhnq a.q-btn:visited{color:#fff!important;text-decoration:none!important}
 .mhnq a.q-btn:hover{color:#000!important}
 .mhnq .q-link{border:0;background:none;padding:6px 0;font:inherit;font-size:14px;color:#393838;text-decoration:underline;cursor:pointer}
@@ -302,6 +308,7 @@ img{max-width:100%;display:block}
       <label class="q-opt"><input type="radio" name="mhnq-q1" value="3"><span>Up to 200 ft</span></label>
       <label class="q-opt"><input type="radio" name="mhnq-q1" value="4"><span>Up to 300 ft</span></label>
     </div>
+    <div class="q-nav"><button type="button" class="q-btn q-next" data-go="2" data-next disabled>Next</button></div>
   </fieldset>
   <fieldset data-step="2" hidden>
     <legend><span class="q-step">Question 2 of 3</span>Where will your numbers go?</legend>
@@ -311,7 +318,7 @@ img{max-width:100%;display:block}
       <label class="q-opt"><input type="radio" name="mhnq-q2" value="2"><span>Garden walls, or properties set back from the roadway</span></label>
       <label class="q-opt"><input type="radio" name="mhnq-q2" value="3"><span>Commercial addressing or monument signs</span></label>
     </div>
-    <div class="q-nav"><button type="button" class="q-link" data-go="1">Back</button></div>
+    <div class="q-nav"><button type="button" class="q-btn q-ghost" data-go="1">Back</button><button type="button" class="q-btn q-next" data-go="3" data-next disabled>Next</button></div>
   </fieldset>
   <fieldset data-step="3" hidden>
     <legend><span class="q-step">Question 3 of 3</span>How much space do you have?</legend>
@@ -320,7 +327,7 @@ img{max-width:100%;display:block}
       <label class="q-field">Width of your space (inches)<input type="number" name="w" min="1" max="200" placeholder="e.g. 30" inputmode="decimal"></label>
     </div>
     <p class="q-hint">Measure the wall, fence or monument where the numbers will sit.</p>
-    <div class="q-nav"><button type="button" class="q-btn" data-go="result">See my size</button><button type="button" class="q-link" data-go="skip">Skip</button><button type="button" class="q-link" data-go="2">Back</button></div>
+    <div class="q-nav"><button type="button" class="q-btn q-ghost" data-go="2">Back</button><button type="button" class="q-link q-skip" data-go="skip">Skip</button><button type="button" class="q-btn q-next" data-go="result">See my size</button></div>
   </fieldset>
   <div data-step="r" hidden>
     <p class="q-step">Your size</p>
@@ -342,9 +349,9 @@ img{max-width:100%;display:block}
   var root=document.currentScript.closest('.mhnq'),D=JSON.parse(root.querySelector('script[type="application/json"]').textContent);
   var steps=[].slice.call(root.querySelectorAll('[data-step]')),bar=[].slice.call(root.querySelectorAll('.q-bar span')),ans={};
   function go(n){steps.forEach(function(s){s.hidden=s.dataset.step!==String(n)});bar.forEach(function(b,i){b.className=i<Math.min(n,3)?'on':''});root.querySelector('.q-bar').hidden=n==='r';}
-  root.addEventListener('change',function(e){var t=e.target;if(t.type!=='radio')return;ans[t.name.slice(-2)]=+t.value;setTimeout(function(){go(t.name.slice(-1)==='1'?2:3)},180)});
+  root.addEventListener('change',function(e){var t=e.target;if(t.type!=='radio')return;ans[t.name.slice(-2)]=+t.value;var nx=t.closest('fieldset').querySelector('[data-next]');if(nx)nx.disabled=false});
   root.addEventListener('click',function(e){var b=e.target.closest('[data-go]');if(!b)return;e.preventDefault();var g=b.dataset.go;
-    if(g==='result'||g==='skip')return result(g==='skip');if(g==='restart'){root.querySelector('form').reset();ans={};}go(g==='restart'?1:+g)});
+    if(g==='result'||g==='skip')return result(g==='skip');if(g==='restart'){root.querySelector('form').reset();ans={};[].forEach.call(root.querySelectorAll('[data-next]'),function(x){x.disabled=true});}go(g==='restart'?1:+g)});
   function inch(x){return (Math.round(x*10)/10).toString().replace(/\.0$/,'')+'”'}
   function need(i,n){var r=D.rows[i];return n*r.h+(n-1)*r.gap}
   function result(skip){
