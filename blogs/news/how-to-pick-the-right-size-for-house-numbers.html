@@ -311,6 +311,7 @@ img{max-width:100%;display:block}
       <label class="q-opt"><input type="radio" name="mhnq-q1" value="2"><span>Up to 150 ft</span></label>
       <label class="q-opt"><input type="radio" name="mhnq-q1" value="3"><span>Up to 200 ft</span></label>
       <label class="q-opt"><input type="radio" name="mhnq-q1" value="4"><span>Up to 300 ft</span></label>
+      <label class="q-opt"><input type="radio" name="mhnq-q1" value="-1"><span>Not sure yet</span></label>
     </div>
     <div class="q-nav"><button type="button" class="q-btn q-next" data-go="2" data-next disabled>Next</button></div>
   </fieldset>
@@ -321,6 +322,7 @@ img{max-width:100%;display:block}
       <label class="q-opt"><input type="radio" name="mhnq-q2" value="1"><span>Walls, fences, over garages or curbside monuments</span></label>
       <label class="q-opt"><input type="radio" name="mhnq-q2" value="2"><span>Garden walls, or properties set back from the roadway</span></label>
       <label class="q-opt"><input type="radio" name="mhnq-q2" value="3"><span>Commercial addressing or monument signs</span></label>
+      <label class="q-opt"><input type="radio" name="mhnq-q2" value="-1"><span>Not sure yet</span></label>
     </div>
     <div class="q-nav"><button type="button" class="q-btn q-ghost" data-go="1">Back</button><button type="button" class="q-btn q-next" data-go="3" data-next disabled>Next</button></div>
   </fieldset>
@@ -363,8 +365,14 @@ img{max-width:100%;display:block}
   function inch(x){return (Math.round(x*10)/10).toString().replace(/\.0$/,'')+'”'}
   function need(i,n){var r=D.rows[i];return n*r.h+(n-1)*r.gap}
   function result(skip){
-    var i=Math.max(ans.q1||0,ans.q2||0),want=i,n=+root.querySelector('[name=n]').value||0,w=+root.querySelector('[name=w]').value||0,fit='';
-    if(!skip&&n>0&&w>0){
+    var known=[ans.q1,ans.q2].filter(function(x){return x!=null&&x>=0}),i=known.length?Math.max.apply(null,known):-1,want=i,n=+root.querySelector('[name=n]').value||0,w=+root.querySelector('[name=w]').value||0,fit='',spaceOnly=i<0;
+    if(spaceOnly){
+      if(!skip&&n>0&&w>0){var s=D.rows.length-1;while(s>0&&need(s,n)>w)s--;i=s;
+        fit=need(s,n)<=w?'Fits your space: '+n+' characters at '+D.rows[s].h+' inch need about '+inch(need(s,n))+' of your '+inch(w)+'. This is the largest size that fits.':n+' characters need more than '+inch(w)+' even at 4 inch. Consider Vertical Installation. '+D.vertical;}
+      else{i=1}
+      want=i;
+    }
+    else if(!skip&&n>0&&w>0){
       if(need(i,n)<=w){fit='Fits your space: '+n+' characters at '+D.rows[i].h+' inch need about '+inch(need(i,n))+' of your '+inch(w)+'.';}
       else{var j=i;while(j>0&&need(j,n)>w)j--;
         if(need(j,n)<=w){fit=D.rows[i].h+' inch needs about '+inch(need(i,n))+' for '+n+' characters, more than your '+inch(w)+'. '+D.rows[j].h+' inch fits (about '+inch(need(j,n))+'). To keep '+D.rows[i].h+' inch, consider Vertical Installation. '+D.vertical;i=j;}
@@ -372,7 +380,7 @@ img{max-width:100%;display:block}
     }
     var r=D.rows[i],o=root.querySelector('[data-step=r]');
     o.querySelector('.q-pick').innerHTML=r.label+(r.tag?' <em>'+r.tag+'</em>':'');
-    o.querySelector('.q-why').textContent=i<want?'Sized down to fit your space.':'Based on '+(ans.q1>=ans.q2?'your viewing distance.':'where your numbers will go.');
+    o.querySelector('.q-why').textContent=spaceOnly?(w>0&&n>0&&!skip?(/^Fits/.test(fit)?'Sized to fit your space.':'Your space is narrower than these characters need side by side.'):'Not sure of the distance or the space? This is our most popular size.'):i<want?'Sized down to fit your space.':'Based on '+(ans.q1>=ans.q2?'your viewing distance.':'where your numbers will go.');
     o.querySelector('.q-text').textContent=r.text;
     var f=o.querySelector('.q-fit');f.textContent=fit;f.hidden=!fit;
     var im=o.querySelector('img');im.src=r.img;im.alt=r.label+' house numbers';

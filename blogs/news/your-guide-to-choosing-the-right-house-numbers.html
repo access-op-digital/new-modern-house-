@@ -306,7 +306,7 @@ img{max-width:100%;display:block}
       <label class="q-opt"><input type="radio" name="mhnq-vs-q1" value="0"><span>Plenty of room</span></label>
       <label class="q-opt"><input type="radio" name="mhnq-vs-q1" value="1"><span>Tight on space</span></label>
     </div>
-    <div class="q-nav"><button type="button" class="q-btn q-next" data-go="next" data-next disabled>Next</button></div>
+    <div class="q-nav"><button type="button" class="q-btn q-next" data-go="next" data-next disabled data-label="Next">Next</button></div>
   </fieldset>
   <fieldset data-step="2" hidden>
     <legend><span class="q-step">Question 2 of 2</span>Which look do you want?</legend>
@@ -314,7 +314,7 @@ img{max-width:100%;display:block}
       <label class="q-opt"><input type="radio" name="mhnq-vs-q2" value="0"><span>Separate numbers that float off the wall</span></label>
       <label class="q-opt"><input type="radio" name="mhnq-vs-q2" value="1"><span>One sign with a shape</span></label>
     </div>
-    <div class="q-nav"><button type="button" class="q-btn q-ghost" data-go="back">Back</button><button type="button" class="q-btn q-next" data-go="next" data-next disabled>See my result</button></div>
+    <div class="q-nav"><button type="button" class="q-btn q-ghost" data-go="back">Back</button><button type="button" class="q-btn q-next" data-go="next" data-next disabled data-label="See my result">See my result</button></div>
   </fieldset>
   <div data-step="r" hidden>
     <p class="q-step">Your result</p>
@@ -330,7 +330,7 @@ img{max-width:100%;display:block}
     <div class="q-nav"><a class="q-btn" href="https://www.modernhousenumbers.com/products/house-numbers-letters">See more</a><button type="button" class="q-link q-restart" data-go="restart">Start over</button></div>
   </div>
 </form>
-<script type="application/json">{"rows": [{"label": "House Numbers", "tag": "", "text": "Architect-designed signage crafted from solid, recycled aluminum. Every order arrives with concealed mounting hardware for a floating effect. If you’re tight on space, consider a personalized plaque.", "img": "https://cms.modernhousenumbers.com/assets/guide_nl_size_6_2.jpg", "href": "https://www.modernhousenumbers.com/products/house-numbers-letters"}, {"label": "Plaques", "tag": "", "text": "Precision stencil-cut characters from solid recycled aluminum. Choose from circle, square, or rectangular plaques in varying sizes, three modern fonts and five finishes.", "img": "https://cms.modernhousenumbers.com/assets/guide_plaque_shape_rect-5-16_2.jpg", "href": "https://www.modernhousenumbers.com/products/plaque"}], "qs": [{"type": "radio", "opts": [{"t": "Plenty of room", "s": {"0": 1}}, {"t": "Tight on space", "s": {"1": 2}}]}, {"type": "radio", "opts": [{"t": "Separate numbers that float off the wall", "s": {"0": 2}}, {"t": "One sign with a shape", "s": {"1": 2}}]}], "prefer": [0], "order": null, "also": false, "alsoPop": false, "pop": null, "alsoFrom": null, "cta": "See {lower}", "alt": "house numbers", "sets": null}</script>
+<script type="application/json">{"rows": [{"label": "House Numbers", "tag": "", "text": "Architect-designed signage crafted from solid, recycled aluminum. Every order arrives with concealed mounting hardware for a floating effect. If you’re tight on space, consider a personalized plaque.", "img": "https://cms.modernhousenumbers.com/assets/guide_nl_size_6_2.jpg", "href": "https://www.modernhousenumbers.com/products/house-numbers-letters", "alt": "House numbers"}, {"label": "Plaques", "tag": "", "text": "Precision stencil-cut characters from solid recycled aluminum. Choose from circle, square, or rectangular plaques in varying sizes, three modern fonts and five finishes.", "img": "https://cms.modernhousenumbers.com/assets/guide_plaque_shape_rect-5-16_2.jpg", "href": "https://www.modernhousenumbers.com/products/plaque", "alt": "Plaques"}], "qs": [{"type": "radio", "opts": [{"t": "Plenty of room", "s": {"0": 1}}, {"t": "Tight on space", "s": {"1": 2}}]}, {"type": "radio", "opts": [{"t": "Separate numbers that float off the wall", "s": {"0": 2}}, {"t": "One sign with a shape", "s": {"1": 2}}]}], "prefer": [0], "order": null, "also": false, "alsoPop": false, "pop": null, "alsoFrom": null, "filterOrder": null, "cta": "See {lower}", "alt": "house numbers", "sets": null}</script>
 <script>
 (function(){
   var root=document.currentScript.closest('.mhnq'),D=JSON.parse(root.querySelector('script[type="application/json"]').textContent);
@@ -341,31 +341,44 @@ img{max-width:100%;display:block}
     else{t=s.querySelector('legend').textContent.replace(/^(Question \d+ of \d+)/,'$1: ');var f=s.querySelector('input:checked')||s.querySelector('input');if(f)f.focus({preventScroll:true});}
     live.textContent='';setTimeout(function(){live.textContent=t},60);}
   function stepOf(el){return +el.closest('[data-step]').dataset.step}
-  root.addEventListener('change',function(e){var t=e.target;if(t.type!=='radio')return;var k=stepOf(t)-1;ans[k]=+t.value;t.closest('fieldset').querySelector('[data-next]').disabled=false});
-  root.addEventListener('input',function(e){var t=e.target;if(t.type!=='number')return;var k=stepOf(t)-1,v=Math.round(+t.value);ans[k]=v>0?v:null;t.closest('fieldset').querySelector('[data-next]').disabled=!(v>0)});
+  function shown(k){var w=D.qs[k].when;return !w||(ans[w[0]]!=null&&w[1].indexOf(ans[w[0]])>=0)}
+  function nextFrom(k){for(var j=k+1;j<=N;j++)if(shown(j-1))return j;return 0}
+  function prevFrom(k){for(var j=k-1;j>=1;j--)if(shown(j-1))return j;return 1}
+  function label(k){var b=root.querySelector('[data-step="'+k+'"] [data-next]');if(b)b.textContent=nextFrom(k)?'Next':'See my result'}
+  root.addEventListener('change',function(e){var t=e.target;if(t.type!=='radio')return;var k=stepOf(t)-1;ans[k]=+t.value;t.closest('fieldset').querySelector('[data-next]').disabled=false;label(k+1)});
+  root.addEventListener('input',function(e){var t=e.target;if(t.type!=='number')return;var k=stepOf(t)-1;
+    if(t.dataset.dim){var f=t.closest('fieldset'),w=+f.querySelector('[data-dim=w]').value||0,h=+f.querySelector('[data-dim=h]').value||0;ans[k]=(w>0||h>0)?{w:w,h:h}:null;return}
+    var v=Math.round(+t.value);ans[k]=v>0?v:null;t.closest('fieldset').querySelector('[data-next]').disabled=!(v>0)});
   root.addEventListener('click',function(e){var b=e.target.closest('[data-go]');if(!b)return;e.preventDefault();var g=b.dataset.go,k=stepOf(b);
-    if(g==='next')return k<N?go(k+1,true):result();
-    if(g==='back')return go(k-1,true);
+    if(g==='next'){var nx=nextFrom(k);return nx?go(nx,true):result()}
+    if(g==='back')return go(prevFrom(k),true);
     if(g==='restart'){root.querySelector('form').reset();ans=[];D.qs.forEach(function(q,i){if(q.type==='number')ans[i]=q.value});
-      [].forEach.call(root.querySelectorAll('[data-next]'),function(x){x.disabled=x.dataset.num!=='1'});go(1,true);}});
+      [].forEach.call(root.querySelectorAll('[data-next]'),function(x){x.disabled=x.dataset.num!=='1'});[].forEach.call(root.querySelectorAll('[data-label]'),function(x){x.textContent=x.dataset.label});go(1,true);}});
   D.qs.forEach(function(q,i){if(q.type==='number')ans[i]=q.value});
   function pick(){
     var n=D.rows.length,score=[],ok=[],why=[],notes=[],set=null,perQ=[],i,k;
     for(i=0;i<n;i++){score[i]=0;ok[i]=true}
     function filt(allowed,soft,msg){var next=ok.map(function(v,j){return v&&allowed(j)});if(next.some(Boolean)){ok=next}else if(msg){notes.push(msg)}}
-    D.qs.forEach(function(q,k){var a=ans[k];if(a==null)return;
-      if(q.type==='number'){why.push(a+' characters');if(ok.some(function(v,j){return v&&a<=q.limits[j]}))filt(function(j){return a<=q.limits[j]});else{notes.push(q.over.replace('{n}',a));ok=ok.map(function(v,j){return q.over_pick.indexOf(j)>=0})}return}
+    var inch=function(x){return (Math.round(x*10)/10)+'\u201d'};
+    D.qs.forEach(function(q,k){var a=ans[k];if(a==null||!shown(k))return;
+      if(q.type==='number'){why.push(a+' characters');return}
+      if(q.type==='space'){why.push((a.w?inch(a.w):'any width')+' x '+(a.h?inch(a.h):'any height')+' space');return}
       var o=q.opts[a];why.push(o.why||o.t);
       perQ[k]={};if(o.s)for(var j in o.s){score[j]+=o.s[j];perQ[k][j]=o.s[j]}
       if(o.set!=null)set=o.set;
-      if(o.f)filt(function(j){return o.f.indexOf(j)>=0},q.soft,q.soft?'No '+o.t.toLowerCase()+' fits those answers, so here is the closest match.':'');
+    });
+    (D.filterOrder||D.qs.map(function(q,k){return k})).forEach(function(k){var q=D.qs[k],a=ans[k];if(a==null||!shown(k))return;
+      if(q.type==='number'){if(ok.some(function(v,j){return v&&a<=q.limits[j]}))filt(function(j){return a<=q.limits[j]});else{notes.push(q.over.replace('{n}',a));ok=ok.map(function(v,j){return q.over_pick.indexOf(j)>=0})}return}
+      if(q.type==='space'){var fits=function(j){return (!a.w||q.dims[j][0]<=a.w)&&(!a.h||q.dims[j][1]<=a.h)};
+        if(ok.some(function(v,j){return v&&fits(j)}))filt(fits);else notes.push('No plaque that suits your other answers fits a '+(a.w?inch(a.w):'')+(a.w&&a.h?' x ':'')+(a.h?inch(a.h):'')+' space, so here is the closest match.');return}
+      var o=q.opts[a];if(o.f)filt(function(j){return o.f.indexOf(j)>=0},q.soft,q.soft?'No '+o.t.toLowerCase()+' fits those answers, so here is the closest match.':'');
     });
     var order=D.order||D.rows.map(function(r,j){return j}),rank=function(j){var p=D.prefer.indexOf(j);return p>=0?p-100:order.indexOf(j)};
     var cands=order.filter(function(j){return ok[j]}).sort(function(a,b){return score[b]-score[a]||rank(a)-rank(b)});
     var best=cands[0],also=null;
     if(D.alsoFrom!=null&&perQ[D.alsoFrom]){var q2=perQ[D.alsoFrom],o2=cands.filter(function(j){return j!==best&&q2[j]>0}).sort(function(a,b){return q2[b]-q2[a]||rank(a)-rank(b)});if(o2.length&&!(q2[best]>=q2[o2[0]]))also=o2[0]}
     if(also==null&&D.also&&cands.length>1&&score[cands[1]]>0)also=cands[1];
-    if(D.alsoPop&&cands.indexOf(D.pop)>0)also=D.pop;
+    if(D.alsoPop&&!notes.length&&cands.indexOf(D.pop)>0)also=D.pop;
     return {best:best,also:also,why:why,notes:notes,set:set};
   }
   function result(){
@@ -378,7 +391,7 @@ img{max-width:100%;display:block}
     if(p.also!=null){var a=D.rows[p.also];fit.push('Also a good match: '+a.label+(a.tag?' ('+a.tag+')':'')+'.')}
     if(p.set!=null&&D.sets){var s=D.sets[p.set];fit.push(s.label+(s.tag?' ('+s.tag+')':'')+': '+s.text)}
     f.textContent=fit.join(' ');f.hidden=!fit.length;
-    var im=o.querySelector('img');im.src=r.img;im.alt=r.label+' '+D.alt;
+    var im=o.querySelector('img');im.src=r.img;im.alt=r.alt||(r.label+' '+D.alt);
     var b=o.querySelector('.q-btn');b.textContent=D.cta.replace('{label}',r.label).replace('{lower}',r.label.toLowerCase());b.href=r.href;
     go('r',true);
   }
