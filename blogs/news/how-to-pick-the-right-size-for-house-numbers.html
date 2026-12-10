@@ -304,7 +304,7 @@ img{max-width:100%;display:block}
   <div class="q-bar" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
   <p class="q-live" role="status" aria-live="polite"></p>
   <fieldset data-step="1">
-    <legend><span class="q-step">Question 1</span>How do you want to choose your size?</legend>
+    <legend><span class="q-step">Question 1 of 4</span>How do you want to choose your size?</legend>
     <div class="q-opts">
       <label class="q-opt"><input type="radio" name="mhnq-qm" value="0"><span>By viewing distance</span></label>
       <label class="q-opt"><input type="radio" name="mhnq-qm" value="1"><span>By space available</span></label>
@@ -365,7 +365,7 @@ img{max-width:100%;display:block}
   function go(n,user){n=String(n);var P=path(),pos=P.indexOf(n);
     steps.forEach(function(s){s.hidden=s.dataset.step!==n});
     bar.forEach(function(b,i){b.hidden=i>=P.length;b.className=(n==='r'||i<=pos)?'on':''});root.querySelector('.q-bar').style.gridTemplateColumns='repeat('+P.length+',1fr)';root.querySelector('.q-bar').hidden=n==='r';
-    if(n!=='r'){var cur=steps.filter(function(x){return !x.hidden})[0];cur.querySelector('.q-step').textContent=n==='1'?'Question 1':'Question '+(pos+1)+' of '+P.length;
+    if(n!=='r'){var cur=steps.filter(function(x){return !x.hidden})[0];cur.querySelector('.q-step').textContent='Question '+(pos+1)+' of '+P.length;
       if(n==='4'){var sp=ans.qm===1;root.querySelector('.q-skip').hidden=sp;root.querySelector('[data-step="4"] .q-hint').textContent=sp?D.hintSpace:D.hintDistance;check4()}}
     if(!user)return;var s=steps.filter(function(x){return !x.hidden})[0],live=root.querySelector('.q-live'),t;
     if(n==='r'){var p=s.querySelector('.q-pick');t='Your result: '+[].map.call(p.childNodes,function(c){return c.textContent.trim()}).filter(Boolean).join(', ');p.setAttribute('tabindex','-1');p.focus({preventScroll:true});}
@@ -373,7 +373,7 @@ img{max-width:100%;display:block}
     live.textContent='';setTimeout(function(){live.textContent=t},60);}
   function vals(){return {n:+root.querySelector('[name=n]').value||0,w:+root.querySelector('[name=w]').value||0}}
   function check4(){var v=vals(),b=root.querySelector('[data-go=result]');b.disabled=ans.qm===1&&!(v.n>0&&v.w>0)}
-  root.addEventListener('change',function(e){var t=e.target;if(t.type!=='radio')return;ans[t.name.split('-').pop()]=+t.value;var nx=t.closest('fieldset').querySelector('[data-next]');if(nx)nx.disabled=false});
+  root.addEventListener('change',function(e){var t=e.target;if(t.type!=='radio')return;var key=t.name.split('-').pop();ans[key]=+t.value;var nx=t.closest('fieldset').querySelector('[data-next]');if(nx)nx.disabled=false;if(key==='qm')go('1')});
   root.addEventListener('input',function(e){if(e.target.type==='number')check4()});
   root.addEventListener('click',function(e){var b=e.target.closest('[data-go]');if(!b)return;e.preventDefault();var g=b.dataset.go,P=path(),here=b.closest('[data-step]').dataset.step,pos=P.indexOf(here);
     if(g==='result'||g==='skip')return result(g==='skip');
