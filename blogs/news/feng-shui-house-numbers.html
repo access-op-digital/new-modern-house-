@@ -220,7 +220,7 @@ img{max-width:100%;display:block}
     </div>
     <div class="shopifycontent blog" itemprop="articleBody">
 <div style="background: #393838; color: #ffffff; text-align: center; padding: 44px 9%; margin: 0 0 2em;">
-<p style="margin: 0; line-height: 1.8;">Feng shui house numbers are street and unit numbers read for the energy each digit is believed to bring to a home. Adding the digits until one number from 1 to 9 remains gives the feng shui house number, so 132 becomes 6. Numbers 0, 1, 2, 3, 6, 8, and 9 are considered lucky, while 4, 5, and 7 are considered unlucky. Number 8 is linked to wealth, and number 4 is associated with the Chinese word for death.</p>
+<p style="margin: 0; line-height: 1.8;">Feng shui house numbers are street and unit numbers read for the energy each digit is believed to bring to a home. Adding the digits until one number from 1 to 9 remains gives the feng shui house number, so 132 becomes 6. Numbers 6, 8, and 9 are considered the luckiest, and 1, 2, and 3 are generally lucky. Number 4 is often considered unlucky because the Chinese word for four sounds similar to the word for death, while 5 and 7 are mixed, with some traditions considering both unlucky.</p>
 </div>
 <p><span style="font-weight: 400;">Feng shui, also known as Chinese geomancy, is a <span>traditional practice which claims to use energy forces to harmonize individuals with their surroundings.</span> This practice emphasizes how one's life is impacted by how elements are placed and oriented within a space. While feng shui practices are most commonly applied to furniture layouts and interior design, the meaning of feng shui as it applies to house numbers is often overlooked. </span></p>
 <p><span style="font-weight: 400;">Let’s delve into the intriguing world of feng shui and discover how house numbers might impact your home’s energy!</span></p>
@@ -247,6 +247,7 @@ img{max-width:100%;display:block}
 .mhnfs .c-steps{margin:0 0 12px;padding:10px 12px;background:#f0f0f0;font-size:15px;line-height:1.6}
 .mhnfs .c-steps span{display:block}
 .mhnfs .c-note{margin:0 0 12px;font-size:14px;line-height:1.5;color:#555}
+.mhnfs .c-disc{margin:18px 0 0;padding-top:14px;border-top:1px solid #dcdcdc;font-size:13px;line-height:1.55;color:#555}
 .mhnfs .c-act{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;margin:4px 0 0}
 @container (max-width:480px){
 .mhnfs .c-box{padding:18px 16px}
@@ -258,10 +259,10 @@ img{max-width:100%;display:block}
 </style>
 <form class="c-box" novalidate>
 <p class="c-title">Feng Shui House Number Calculator</p>
-<p class="c-sub">Enter the house number, and add the unit number for an apartment or condo.</p>
+<p class="c-sub">Enter the house number. For an apartment or condo, add the unit number.</p>
 <div class="c-row">
-<label>House number<input type="text" name="house" maxlength="24" autocomplete="off" placeholder="1845"></label>
-<label>Unit (optional)<input type="text" name="unit" maxlength="16" autocomplete="off" placeholder="36C"></label>
+<label>House number<input type="text" name="house" maxlength="24" autocomplete="off" placeholder="132"></label>
+<label>Unit (optional)<input type="text" name="unit" maxlength="16" autocomplete="off" placeholder="14B"></label>
 <button class="c-btn" type="submit">Calculate</button>
 </div>
 <p class="c-err" role="alert" hidden></p>
@@ -275,39 +276,42 @@ img{max-width:100%;display:block}
 <p class="c-act"><a class="c-btn" href="https://www.modernhousenumbers.com/products/house-numbers-letters">Shop house numbers</a></p>
 </div>
 </div>
+<p class="c-disc"><strong>Disclaimer:</strong> Feng shui and numerology readings are traditional beliefs, not scientific facts, and meanings vary between traditions. Adding digits to one number comes from numerology and is often paired with feng shui. Results are for general interest only, not financial, health, or property advice.</p>
 </form>
 <script>
 (function(){
 /*core*/
-var M={1:["New beginnings, independence","Lucky"],2:["Partnership, harmony","Lucky: good things come in pairs"],3:["Creativity, growth","Lucky: sounds similar to \"life\""],4:["Stability","Unlucky: associated with the Chinese word for death"],5:["Adventure, change","Unlucky: linked with fast-moving change"],6:["Calmness, family care","Lucky: linked with good fortune"],7:["Solitude, contemplation","Unlucky: linked with solitude and secrecy"],8:["Wealth, abundance","Lucky: one of the luckiest numbers"],9:["Accomplishment, completion","Lucky: linked with positive change"]};
-function list(a){return a.length<2?a.join(""):a.slice(0,-1).join(", ")+(a.length>2?",":"")+" and "+a[a.length-1];}
+var M={1:["New beginnings, independence","Generally lucky: linked with fresh starts and leadership"],2:["Partnership, harmony","Generally lucky: linked with balance and good things in pairs"],3:["Creativity, growth","Generally lucky: sounds similar to the Chinese word for \"life\""],4:["Stability, structure","Often considered unlucky: sounds similar to the Chinese word for \"death\""],5:["Change, adventure","Mixed: linked with movement, and considered unlucky by some traditions"],6:["Calmness, family care","Lucky: linked with harmony and good fortune"],7:["Reflection, solitude","Mixed: linked with quiet contemplation, and considered unlucky by some traditions"],8:["Wealth, abundance","Lucky: widely considered one of the luckiest numbers"],9:["Accomplishment, completion","Lucky: linked with longevity and positive change"]};
+function clean(s){return String(s||"").replace(/[#.,]/g," ").trim();}
+function add(text){
+var show=[],total=0,totals=[],steps=[];
+text.split("").forEach(function(c){var v=/\d/.test(c)?+c:(c.charCodeAt(0)-65)%9+1;total+=v;show.push(/\d/.test(c)?c:v+" ("+c+")");});
+totals.push(total);
+if(show.length>1)steps.push(show.join(" + ")+" = "+total);
+while(total>9){var d=String(total).split("");total=d.reduce(function(a,b){return a+ +b;},0);steps.push(d.join(" + ")+" = "+total);totals.push(total);}
+return {number:total,steps:steps,totals:totals};
+}
 function calc(house,unit){
-var words=String(house||"").replace(/[#.,]/g," ").trim().split(/\s+/),token="",i;
+var words=clean(house).split(/\s+/),token="",i,notes=[];
 for(i=0;i<words.length;i++){if(/\d/.test(words[i])){token=words[i];break;}}
-if(!token)return {error:"Enter a house number with at least one digit, such as 1845."};
 var skipped=words.length>1;
 token=token.replace(/[A-Za-z]{2,}/g,function(){skipped=true;return "";});
-var u=String(unit||"").replace(/[#.,]/g," ").trim().replace(/^(?:apartment|apt|unit|suite|ste|number|no)(?=[\s\d-]|$)/i,"");
-var raw=(token+u).toUpperCase().replace(/[^0-9A-Z]/g,"").split(""),vals=[],show=[],digits=[];
-raw.forEach(function(c){
-if(/\d/.test(c)){vals.push(+c);show.push(c);digits.push(+c);}
-else{var v=c.charCodeAt(0)-64;vals.push(v);show.push(v+" ("+c+")");}
-});
-var total=vals.reduce(function(a,b){return a+b;},0);
-if(!total)return {error:"Enter a house number with at least one digit from 1 to 9."};
-var steps=[];
-if(vals.length>1)steps.push(show.join(" + ")+" = "+total);
-while(total>9){var d=String(total).split("");total=d.reduce(function(a,b){return a+ +b;},0);steps.push(d.join(" + ")+" = "+total);}
-if(!steps.length)steps.push("House number "+total+" is already one digit.");
-var notes=[];
-if(skipped)notes.push("Only "+token.toUpperCase().replace(/[^0-9A-Z\/-]/g,"")+" was counted from the house number box.");
-var seen=digits.filter(function(x,k){return digits.indexOf(x)===k;}).sort();
-if(digits.length>1){
-var bad=seen.filter(function(x){return x===4||x===5||x===7;}),good=seen.filter(function(x){return bad.indexOf(x)<0;});
-var say=function(a,w){return a.length?list(a)+(a.length>1?" are ":" is ")+w:"";};
-notes.push("Digit by digit, "+[say(good,"lucky"),say(bad,"unlucky")].filter(Boolean).join(", and ")+".");
+var pack=function(s){return s.toUpperCase().replace(/[^0-9A-Z]/g,"");};
+var h=pack(token),u=pack(clean(unit).replace(/^(?:apartment|apt|unit|suite|ste|number|no)(?=[\s\d-]|$)/i,""));
+if(!h&&!u)return {error:"Enter a house number with at least one digit, such as 132."};
+var main=u||h,r=add(main);
+if(!r.number)return {error:"Enter a "+(u?"unit":"house")+" number with at least one digit from 1 to 9."};
+if(!r.steps.length)r.steps.push((u?"Unit ":"House number ")+main+" is already one digit.");
+if(u){
+var both=h?add(h+u):null;
+notes.push("Result for unit "+u+", since an apartment or condo is usually read by the unit number."+(both?" Street and unit together: "+both.steps.join(", then ")+".":""));
 }
-return {number:total,meaning:M[total][0],reading:M[total][1],steps:steps,note:notes.join(" ")};
+if(h&&skipped)notes.push("Only "+token.toUpperCase().replace(/[^0-9A-Z\/-]/g,"")+" was counted from the house number box.");
+var rep=main.match(/([1-9])\1+/);
+if(rep)notes.push("Some practitioners also read repeated digits such as "+rep[0]+" individually, with "+rep[1]+" linked to "+M[rep[1]][0].toLowerCase().replace(", "," and ")+".");
+var master=r.totals.concat(/^(11|22|33)$/.test(main)?[+main]:[]).filter(function(x){return x===11||x===22||x===33;})[0];
+if(master)notes.push("Some numerology guides keep "+master+" as a master number instead of reducing "+master+" to "+r.number+".");
+return {number:r.number,meaning:M[r.number][0],reading:M[r.number][1],steps:r.steps,note:notes.join(" ")};
 }
 /*end core*/
 var root=document.getElementById("house-number-calculator");if(!root)return;
