@@ -2,8 +2,8 @@
 <!--
   REVIEW DRAFT on a copy of the Modern House Numbers blog post
   Static replica of https://www.modernhousenumbers.com/blogs/news/feng-shui-house-numbers
-  Article copy, author box and related posts: live post, copied 2026-12-18. Everything above "Good house numbers for luck" is the new draft.
-  Draft block: mhn-font-picker project, build/fengshui_snippet.html; change it there and run build/build_fengshui.py.
+  Article copy, author box and related posts: live post, copied 2026-12-18, unchanged. Added: the box under the H1 and the calculator after the intro.
+  Added blocks: mhn-font-picker project, build/fengshui_box.html and fengshui_calculator.html; change them there and run build/build_fengshui.py.
 -->
 <html lang="en">
 <head>
@@ -220,15 +220,11 @@ img{max-width:100%;display:block}
     </div>
     <div class="shopifycontent blog" itemprop="articleBody">
 <div style="background: #393838; color: #ffffff; text-align: center; padding: 44px 9%; margin: 0 0 2em;">
-<p style="margin: 0 0 18px; line-height: 1.8;">Feng shui connects every house number with the energy a home is believed to attract. Adding the digits until one number from 1 to 9 remains gives the house number meaning, such as 6 for family or 8 for wealth. Chinese sound symbolism adds a lucky or unlucky reading: 8 is the luckiest number, while 4, 5, and 7 are considered unlucky. A clean, visible, and well-lit entrance is believed to support every house number.</p>
+<p style="margin: 0 0 18px; line-height: 1.8;">Feng shui house numbers are street and unit numbers read for the energy each digit is believed to bring to a home. Adding the digits until one number from 1 to 9 remains gives the feng shui house number, so 132 becomes 6. Numbers 0, 1, 2, 3, 6, 8, and 9 are considered lucky, while 4, 5, and 7 are considered unlucky. Number 8 is linked to wealth, and number 4 is associated with the Chinese word for death.</p>
 <p style="margin: 0;"><a href="#house-number-calculator" style="color: #ffffff;">Calculate a house number</a></p>
 </div>
-
-<h2><b>What Are Feng Shui House Numbers?</b></h2>
-<p>Feng shui house numbers are street and unit numbers read for the energy each digit is believed to bring to a home. <b>Two readings apply: numerology, which adds the digits down to one number from 1 to 9, and Chinese sound symbolism, which judges a number by the words the number sounds like.</b> Number 8 shows both readings. Numerology links 8 to wealth, and the Chinese word for 8 sounds similar to the word for fortune. The location, layout, and entrance direction of a home also play a key role in classical feng shui.</p>
-
-<h2><b>How to Calculate a Feng Shui House Number</b></h2>
-<p>A feng shui house number is calculated by adding every digit in the address until one digit from 1 to 9 remains. <b>House number 132 becomes 1 + 3 + 2 = 6.</b> A longer address needs a second round: 1845 becomes 1 + 8 + 4 + 5 = 18, then 1 + 8 = 9. Some numerology guides also read 11, 22, and 33 as master numbers before reducing 11 to 2, 22 to 4, and 33 to 6.</p>
+<p><span style="font-weight: 400;">Feng shui, also known as Chinese geomancy, is a <span>traditional practice which claims to use energy forces to harmonize individuals with their surroundings.</span> This practice emphasizes how one's life is impacted by how elements are placed and oriented within a space. While feng shui practices are most commonly applied to furniture layouts and interior design, the meaning of feng shui as it applies to house numbers is often overlooked. </span></p>
+<p><span style="font-weight: 400;">Let’s delve into the intriguing world of feng shui and discover how house numbers might impact your home’s energy!</span></p>
 <div class="mhnfs" id="house-number-calculator" hidden>
 <style>
 .mhnfs,.mhnfs *{box-sizing:border-box}
@@ -253,7 +249,6 @@ img{max-width:100%;display:block}
 .mhnfs .c-steps span{display:block}
 .mhnfs .c-note{margin:0 0 12px;font-size:14px;line-height:1.5;color:#555}
 .mhnfs .c-act{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;margin:4px 0 0}
-.mhnfs .c-act a{font-size:14px}
 @container (max-width:480px){
 .mhnfs .c-box{padding:18px 16px}
 .mhnfs .c-row{grid-template-columns:1fr}
@@ -278,14 +273,14 @@ img{max-width:100%;display:block}
 <p class="c-read"></p>
 <p class="c-steps"></p>
 <p class="c-note" hidden></p>
-<p class="c-act"><a class="c-btn" href="https://www.modernhousenumbers.com/products/house-numbers-letters">Shop house numbers</a><a class="c-fix" href="#improve-unlucky-number" hidden>How to improve an unlucky number</a></p>
+<p class="c-act"><a class="c-btn" href="https://www.modernhousenumbers.com/products/house-numbers-letters">Shop house numbers</a></p>
 </div>
 </div>
 </form>
 <script>
 (function(){
 /*core*/
-var M={1:["New beginnings, independence","Lucky"],2:["Partnership, harmony","Lucky: good things come in pairs"],3:["Creativity, growth","Lucky: sounds similar to \"life\""],4:["Stability, hard work","Unlucky: sounds like \"death\""],5:["Change, freedom","Unlucky: sounds like \"not\""],6:["Family, care","Lucky: sounds like \"flowing\""],7:["Reflection, wisdom","Unlucky: sounds like \"cheating\""],8:["Wealth, success","Luckiest: sounds similar to \"fortune\""],9:["Completion, purpose","Lucky: sounds similar to \"long-lasting\""]};
+var M={1:["New beginnings, independence","Lucky"],2:["Partnership, harmony","Lucky: good things come in pairs"],3:["Creativity, growth","Lucky: sounds similar to \"life\""],4:["Stability","Unlucky: associated with the Chinese word for death"],5:["Adventure, change","Unlucky: linked with fast-moving change"],6:["Calmness, family care","Lucky: linked with good fortune"],7:["Solitude, contemplation","Unlucky: linked with solitude and secrecy"],8:["Wealth, abundance","Lucky: one of the luckiest numbers"],9:["Accomplishment, completion","Lucky: linked with positive change"]};
 function list(a){return a.length<2?a.join(""):a.slice(0,-1).join(", ")+(a.length>2?",":"")+" and "+a[a.length-1];}
 function calc(house,unit){
 var words=String(house||"").replace(/[#.,]/g," ").trim().split(/\s+/),token="",i;
@@ -301,11 +296,11 @@ else{var v=c.charCodeAt(0)-64;vals.push(v);show.push(v+" ("+c+")");}
 });
 var total=vals.reduce(function(a,b){return a+b;},0);
 if(!total)return {error:"Enter a house number with at least one digit from 1 to 9."};
-var steps=[],chain=[total];
+var steps=[];
 if(vals.length>1)steps.push(show.join(" + ")+" = "+total);
-while(total>9){var d=String(total).split("");total=d.reduce(function(a,b){return a+ +b;},0);steps.push(d.join(" + ")+" = "+total);chain.push(total);}
+while(total>9){var d=String(total).split("");total=d.reduce(function(a,b){return a+ +b;},0);steps.push(d.join(" + ")+" = "+total);}
 if(!steps.length)steps.push("House number "+total+" is already one digit.");
-var notes=[],plain=token.replace(/\D/g,"");
+var notes=[];
 if(skipped)notes.push("Only "+token.toUpperCase().replace(/[^0-9A-Z\/-]/g,"")+" was counted from the house number box.");
 var seen=digits.filter(function(x,k){return digits.indexOf(x)===k;}).sort();
 if(digits.length>1){
@@ -313,9 +308,7 @@ var bad=seen.filter(function(x){return x===4||x===5||x===7;}),good=seen.filter(f
 var say=function(a,w){return a.length?list(a)+(a.length>1?" are ":" is ")+w:"";};
 notes.push("Digit by digit, "+[say(good,"lucky"),say(bad,"unlucky")].filter(Boolean).join(", and ")+".");
 }
-var master=[11,22,33].filter(function(m){return chain.indexOf(m)>-1||(!u&&raw.join("")===String(m))||(!u&&plain===String(m)&&raw.length===2);})[0];
-if(master)notes.push("Some numerology guides also read "+master+" as a master number.");
-return {number:total,meaning:M[total][0],reading:M[total][1],steps:steps,note:notes.join(" "),unlucky:[4,5,7].indexOf(total)>-1};
+return {number:total,meaning:M[total][0],reading:M[total][1],steps:steps,note:notes.join(" ")};
 }
 /*end core*/
 var root=document.getElementById("house-number-calculator");if(!root)return;
@@ -329,49 +322,30 @@ err.hidden=!r.error;res.hidden=!!r.error;
 if(r.error){err.textContent=r.error;form.elements.house.focus();return;}
 q(".c-num").textContent=r.number;q(".c-mean").textContent=r.meaning;q(".c-read").textContent=r.reading;
 var st=q(".c-steps");st.textContent="";r.steps.forEach(function(t){var s=document.createElement("span");s.textContent=t;st.appendChild(s);});
-q(".c-note").textContent=r.note;q(".c-note").hidden=!r.note;q(".c-fix").hidden=!r.unlucky;
+q(".c-note").textContent=r.note;q(".c-note").hidden=!r.note;
 res.focus({preventScroll:true});res.scrollIntoView({block:"nearest"});
 });
 })();
 </script>
 </div>
-<p><img src="https://cdn.shopify.com/s/files/1/0326/2541/files/Ways_to_View_Feng_Shui_House_Numbers_480x480.jpg?v=1698324155" alt="House number 132 in modern metal numbers on a yellow wall" style="display: block; margin-left: auto; margin-right: auto;"></p>
-<ol style="list-style: decimal; margin-left: 20px; margin-bottom: 2em;">
-<li>Write down every digit in the street number and the unit number.</li>
-<li>Change any letter to the letter's place in the alphabet, so 36C becomes 3 + 6 + 3.</li>
-<li>Add the digits, then add again until one digit remains: 3 + 6 + 3 = 12, then 1 + 2 = 3.</li>
-</ol>
-
-<h2><b>Which Feng Shui House Numbers Are Lucky or Unlucky?</b></h2>
-<p><b>The lucky feng shui house numbers are 0, 1, 2, 3, 6, 8, and 9, while 4, 5, and 7 are considered unlucky.</b> The luckiest house number is 8, because the Chinese word for 8 sounds similar to the word for wealth. The unluckiest house number is 4, because 4 sounds like the <a href="https://pubmed.ncbi.nlm.nih.gov/14636150" target="_blank" rel="noopener">Chinese word for death</a>. Number 5 sounds like the word for "not", and number 7 <a href="https://list.juwai.com/news/2023/12/chinese-pay-attention-to-numbers-when-considering-home-purchases" target="_blank" rel="noopener">sounds like "cheating"</a>. Numerology reads the same three numbers more positively: 4 stands for stability, 5 for change, and 7 for reflection.</p>
-
-<h2 id="improve-unlucky-number" style="scroll-margin-top: 90px;"><b>How to Improve an Unlucky Feng Shui House Number</b></h2>
-<p>An unlucky feng shui house number is improved by strengthening the entrance, so the address can stay the same. <b>Feng shui practitioners suggest live plants, a touch of red, and rounded shapes around the number.</b> Clean, visible <a href="https://www.modernhousenumbers.com/products/house-numbers-letters">metal house numbers</a> near the main entrance are also believed to guide positive energy to the door.</p>
-<ul>
-<li><b>Plants:</b> place healthy plants near the front door and avoid prickly plants such as cacti.</li>
-<li><b>Color:</b> add a red doormat or a red ribbon near the entrance.</li>
-<li><b>Shape:</b> choose rounded numbers or a circular <a href="https://www.modernhousenumbers.com/products/plaque">number plaque</a>.</li>
-<li><b>Visibility:</b> keep the numbers clean, well lit, and easy to read from the street.</li>
-</ul>
-
+<h2><b>Ways to View Feng Shui House Numbers</b></h2>
+<p><span style="font-weight: 400;">To determine your feng shui house number, you can use two methods. The first feng shui house number calculation looks at each number individually. This method is generally used for repeated numbers, like the feng shui house number 11.</span></p>
+<p><span style="font-weight: 400;">The other feng shui house number calculator is used for random multi-digit house numbers that don’t contain repeating numbers, such as 132. This feng shui method adds up all the individual digits until the result is a single-digit number. In this example, 1+3+2 = 6. As you'll read, six is very auspicious! F<span>eng shui suggests that the number six brings a lifetime of good fortune.</span></span></p>
+<div><span style="font-weight: 400;"><img style="display: block; margin-left: auto; margin-right: auto;" src="https://cdn.shopify.com/s/files/1/0326/2541/files/Ways_to_View_Feng_Shui_House_Numbers_480x480.jpg?v=1698324155" alt="Ways to View Feng Shui House Numbers"></span></div>
+<div style="text-align: center;"><span style="font-weight: 400;">Source: modernhousenumbers.com</span></div>
+<p><br></p>
 <h2><b>Feng Shui House Numbers Meaning</b></h2>
-<p>Each feng shui house number from 1 to 9 carries one main meaning: <b>1 is new beginnings, 2 is partnership, 3 is creativity, 4 is stability, 5 is change, 6 is family, 7 is reflection, 8 is wealth, and 9 is completion.</b> The table below pairs each numerology meaning with the traditional lucky or unlucky reading.</p>
-<table style="width: 100%; border-collapse: collapse; margin-bottom: 2em;">
-<thead>
-<tr style="border-bottom: 2px solid #393838; text-align: left;"><th style="padding: 10px 12px 10px 0;">Number</th><th style="padding: 10px 12px 10px 0;">Meaning</th><th style="padding: 10px 0;">Traditional reading</th></tr>
-</thead>
-<tbody>
-<tr style="border-bottom: 1px solid #dedede;"><td style="padding: 10px 12px 10px 0;"><b>1</b></td><td style="padding: 10px 12px 10px 0;">New beginnings, independence</td><td style="padding: 10px 0;">Lucky</td></tr>
-<tr style="border-bottom: 1px solid #dedede;"><td style="padding: 10px 12px 10px 0;"><b>2</b></td><td style="padding: 10px 12px 10px 0;">Partnership, harmony</td><td style="padding: 10px 0;">Lucky: good things come in pairs</td></tr>
-<tr style="border-bottom: 1px solid #dedede;"><td style="padding: 10px 12px 10px 0;"><b>3</b></td><td style="padding: 10px 12px 10px 0;">Creativity, growth</td><td style="padding: 10px 0;">Lucky: sounds similar to "life"</td></tr>
-<tr style="border-bottom: 1px solid #dedede;"><td style="padding: 10px 12px 10px 0;"><b>4</b></td><td style="padding: 10px 12px 10px 0;">Stability, hard work</td><td style="padding: 10px 0;">Unlucky: sounds like "death"</td></tr>
-<tr style="border-bottom: 1px solid #dedede;"><td style="padding: 10px 12px 10px 0;"><b>5</b></td><td style="padding: 10px 12px 10px 0;">Change, freedom</td><td style="padding: 10px 0;">Unlucky: sounds like "not"</td></tr>
-<tr style="border-bottom: 1px solid #dedede;"><td style="padding: 10px 12px 10px 0;"><b>6</b></td><td style="padding: 10px 12px 10px 0;">Family, care</td><td style="padding: 10px 0;">Lucky: sounds like "flowing"</td></tr>
-<tr style="border-bottom: 1px solid #dedede;"><td style="padding: 10px 12px 10px 0;"><b>7</b></td><td style="padding: 10px 12px 10px 0;">Reflection, wisdom</td><td style="padding: 10px 0;">Unlucky: sounds like "cheating"</td></tr>
-<tr style="border-bottom: 1px solid #dedede;"><td style="padding: 10px 12px 10px 0;"><b>8</b></td><td style="padding: 10px 12px 10px 0;">Wealth, success</td><td style="padding: 10px 0;">Luckiest: sounds similar to "fortune"</td></tr>
-<tr style="border-bottom: 1px solid #dedede;"><td style="padding: 10px 12px 10px 0;"><b>9</b></td><td style="padding: 10px 12px 10px 0;">Completion, purpose</td><td style="padding: 10px 0;">Lucky: sounds similar to "long-lasting"</td></tr>
-</tbody>
-</table>
+<p><span style="font-weight: 400;">According to the beliefs of feng shui, each number carries a unique energy. The single-digit numbers are divided into </span><b>good and bad numbers</b><span style="font-weight: 400;">. Good numbers typically promote positive energy and fortune. Hence, they are also known as auspicious numbers.</span></p>
+<p><span style="font-weight: 400;">On the other hand, bad or inauspicious numbers are associated with certain challenges and obstacles. Per feng shui, unlucky house numbers are considered 4, 5, and 7.</span></p>
+<ul>
+<li style="font-weight: 400;">
+<span style="font-weight: 400;">4 is associated with the </span><a href="https://pubmed.ncbi.nlm.nih.gov/14636150" target="_blank"><span style="font-weight: 400;">Chinese word for death</span></a>
+</li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">5 is believed it represent an unfortunate or fast-moving change</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">7 might indicate solitude and secrecy</span></li>
+</ul>
+<p><span style="font-weight: 400;">Obviously you can't change your assigned house number, so often your positive or negative feng shuis will be left to chance. If you're in the process of shopping for a new place to live, keep this in mind when choosing between properties. Either way, if your <a title="Address Numbers" href="https://www.modernhousenumbers.com/products/house-numbers-letters" target="_blank">address numbers</a> are considered lucky or less fortunate according to feng shui, you can find </span><span style="font-weight: 400;">modern house numbers</span><span style="font-weight: 400;"> that will bring you joy every time you come home.</span></p>
+<p><a href="https://www.youtube.com/watch?v=tXiqOKuVAdc&amp;ab_channel=ModernHouseNumbers" target="_blank"><span style="font-weight: 400;">The Modern House Numbers Magic!</span></a></p>
 <h3><b>Good house numbers for luck and positive energy</b></h3>
 <p><span style="font-weight: 400;">According to the beliefs of feng shui, the </span><b>lucky numbers are 0, 1, 2, 3, 6, 8, and 9</b><span style="font-weight: 400;">. Although they are all auspicious numbers, they have different meanings in your street address.</span></p>
 <h4><b>Feng shui house number 0</b></h4>
