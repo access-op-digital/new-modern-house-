@@ -220,7 +220,7 @@ img{max-width:100%;display:block}
     </div>
     <div class="shopifycontent blog" itemprop="articleBody">
 <div style="background: #393838; color: #ffffff; text-align: center; padding: 44px 9%; margin: 0 0 2em;">
-<p style="margin: 0; line-height: 1.8;">Feng shui house numbers blend Chinese wordplay, traditional symbolism, and numerology to read the energy of an address. Adding the digits until one number from 1 to 9 remains gives the feng shui house number, so 132 becomes 6. Number 8 is linked to prosperity, 6 to smooth flow, and 9 to longevity, while 1, 2, and 3 are linked to new beginnings, harmony, and growth. Number 4 is often avoided because four sounds similar to "death" in Chinese, and 5 and 7 have mixed meanings.</p>
+<p style="margin: 0; line-height: 1.8;">Feng shui numbers blend Chinese wordplay (especially Cantonese and Mandarin pronunciation), traditional symbolism, and numerology to gauge the vibe of addresses, phone numbers, license plates, and layouts. The feng shui house number comes from adding all the digits of a house or apartment number together until a single digit from 1 to 9 remains, so 132 becomes 6. Number 8 is linked to prosperity, 6 to smooth flow, and 9 to longevity, while 1, 2, and 3 are linked to new beginnings, harmony, and growth. Number 4 is often avoided because four sounds similar to "death" in Chinese, and 5 and 7 have mixed meanings.</p>
 </div>
 <p><span style="font-weight: 400;">Feng shui, also known as Chinese geomancy, is a <span>traditional practice which claims to use energy forces to harmonize individuals with their surroundings.</span> This practice emphasizes how one's life is impacted by how elements are placed and oriented within a space. While feng shui practices are most commonly applied to furniture layouts and interior design, the meaning of feng shui as it applies to house numbers is often overlooked. </span></p>
 <p><span style="font-weight: 400;">Let’s delve into the intriguing world of feng shui and discover how house numbers might impact your home’s energy!</span></p>
@@ -276,13 +276,13 @@ img{max-width:100%;display:block}
 <p class="c-act"><a class="c-btn" href="https://www.modernhousenumbers.com/products/house-numbers-letters">Shop house numbers</a></p>
 </div>
 </div>
-<p class="c-disc"><strong>Disclaimer:</strong> Feng shui and numerology readings are loose cues from traditional beliefs, not scientific facts or fate, and meanings vary between traditions. Adding digits to one number comes from numerology and is often paired with feng shui. Results are for general interest only, not financial, health, or property advice.</p>
+<p class="c-disc"><strong>Disclaimer:</strong> Feng shui and numerology readings are loose cues from traditional beliefs, not scientific facts or hard fate, and meanings vary between traditions. Adding digits to one number comes from numerology and is often paired with feng shui. Results are for general interest only, not financial, health, or property advice.</p>
 </form>
 <script>
 (function(){
 /*core*/
-var M={1:["New beginnings, independence","Generally lucky: linked with fresh starts and leadership"],2:["Balance, partnership, harmony","Generally lucky: linked with good things in pairs, though Flying Star feng shui treats 2 with more caution"],3:["Growth, creativity, vitality","Generally lucky: sounds similar to the Chinese word for \"alive\""],4:["Stability, structure","Often avoided: sounds similar to \"death\" in Chinese, though Western numerology links 4 with stability"],5:["Change, adventure","Mixed: linked with adventure in some traditions and friction in others"],6:["Smooth flow, comfort","Lucky: linked with harmony, family care, and helpfulness"],7:["Reflection, spirituality","Mixed: linked with quiet reflection in some traditions and tension in others"],8:["Prosperity, abundance","Lucky: widely considered one of the luckiest numbers"],9:["Longevity, completion","Lucky: linked with recognition and lasting success"]};
-var COMBO=[["168","168 is read as \"fortune all the way\" in Chinese wordplay"],["888","888 is read as a tripled sign of wealth"],["88","88 is read as a doubled sign of wealth"],["99","99 is linked with staying power in love and work"]];
+var M={1:["New beginnings, independence, leadership","Generally lucky: linked with fresh starts and Water energy"],2:["Balance, partnerships, harmony","Generally lucky: linked with good things in pairs, though Flying Star feng shui can link 2 with illness energy"],3:["Growth, creativity, vitality","Generally lucky: sounds similar to \"alive\" in Cantonese"],4:["Stability, structure","Often avoided in Chinese-speaking markets: sounds similar to \"death\", though Western numerology links 4 with stability"],5:["Change, adventure","Mixed: linked with adventure in some contexts and with negation or friction in others"],6:["Smooth flow, comfort, authority","Lucky: linked with helpfulness, harmony, and family care"],7:["Reflection, spirituality","Mixed: linked with quiet reflection in some systems and with tension, deception, or ritual associations in others"],8:["Prosperity, abundance, expansion","Lucky: a classic favorite and widely considered one of the luckiest numbers"],9:["Longevity, completion, recognition","Lucky: linked with lasting reach and success"]};
+var COMBO=[["168","168 is read as \"all the way to prosperity\" in Chinese wordplay and is popular for businesses and addresses"],["888","888 is read as a tripled sign of wealth"],["88","88 is read as a doubled sign of wealth"],["99","99 is linked with staying power in love or work"]];
 function list(a){return a.length<2?a.join(""):a.slice(0,-1).join(", ")+(a.length>2?",":"")+" and "+a[a.length-1];}
 function clean(s){return String(s||"").replace(/[#.,]/g," ").trim();}
 function add(text){
@@ -310,11 +310,11 @@ notes.push("Result for unit "+u+", since an apartment or condo is usually read b
 }
 if(h&&skipped)notes.push("Only "+token.toUpperCase().replace(/[^0-9A-Z\/-]/g,"")+" was counted from the house number box.");
 var combos=COMBO.filter(function(c){return main.indexOf(c[0])>=0&&!(c[0]==="88"&&main.indexOf("888")>=0);}).map(function(c){return c[1];});
-if(main==="13")combos.push("13 adds up to 4, yet some readings link 13 with growth and long life");
+if(main==="13")combos.push("13 adds up to 4, yet some readings link 13 with growth or \"long life\"");
 var rep=main.match(/([1-9])\1+/);
 if(combos.length)notes.push("Popular combination: "+combos.join(", and ")+".");
 else if(rep)notes.push("Some practitioners also read repeated digits such as "+rep[0]+" individually, with "+rep[1]+" linked to "+list(M[rep[1]][0].toLowerCase().split(", "))+".");
-if(main.indexOf("0")>=0)notes.push("The digit 0 is linked with wholeness and is believed to amplify the digits next to 0.");
+if(main.indexOf("0")>=0)notes.push("The digit 0 is linked with wholeness or emptiness and tends to amplify the digits next to 0.");
 var master=r.totals.concat(/^(11|22|33)$/.test(main)?[+main]:[]).filter(function(x){return x===11||x===22||x===33;})[0];
 if(master)notes.push("Some numerology guides keep "+master+" as a master number instead of reducing "+master+" to "+r.number+".");
 return {number:r.number,meaning:M[r.number][0],reading:M[r.number][1],steps:r.steps,note:notes.join(" ")};
