@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<!--
+  REVIEW DRAFT on a copy of the Modern House Numbers blog post
+  Static replica of https://www.modernhousenumbers.com/blogs/news/feng-shui-house-numbers
+  Article copy, author box and related posts: live post, copied 2026-12-24, unchanged. Added: the answer box under the H1.
+  Change the text in mhn-font-picker/build/answer_boxes.py and run build_answer_boxes.py.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feng Shui House Numbers: What Is Their Meaning?</title>
+<meta name="description" content="Enhance Your Home&#39;s Energy with Feng Shui House Numbers. Discover the Power of Numbers in Home Design and Attract Positive Vibes.">
+<link rel="canonical" href="https://www.modernhousenumbers.com/blogs/news/feng-shui-house-numbers">
+<meta name="robots" content="noindex,nofollow">
+<!-- Preview deployment: noindex so this copy never competes with the live post it replicates. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Muli:400,600,700%7CBarlow:200,300,400,500,600,700%7CLibre+Baskerville">
+<style>
+:root{
+  --ink:#393838;--orange:#f36a10;--orange-dk:#d65c0c;--line-soft:#e9e9eb;--maxw:1180px;
+  --head:Barlow,Helvetica,Arial,sans-serif;--body:Muli,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--body);font-size:16px;line-height:1.5;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+a{color:var(--ink);text-decoration:none}
+img{max-width:100%;display:block}
+.container{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+
+/* ---- header ---- */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.96);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line-soft)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:74px}
+.nav .logo img{height:38px;width:auto}
+.nav-links{display:flex;gap:1.6rem;align-items:center}
+.nav-links a{font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--ink)}
+.nav-links a:hover{color:var(--orange)}
+.nav-links a[aria-current]{color:var(--orange)}
+@media(max-width:900px){.nav-links{display:none}}
+
+
+/* ---- footer: dark, three link columns + signup, as on the live site ---- */
+.site-footer{background:#2b2b2b;color:#d9d7d4;padding:44px 0 28px;font-size:.8rem}
+.foot-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+@media(min-width:900px){.foot-grid{grid-template-columns:repeat(3,1fr) 1.4fr;gap:36px}}
+@media(max-width:620px){.foot-grid{grid-template-columns:repeat(2,1fr)}}
+.foot-col h3{font-family:var(--body);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;
+  font-weight:700;color:#fff;margin:0 0 .8rem}
+.foot-col ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.4rem}
+.foot-col a{color:#d9d7d4;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.foot-col a:hover{color:var(--orange)}
+.foot-signup p{font-size:.74rem;color:#b5b2ae;margin:0 0 .7rem}
+.foot-signup input{width:100%;padding:.5rem .6rem;border:1px solid #4a4a4a;background:#232323;
+  color:#fff;font-family:var(--body);font-size:.8rem;border-radius:0}
+.foot-signup button{margin-top:.6rem;width:100%;padding:.55rem 1rem;border:0;background:var(--orange);
+  color:#fff;font-family:var(--body);font-size:.72rem;font-weight:700;letter-spacing:.14em;
+  text-transform:uppercase;cursor:pointer}
+.foot-signup button:hover{background:var(--orange-dk)}
+.foot-social{display:flex;gap:.9rem;margin-bottom:1rem}
+.foot-social a{color:#d9d7d4}.foot-social svg{width:17px;height:17px;fill:currentColor}
+.foot-social a:hover{color:var(--orange)}
+.foot-legal{display:flex;flex-wrap:wrap;gap:1.2rem;margin-top:32px;padding-top:18px;
+  border-top:1px solid #3d3d3d;font-size:.72rem;color:#b5b2ae}
+.foot-legal a{color:#b5b2ae}.foot-legal a:hover{color:var(--orange)}
+
+
+/* ---- blog post, measured from the live post at 1280 and 375 px ---- */
+.post{font-family:var(--body);font-size:16px;line-height:1.5;color:var(--ink)}
+.post h1,.post h2,.post h3,.post p,.post ul,.post ol{margin:0;padding:0}
+.post img{display:block;max-width:100%;height:auto}
+.post-wrap{max-width:768px;margin:0 auto;padding:12px 8px 24px}
+@media(min-width:768px){.post-wrap{padding-left:48px;padding-right:48px}}
+.post-meta{color:rgba(183,182,182,.75);text-align:left}
+.post-return{color:var(--orange);margin-bottom:24px}
+.post-return a{color:var(--orange)}
+.post-date{font-size:12px;line-height:18px}
+.post-rule{width:96px;height:9px;border-bottom:1px solid rgba(183,182,182,.75)}
+.post-h1{margin:16px 0;font-family:"Libre Baskerville","Palatino Linotype",Palatino,Baskerville,Georgia,serif;
+  font-size:28.8px;font-weight:300;line-height:1.2;text-align:left;color:var(--ink)}
+@media(min-width:768px){.post-h1{font-size:35.2px}}
+.post .shopifycontent{margin-bottom:48px;font-size:18px;line-height:27px;text-align:left}
+.post .shopifycontent p{margin:0 0 16px;line-height:1.5}
+.post .shopifycontent h2{margin:24px 0 12px;font-family:var(--body);font-size:24px;font-weight:500;line-height:24px}
+.post .shopifycontent h3{margin:24px 0 48px;font-family:var(--head);font-size:24px;font-weight:700;line-height:36px;text-transform:uppercase}
+.post .shopifycontent ul{list-style:disc;margin:0 0 2em 20px}
+.post .shopifycontent ol{list-style:none}
+.post .shopifycontent img{margin-bottom:1em}
+.post .shopifycontent a,.post p a{font-weight:600;text-decoration:underline;color:var(--ink)}
+.post .shopifycontent a:hover,.post p a:hover{color:var(--orange)}
+.post-back{display:inline-block;margin-top:16px;padding:4px 16px;background:#f0f0f0;color:#000;
+  font-size:12px;line-height:18px;letter-spacing:.3px}
+.post-back:hover{background:var(--ink);color:#fff}
+
+/* ---- the theme utilities the author box and related posts use ---- */
+.post .flex{display:flex}.post .flex-wrap{flex-wrap:wrap}.post .justify-center{justify-content:center}
+.post .w-full{width:100%}.post .mx-auto{margin-left:auto;margin-right:auto}
+.post .text-left{text-align:left}.post .text-center{text-align:center}
+.post .p-6{padding:1.5rem}.post .pl-6{padding-left:1.5rem}.post .py-4{padding-top:1rem;padding-bottom:1rem}
+.post .py-1{padding-top:.25rem;padding-bottom:.25rem}.post .px-4{padding-left:1rem;padding-right:1rem}.post .pb-4{padding-bottom:1rem}
+.post .my-1{margin-top:.25rem;margin-bottom:.25rem}.post .my-4{margin-top:1rem;margin-bottom:1rem}
+.post .mt-4{margin-top:1rem}.post .mb-4{margin-bottom:1rem}.post .mt-6{margin-top:1.5rem}.post .mb-2{margin-bottom:.5rem}
+.post .mb-12{margin-bottom:3rem}.post .mb-24{margin-bottom:6rem}
+.post .text-xs{font-size:.75rem}.post .text-sm{font-size:.875rem}.post .text-base{font-size:1rem}.post .text-xl{font-size:1.25rem}
+.post .leading-7{line-height:1.75rem}.post .leading-tight{line-height:1.25}
+.post .font-light{font-weight:300}.post .font-semibold{font-weight:600}
+.post .uppercase{text-transform:uppercase}.post .normal-case{text-transform:none}.post .tracking-wide{letter-spacing:.025em}
+.post .inline-block{display:inline-block}.post .rounded-full{border-radius:9999px}.post .object-contain{object-fit:contain}
+.post .text-barlow{font-family:Barlow,Helvetica,Arial,sans-serif}
+.post .text-blogserif{font-family:"Libre Baskerville","Palatino Linotype",Palatino,Baskerville,Georgia,serif}
+.post .text-grayMediumLight{color:rgba(183,182,182,.75)}.post .text-black{color:#000}
+.post .bg-grayLight{background:#f0f0f0}
+.post .hover\:text-white:hover{color:#fff}.post .hover\:bg-gray:hover{background:var(--ink)}
+.post h3.text-blogserif a{color:var(--ink)}
+@media(min-width:640px){.post .sm\:w-1\/2{width:50%}}
+@media(min-width:768px){
+  .post .md\:flex{display:flex}.post .md\:p-0{padding:0}.post .md\:px-2{padding-left:.5rem;padding-right:.5rem}
+  .post .md\:pb-8{padding-bottom:2rem}.post .md\:w-1\/4{width:25%}.post .md\:w-3\/4{width:75%}.post .md\:w-1\/3{width:33.333333%}
+  .post .md\:text-left{text-align:left}
+}
+
+
+/* ---- phones ---- */
+.nav-mobile{display:none;position:relative}
+@media(max-width:900px){
+  .nav-mobile{display:block;flex:0 0 auto}
+  .nav-mobile summary{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 2px 0 8px;list-style:none;cursor:pointer;
+    font-size:.82rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+  .nav-mobile summary::-webkit-details-marker{display:none}
+  .nav-burger{position:relative;display:block;width:18px;height:2px;background:var(--ink)}
+  .nav-burger::before,.nav-burger::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink)}
+  .nav-burger::before{top:-6px}.nav-burger::after{top:6px}
+  .nav-mobile nav{position:absolute;right:0;top:calc(100% + 16px);z-index:70;min-width:210px;padding:6px 0;background:#fff;
+    border:1px solid var(--line-soft);box-shadow:0 10px 28px rgba(57,56,56,.14)}
+  .nav-mobile nav a{display:block;padding:13px 20px;font-size:.85rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+  .nav-mobile nav a:hover{color:var(--orange)}
+  /* The wide logo (1156 x 112) keeps its proportions and shrinks to fit beside the menu. */
+  .nav .logo{flex:1 1 auto;min-width:0;display:flex;align-items:center;min-height:44px}
+  .nav .logo img{width:auto;height:auto;max-width:100%;max-height:38px}
+}
+/* Bigger tap areas, same look. */
+.post-return a{display:inline-block;padding:12px 0;margin:-12px 0}
+.post a.bg-grayLight,.post .post-back{position:relative}
+.post a.bg-grayLight::after,.post .post-back::after{content:"";position:absolute;left:0;right:0;top:-9px;bottom:-9px}
+/* The live theme draws the author photo in a 3:2 box (312 x 208 on a phone, 168 x 112 on desktop). */
+.post .md\:flex.mb-24 img{width:100%;aspect-ratio:3/2;object-fit:contain}
+@media(max-width:620px){
+  .foot-col h3{font-size:.8rem}
+  .foot-col ul{gap:0}
+  .foot-col a{display:inline-block;padding:12px 0;font-size:.8rem}
+  /* Full-size social tap targets need the whole row, so the signup block spans both columns. */
+  .foot-signup{grid-column:1/-1}
+  .foot-signup p{font-size:.85rem}
+  .foot-signup input{min-height:44px;font-size:16px}
+  .foot-signup button{min-height:44px;font-size:.8rem}
+  .foot-social{gap:2px;margin-left:-13px}
+  .foot-social a{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px}
+  .foot-legal{gap:0 18px;font-size:.8rem}
+  .foot-legal a{display:inline-block;padding:12px 0}
+}
+
+
+/* ---- article + sticky font picker: the picker stays beside the article and stops where the article ends ---- */
+.post-wrap.has-side{max-width:1156px}
+.post-cols{display:grid;grid-template-columns:minmax(0,1fr)}
+.post-cols .mhnfp{margin:0 0 28px}
+.post-cols .shopifycontent{margin-bottom:0}
+.post .post-h1{margin:16px 0}
+.post-tail{max-width:672px;margin-top:48px}
+.post .shopifycontent h2 img{margin-top:12px}
+@media(min-width:1000px){
+  .post-cols{grid-template-columns:minmax(0,672px) 356px;column-gap:32px}
+  .post-cols .post-head{grid-column:1;grid-row:1}
+  .post-cols .shopifycontent{grid-column:1;grid-row:2}
+  .post-cols .mhnfp{grid-column:2;grid-row:1 / span 2;margin:0}
+}
+@media(min-width:1000px) and (max-width:1099px){.post-cols{column-gap:28px;grid-template-columns:minmax(0,1fr) 330px}.post-wrap.has-side{padding-left:24px;padding-right:24px}}
+.post-cols.is-top{display:block}
+.post-cols.is-top .mhnfp{margin:0 0 28px}
+
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;z-index:200;background:#fff;padding:.7rem 1rem;border:2px solid var(--orange)}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="https://www.modernhousenumbers.com" aria-label="Modern House Numbers home">
+      <img src="https://www.modernhousenumbers.com/cdn/shop/t/16/assets/logo_wide.png"
+           alt="Modern House Numbers" width="180" height="38">
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="https://www.modernhousenumbers.com/collections/all">Shop</a>
+      <a href="https://www.modernhousenumbers.com/pages/gallery">Gallery</a>
+      <a href="https://www.modernhousenumbers.com/pages/resources">Resources</a>
+      <a href="/trade">Trade</a>
+      <a href="https://www.modernhousenumbers.com/pages/our-story">About</a>
+    </nav>
+    <details class="nav-mobile">
+      <summary><span class="nav-burger" aria-hidden="true"></span>Menu</summary>
+      <nav aria-label="Mobile"><a href="https://www.modernhousenumbers.com/collections/all">Shop</a><a href="https://www.modernhousenumbers.com/pages/gallery">Gallery</a><a href="https://www.modernhousenumbers.com/pages/resources">Resources</a><a href="/trade">Trade</a><a href="https://www.modernhousenumbers.com/pages/our-story">About</a></nav>
+    </details>
+  </div>
+</header>
+
+<main id="main" class="post">
+<div class="post-wrap">
+  <article itemscope itemtype="https://schema.org/BlogPosting">
+    <div class="post-cols is-top">
+    <div class="post-head">
+      <div class="post-meta">
+        <div class="post-return">&laquo; <a href="https://www.modernhousenumbers.com/blogs/news">Return to Blog</a></div>
+        <div class="post-date">11.12.23</div>
+        <div class="post-rule"></div>
+      </div>
+      <h1 class="post-h1" itemprop="name">Feng Shui House Numbers</h1>
+    </div>
+    <div class="shopifycontent blog" itemprop="articleBody">
+<div style="background: #7C832D; color: #ffffff; text-align: center; padding: 44px 9%; margin: 0 0 2em;">
+<p style="margin: 0; line-height: 1.8; color: #ffffff;">Feng shui numbers blend Chinese wordplay (especially Cantonese and Mandarin pronunciation), traditional symbolism, and numerology to gauge the vibe of addresses, phone numbers, license plates, and layouts. The feng shui house number comes from adding all the digits of a house or apartment number together until a single digit from 1 to 9 remains, so 132 becomes 6. Number 8 is linked to prosperity, 6 to smooth flow, and 9 to longevity, while 1, 2, and 3 are linked to new beginnings, harmony, and growth. Number 4 is often avoided because four sounds similar to "death" in Chinese, and 5 and 7 have mixed meanings.</p>
+</div>
+<p><span style="font-weight: 400;">Feng shui, also known as Chinese geomancy, is a <span>traditional practice which claims to use energy forces to harmonize individuals with their surroundings.</span> This practice emphasizes how one's life is impacted by how elements are placed and oriented within a space. While feng shui practices are most commonly applied to furniture layouts and interior design, the meaning of feng shui as it applies to house numbers is often overlooked. </span></p>
+<p><span style="font-weight: 400;">Let’s delve into the intriguing world of feng shui and discover how house numbers might impact your home’s energy!</span></p>
+<div class="mhnfs" id="house-number-calculator" hidden>
+<style>
+.mhnfs,.mhnfs *{box-sizing:border-box}
+.mhnfs{container-type:inline-size;margin:24px 0 28px;font-family:Muli,Helvetica,Arial,sans-serif;color:#393838;text-align:left;scroll-margin-top:90px}
+.mhnfs [hidden]{display:none!important}
+.mhnfs .c-box{border:1px solid #dcdcdc;background:#fff;padding:22px}
+.mhnfs .c-title{margin:0 0 4px;font:400 22px/1.3 "Libre Baskerville","Palatino Linotype",Palatino,Georgia,serif}
+.mhnfs .c-sub{margin:0 0 16px;font-size:14px;line-height:1.5;color:#555}
+.mhnfs .c-row{display:grid;grid-template-columns:1fr 1fr auto;gap:12px;align-items:end}
+.mhnfs label{display:block;font-size:14px;line-height:1.35}
+.mhnfs input{display:block;width:100%;height:46px;margin-top:6px;padding:8px 10px;border:1px solid #8a8a8a;border-radius:0;background:#fff;color:#393838;font:inherit;font-size:16px}
+.mhnfs .c-btn,.mhnfs a.c-btn,.mhnfs a.c-btn:visited{display:inline-block;min-height:46px;padding:15px 22px;border:0;border-radius:0;background:#393838;color:#fff!important;font:400 14px/1.2 Muli,Helvetica,Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;text-align:center;text-decoration:none!important;cursor:pointer}
+.mhnfs .c-btn:hover,.mhnfs a.c-btn:hover{background:#f36a10;color:#000!important}
+.mhnfs input:focus-visible,.mhnfs .c-btn:focus-visible,.mhnfs a:focus-visible{outline:3px solid #f36a10;outline-offset:1px}
+.mhnfs .c-err{margin:12px 0 0;font-size:14px;line-height:1.5;color:#b3261e}
+.mhnfs .c-res{display:grid;grid-template-columns:104px minmax(0,1fr);gap:20px;margin-top:20px;padding-top:20px;border-top:1px solid #dcdcdc}
+.mhnfs .c-res:focus{outline:none}
+.mhnfs .c-num{display:flex;align-items:center;justify-content:center;width:104px;height:104px;background:#393838;color:#fff;font:400 54px/1 "Libre Baskerville",Georgia,serif}
+.mhnfs .c-mean{margin:0 0 4px;font-size:20px;font-weight:600;line-height:1.3}
+.mhnfs .c-read{margin:0 0 12px;font-size:15px;line-height:1.5}
+.mhnfs .c-steps{margin:0 0 12px;padding:10px 12px;background:#f0f0f0;font-size:15px;line-height:1.6}
+.mhnfs .c-steps span{display:block}
+.mhnfs .c-note{margin:0 0 12px;font-size:14px;line-height:1.5;color:#555}
+.mhnfs .c-disc{margin:18px 0 0;padding-top:14px;border-top:1px solid #dcdcdc;font-size:13px;line-height:1.55;color:#555}
+.mhnfs .c-act{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;margin:4px 0 0}
+@container (max-width:480px){
+.mhnfs .c-box{padding:18px 16px}
+.mhnfs .c-row{grid-template-columns:1fr}
+.mhnfs .c-res{grid-template-columns:1fr;gap:14px}
+.mhnfs .c-num{width:80px;height:80px;font-size:42px}
+.mhnfs .c-act .c-btn{width:100%}
+}
+</style>
+<form class="c-box" novalidate>
+<p class="c-title">Feng Shui House Number Calculator</p>
+<p class="c-sub">Enter the house number. For an apartment or condo, add the unit number.</p>
+<div class="c-row">
+<label>House number<input type="text" name="house" maxlength="24" autocomplete="off" placeholder="132"></label>
+<label>Unit (optional)<input type="text" name="unit" maxlength="16" autocomplete="off" placeholder="14B"></label>
+<button class="c-btn" type="submit">Calculate</button>
+</div>
+<p class="c-err" role="alert" hidden></p>
+<div class="c-res" tabindex="-1" role="group" aria-label="Feng shui house number result" hidden>
+<div class="c-num"></div>
+<div>
+<p class="c-mean"></p>
+<p class="c-read"></p>
+<p class="c-steps"></p>
+<p class="c-note" hidden></p>
+<p class="c-act"><a class="c-btn" href="https://www.modernhousenumbers.com/products/house-numbers-letters">Shop house numbers</a></p>
+</div>
+</div>
+<p class="c-disc"><strong>Disclaimer:</strong> Feng shui and numerology readings are loose cues from traditional beliefs, not scientific facts or hard fate, and meanings vary between traditions. Adding digits to one number comes from numerology and is often paired with feng shui. Results are for general interest only, not financial, health, or property advice.</p>
+</form>
+<script>
+(function(){
+/*core*/
+var M={1:["New beginnings, independence, leadership","Generally lucky: linked with fresh starts and Water energy"],2:["Balance, partnerships, harmony","Generally lucky: linked with good things in pairs, though Flying Star feng shui can link 2 with illness energy"],3:["Growth, creativity, vitality","Generally lucky: sounds similar to \"alive\" in Cantonese"],4:["Stability, structure","Often avoided in Chinese-speaking markets: sounds similar to \"death\", though Western numerology links 4 with stability"],5:["Change, adventure","Mixed: linked with adventure in some contexts and with negation or friction in others"],6:["Smooth flow, comfort, authority","Lucky: linked with helpfulness, harmony, and family care"],7:["Reflection, spirituality","Mixed: linked with quiet reflection in some systems and with tension, deception, or ritual associations in others"],8:["Prosperity, abundance, expansion","Lucky: a classic favorite and widely considered one of the luckiest numbers"],9:["Longevity, completion, recognition","Lucky: linked with lasting reach and success"]};
+var COMBO=[["168","168 is read as \"all the way to prosperity\" in Chinese wordplay and is popular for businesses and addresses"],["888","888 is read as a tripled sign of wealth"],["88","88 is read as a doubled sign of wealth"],["99","99 is linked with staying power in love or work"]];
+function list(a){return a.length<2?a.join(""):a.slice(0,-1).join(", ")+(a.length>2?",":"")+" and "+a[a.length-1];}
+function clean(s){return String(s||"").replace(/[#.,]/g," ").trim();}
+function add(text){
+var show=[],total=0,totals=[],steps=[];
+text.split("").forEach(function(c){var v=/\d/.test(c)?+c:(c.charCodeAt(0)-65)%9+1;total+=v;show.push(/\d/.test(c)?c:v+" ("+c+")");});
+totals.push(total);
+if(show.length>1)steps.push(show.join(" + ")+" = "+total);
+while(total>9){var d=String(total).split("");total=d.reduce(function(a,b){return a+ +b;},0);steps.push(d.join(" + ")+" = "+total);totals.push(total);}
+return {number:total,steps:steps,totals:totals};
+}
+function calc(house,unit){
+var words=clean(house).split(/\s+/),token="",i,notes=[];
+for(i=0;i<words.length;i++){if(/\d/.test(words[i])){token=words[i];break;}}
+var skipped=words.length>1;
+token=token.replace(/[A-Za-z]{2,}/g,function(){skipped=true;return "";});
+var pack=function(s){return s.toUpperCase().replace(/[^0-9A-Z]/g,"");};
+var h=pack(token),u=pack(clean(unit).replace(/^(?:apartment|apt|unit|suite|ste|number|no)(?=[\s\d-]|$)/i,""));
+if(!h&&!u)return {error:"Enter a house number with at least one digit, such as 132."};
+var main=u||h,r=add(main);
+if(!r.number)return {error:"Enter a "+(u?"unit":"house")+" number with at least one digit from 1 to 9."};
+if(!r.steps.length)r.steps.push((u?"Unit ":"House number ")+main+" is already one digit.");
+if(u){
+var both=h?add(h+u):null;
+notes.push("Result for unit "+u+", since an apartment or condo is usually read by the unit number."+(both?" Street and unit together: "+both.steps.join(", then ")+".":""));
+}
+if(h&&skipped)notes.push("Only "+token.toUpperCase().replace(/[^0-9A-Z\/-]/g,"")+" was counted from the house number box.");
+var combos=COMBO.filter(function(c){return main.indexOf(c[0])>=0&&!(c[0]==="88"&&main.indexOf("888")>=0);}).map(function(c){return c[1];});
+if(main==="13")combos.push("13 adds up to 4, yet some readings link 13 with growth or \"long life\"");
+var rep=main.match(/([1-9])\1+/);
+if(combos.length)notes.push("Popular combination: "+combos.join(", and ")+".");
+else if(rep)notes.push("Some practitioners also read repeated digits such as "+rep[0]+" individually, with "+rep[1]+" linked to "+list(M[rep[1]][0].toLowerCase().split(", "))+".");
+if(main.indexOf("0")>=0)notes.push("The digit 0 is linked with wholeness or emptiness and tends to amplify the digits next to 0.");
+var master=r.totals.concat(/^(11|22|33)$/.test(main)?[+main]:[]).filter(function(x){return x===11||x===22||x===33;})[0];
+if(master)notes.push("Some numerology guides keep "+master+" as a master number instead of reducing "+master+" to "+r.number+".");
+return {number:r.number,meaning:M[r.number][0],reading:M[r.number][1],steps:r.steps,note:notes.join(" ")};
+}
+/*end core*/
+var root=document.getElementById("house-number-calculator");if(!root)return;
+var q=function(s){return root.querySelector(s);},form=q("form"),res=q(".c-res"),err=q(".c-err");
+root.hidden=false;
+form.addEventListener("input",function(){res.hidden=true;err.hidden=true;});
+form.addEventListener("submit",function(e){
+e.preventDefault();
+var r=calc(form.elements.house.value,form.elements.unit.value);
+err.hidden=!r.error;res.hidden=!!r.error;
+if(r.error){err.textContent=r.error;form.elements.house.focus();return;}
+q(".c-num").textContent=r.number;q(".c-mean").textContent=r.meaning;q(".c-read").textContent=r.reading;
+var st=q(".c-steps");st.textContent="";r.steps.forEach(function(t){var s=document.createElement("span");s.textContent=t;st.appendChild(s);});
+q(".c-note").textContent=r.note;q(".c-note").hidden=!r.note;
+res.focus({preventScroll:true});res.scrollIntoView({block:"nearest"});
+});
+})();
+</script>
+</div>
+<h2><b>Ways to View Feng Shui House Numbers</b></h2>
+<p><span style="font-weight: 400;">To determine your feng shui house number, you can use two methods. The first feng shui house number calculation looks at each number individually. This method is generally used for repeated numbers, like the feng shui house number 11.</span></p>
+<p><span style="font-weight: 400;">The other feng shui house number calculator is used for random multi-digit house numbers that don’t contain repeating numbers, such as 132. This feng shui method adds up all the individual digits until the result is a single-digit number. In this example, 1+3+2 = 6. As you'll read, six is very auspicious! F<span>eng shui suggests that the number six brings a lifetime of good fortune.</span></span></p>
+<div><span style="font-weight: 400;"><img style="display: block; margin-left: auto; margin-right: auto;" src="https://cdn.shopify.com/s/files/1/0326/2541/files/Ways_to_View_Feng_Shui_House_Numbers_480x480.jpg?v=1698324155" alt="Ways to View Feng Shui House Numbers"></span></div>
+<div style="text-align: center;"><span style="font-weight: 400;">Source: modernhousenumbers.com</span></div>
+<p><br></p>
+<h2><b>Feng Shui House Numbers Meaning</b></h2>
+<p><span style="font-weight: 400;">According to the beliefs of feng shui, each number carries a unique energy. The single-digit numbers are divided into </span><b>good and bad numbers</b><span style="font-weight: 400;">. Good numbers typically promote positive energy and fortune. Hence, they are also known as auspicious numbers.</span></p>
+<p><span style="font-weight: 400;">On the other hand, bad or inauspicious numbers are associated with certain challenges and obstacles. Per feng shui, unlucky house numbers are considered 4, 5, and 7.</span></p>
+<ul>
+<li style="font-weight: 400;">
+<span style="font-weight: 400;">4 is associated with the </span><a href="https://pubmed.ncbi.nlm.nih.gov/14636150" target="_blank"><span style="font-weight: 400;">Chinese word for death</span></a>
+</li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">5 is believed it represent an unfortunate or fast-moving change</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">7 might indicate solitude and secrecy</span></li>
+</ul>
+<p><span style="font-weight: 400;">Obviously you can't change your assigned house number, so often your positive or negative feng shuis will be left to chance. If you're in the process of shopping for a new place to live, keep this in mind when choosing between properties. Either way, if your <a title="Address Numbers" href="https://www.modernhousenumbers.com/products/house-numbers-letters" target="_blank">address numbers</a> are considered lucky or less fortunate according to feng shui, you can find </span><span style="font-weight: 400;">modern house numbers</span><span style="font-weight: 400;"> that will bring you joy every time you come home.</span></p>
+<p><a href="https://www.youtube.com/watch?v=tXiqOKuVAdc&amp;ab_channel=ModernHouseNumbers" target="_blank"><span style="font-weight: 400;">The Modern House Numbers Magic!</span></a></p>
+<h3><b>Good house numbers for luck and positive energy</b></h3>
+<p><span style="font-weight: 400;">According to the beliefs of feng shui, the </span><b>lucky numbers are 0, 1, 2, 3, 6, 8, and 9</b><span style="font-weight: 400;">. Although they are all auspicious numbers, they have different meanings in your street address.</span></p>
+<h4><b>Feng shui house number 0</b></h4>
+<p><span style="font-weight: 400;">The </span><a href="https://gentwenty.com/0-numerology" target="_blank"><span style="font-weight: 400;">meaning of the 0</span></a><span style="font-weight: 400;"> can only be used if you look at each home address number individually. For example, 10, 20, 30, 40, etc, include the number zero. In the feng shui numerology, the number 0 represents </span><b>eternity and pure potential</b><span style="font-weight: 400;">. If you have an address with a zero, you're off to a great start!</span></p>
+<p><span style="font-weight: 400;">The number is considered auspicious because the Chinese word "good" sounds similar to the sound of the number zero. Having a zero in your house address indicates balanced energy and unlimited possibilities.</span></p>
+<h4><b>Feng shui house number 1</b></h4>
+<p><span style="font-weight: 400;">If your address contains the number 1, feng shui suggests </span><b>new beginnings</b><span style="font-weight: 400;">. The number is strongly associated with independence, wisdom, and leadership.</span></p>
+<p><span style="font-weight: 400;">Having a 1 in your house number is a sign of </span><span style="font-weight: 400;">being prepared for a fresh start</span><span style="font-weight: 400;">. It proposes you should be a more goal-oriented, focused person and use your ambition and drive to succeed in life.</span></p>
+<h4><b>Feng shui house number 2</b></h4>
+<p><span style="font-weight: 400;">The meaning of the number 2 in feng shui is </span><a href="https://fengshuisteps.wordpress.com/2016/10/05/house-number-2/" target="_blank"><span style="font-weight: 400;">associated with marriage and partnership</span></a><span style="font-weight: 400;">. Having this number in your address might help build a home where cooperation, good communication, and collaboration are present.</span></p>
+<p><span style="font-weight: 400;">Chinese culture sees the number two as auspicious because of the popular belief that good things always come in pairs. The number two also means harmony and balanced energy, as in the yin and yang.</span></p>
+<p style="text-align: center;"><span style="font-weight: 400;"><img alt="Feng shui number 2" src="https://cdn.shopify.com/s/files/1/0326/2541/files/Address_number_2_is_considered_lucky_in_feng_shui_480x480.jpg?v=1699824355"></span></p>
+<div style="text-align: start;">
+<span style="font-weight: 400;"></span><br>
+</div>
+<div style="text-align: center;"><span style="font-weight: 400;">Source: modernhousenumbers.com</span></div>
+<div style="text-align: center;">
+<span style="font-weight: 400;"></span><br>
+</div>
+<h4><b>Feng shui house number 3</b></h4>
+<p><span style="font-weight: 400;">Chinese culture sees house number 3 as an indicator of creativity, expansion, and growth. Feng shui suggests that people with artistic talents live in houses with the number 3.</span></p>
+<p><span style="font-weight: 400;">The </span><a href="https://www.berlitz.com/blog/chinese-measure-words" target="_blank"><span style="font-weight: 400;">Chinese word for three</span></a><span style="font-weight: 400;"> is pronounced similarly to a word that translates to "life". Hence, the number represents the three stages of life. The number might also be connected to leaving a legacy, including signs to have children or helping the community.</span></p>
+<h4><b>Feng shui house number 6</b></h4>
+<p><span style="font-weight: 400;">The number 6 signifies </span><b>calmness, compassion, and caregiving</b><span style="font-weight: 400;">. In other words, living in a house with a number 6 is an excellent place to raise and spend time with family. </span></p>
+<p><span style="font-weight: 400;">The number 6 resembles a nurturing home environment with a loving and warm atmosphere. In addition, feng shui suggests that the number 6 brings a lifetime of good fortune.</span></p>
+<h4><b>Feng shui house number 8</b></h4>
+<p><span style="font-weight: 400;">The number 8 is </span><span style="font-weight: 400;">one of the luckiest numbers</span><span style="font-weight: 400;"> according to the feng shui numerology. It represents </span><b>wealth, good fortune, prosperity, and knowledge</b><span style="font-weight: 400;">.</span></p>
+<p><span style="font-weight: 400;">The number symbolizes abundance and success in all areas of your life. It especially emphasizes the importance of wisdom and growth. Consequently, the number 8 might mean you are a hard worker, ambitious, and have the ability to attract other people.</span></p>
+<p style="text-align: center;"><span style="font-weight: 400;"><img alt="Feng shui number 8" src="https://cdn.shopify.com/s/files/1/0326/2541/files/House_number_eight_is_the_luckiest_address_in_feng_shui_480x480.jpg?v=1699824533"></span></p>
+<p style="text-align: center;"><span style="font-weight: 400;"><span>Source: modernhousenumbers.com</span></span></p>
+<h4><b>Feng shui house number 9</b></h4>
+<p><span style="font-weight: 400;">The last, but equally important, single digit number in feng shui is 9. It represents many things associated with </span><b>accomplishments and completion</b><span style="font-weight: 400;">.</span></p>
+<p><span style="font-weight: 400;">In addition to accomplishment, the number 9 embodies transformation and positive changes. Living in a house with the number 9 should encourage you to reach for your goals and use and share your wisdom in both your personal and professional life.</span></p>
+<h3><b>Bagua (energy map) of house numbers</b></h3>
+<p><span style="font-weight: 400;">The bagua is an energy map of feng shui, offering a way to evaluate the energy field in the environment. Here is what the bagua says about the feng shui numbers.</span></p>
+<table>
+<tbody>
+<tr>
+<td>
+<p><b>Number</b></p>
+</td>
+<td>
+<p><b>Meaning</b></p>
+</td>
+<td>
+<p><b>Bagua Area</b></p>
+</td>
+<td>
+<p><b>Element</b></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><b>1</b></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">New beginnings</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Kan (career)</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Water</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><b>2</b></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Balance</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Kun (partnership)</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Yin Earth</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><b>3</b></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Self-expression</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Zhen (family)</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Yang Wood</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><b>4</b></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Stability</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Xun (wealth)</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Yin Wood</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><b>5</b></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Adventure</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Tai qi (health)</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Earth</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><b>6</b></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Patience and calmness</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Qian (helpful people)</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Yang Metal</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><b>7</b></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Solitude, contemplation</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Dui (children)</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Yin Metal</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><b>8</b></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Abundance</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Gen (knowledge)</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Yang Earth</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><b>9</b></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Accomplishment</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Li (frame)</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Fire</span></p>
+</td>
+</tr>
+</tbody>
+</table>
+<h2><b>Good Materials for House Numbers According to Feng Shui</b></h2>
+<p><span style="font-weight: 400;">Just like the numbers, the materials your address numbers are made from also play a fundamental role in feng shui. The types of house number materials feng shui recommends avoiding are stone and glass. They are not entirely bad but should be used moderately.</span></p>
+<p><span style="font-weight: 400;">Instead, </span><a href="https://www.modernhousenumbers.com/blogs/news/how-much-does-a-metal-sign-cost" target="_blank"><span style="font-weight: 400;">metal house numbers</span></a><span style="font-weight: 400;"> are preferable because they might improve the energy space. For instance, the high-quality aluminum house numbers will symbolize strength, stability, and clarity in your home.</span></p>
+<h2><b>Feng Shui Visual Appeal for House Address Number</b></h2>
+<p><span style="font-weight: 400;">In feng shui, the house numbers' visual appeal and placement play a crucial role in increasing the positive energy flow. Purchasing visually pleasing numbers that align with your style is significantly important.</span></p>
+<h3><b>Individual numbers</b></h3>
+<p><span style="font-weight: 400;">When purchasing a house number from our shop, you can choose </span><b>different styles, from modern to traditional</b><span style="font-weight: 400;">. First, </span><a href="https://www.modernhousenumbers.com/blogs/news/what-is-the-most-popular-font-for-address-numbers" target="_blank"><span style="font-weight: 400;">choose from seven stylish fonts</span></a><span style="font-weight: 400;">. Then, select from five, durable finishes to create contrast and visual appeal. </span></p>
+<p><span style="font-weight: 400;">Lastly, following the feng shui recommendations and available space, select the height and orientation of the numbers. You'll want to be sure that the size you choose works well with the space you have available, works with the architectural elements, and is large enough to be visible from a distance.</span></p>
+<h3><b>Number plaque</b></h3>
+<p><span style="font-weight: 400;">Aside from individual digits, we also offer </span><b>visually appealing <a title="Plaque" href="https://www.modernhousenumbers.com/products/plaque" target="_blank">number plaques</a></b><span style="font-weight: 400;">. You can build a custom one thanks to the variety of choices, such as the following:</span></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Three available fonts</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Circle, rectangle, and square shapes in different sizes</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Five different finishes</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Center, bottom or right alignment</span></li>
+</ul>
+<p style="text-align: center;"><span style="font-weight: 400;"><img alt="Address number plaques for good feng shui" src="https://cdn.shopify.com/s/files/1/0326/2541/files/Different_Types_of_Metal_Plaques_ddaefb1b-8ec3-44c4-be4e-3640f8fd3c36_480x480.jpg?v=1697180372"></span></p>
+<p style="text-align: center;"><span style="font-weight: 400;"><span>Source: modernhousenumbers.com</span></span></p>
+<h2><b>Ideal Feng Shui Placement of House Address Numbers</b></h2>
+<p><span style="font-weight: 400;">When considering the placement of your house numbers, it is ideal to put them near the main entrance or above it to enhance the principles of feng shui. Correct house number placement is believed to provide clear guidance to positive energy.</span></p>
+<p><span style="font-weight: 400;">Here are some other positioning considerations according to the orientation of your home.</span></p>
+<table>
+<tbody>
+<tr>
+<td>
+<p><b>Home Orientation</b></p>
+</td>
+<td>
+<p><b>House Numbers Placement</b></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">North-facing</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">The left side of the entrance</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">South-facing</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">The right side of the entrance</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">Corner lots</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">At an angle visible from both streets</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">Other orientations</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Near the main entrance or above it</span></p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><span style="font-weight: 400;">Once you pick the location you'd like to install your address numbers, take some time to understand the proper installation techniques. When you order from our store, we provide helpful, step-by-step instructions for installing the numbers. We will also send you a customized drilling template so you can install the house numbers with ease.</span></p>
+<p> <span style="font-weight: 400;">If you are in a hurry, but don't want to compromise on style or quality, check our </span><a title="QuickShip Numbers, Letters + Symbols" href="https://www.modernhousenumbers.com/products/quick-ship" target="_blank"><span style="font-weight: 400;">quickship numbers and letters</span></a>! Our QuickShip products will ship out in 24-48 hours<span style="font-weight: 400;">.</span></p>
+<div><span style="font-weight: 400;"><img style="display: block; margin-left: auto; margin-right: auto;" alt="Feng shui house number 2" src="https://cdn.shopify.com/s/files/1/0326/2541/files/Feng_shui_house_number_2_480x480.jpg?v=1698324198"></span></div>
+<div style="text-align: center;"><span style="font-weight: 400;">Source: modernhousenumbers.com</span></div>
+<h2><b>Conclusion</b></h2>
+<p><span style="font-weight: 400;">Now that you are familiar with the meanings of feng shui house numbers and how to place them to attract positive energy, it is time to order your new modern house numbers!  Attract positive energy to your home with stylish and handcrafted numbers, made just for you in the USA.</span></p>
+<p><span style="font-weight: 400;">If you want custom or personalized high-quality house numbers, you can work with our team to create a custom design for your own </span><span style="font-weight: 400;">numbers</span><span style="font-weight: 400;"> or </span><span style="font-weight: 400;">plaques</span><span style="font-weight: 400;">.<br></span></p>
+    </div>
+    </div>
+    <div class="post-tail">
+<div class="md:flex mb-24">
+              <div class="w-full text-center md:w-1/4 p-6 md:p-0">
+                <img loading="lazy" decoding="async" src="https://cms.modernhousenumbers.com/wp-content/uploads/2022/08/about_brandy.png" alt="Picture of the Author" class="mx-auto object-contain rounded-full"/>
+              </div>
+              <div class="w-full text-left md:w-3/4 pl-6">
+                <span class="text-xl mb-2 text-barlow" itemprop="author" itemscope itemtype="https://schema.org/Person">brandy mclain, author</span>
+                <p class="text-base font-light leading-tight">
+                  Brandy is an urban planner and site designer with experience at private &amp; non-profit organizations and has been responsible for land development and regional visioning projects. She holds a Bachelor of Architecture and Master in Urban Planning from the University of Arizona. Brandy is passionate about community involvement, anything handmade and holds fond memories of learning to sew at age five.
+                </p>
+                <p class="mt-6">
+                  You can learn more about Brandy on <a itemprop="url" href="https://www.linkedin.com/in/brandymclain" title="Brandy's Linked In Profile" target="_blank">LinkedIn</a>, at <a href="https://shoutoutsocal.com/meet-rick-brandy-mclain-architect-designer-craftsman/" title="An interview with Brandy at the ShoutOut SoCal website" target="_blank">ShoutOut SoCal</a>, or at the <a href="https://sdvoyager.com/interview/exploring-life-business-with-brandy-rick-mclain-of-modern-house-numbers-modernhousenumbers-com/" title="An interview with Brandy at the San Diego Voyager website" target="_blank">San Diego Voyager</a>.
+                </p>
+              </div>
+            </div>
+<div class="my-4 text-center">
+              <div class="text-sm font-semibold uppercase">You may also be interested in:</div>
+              <div class="flex flex-wrap justify-center"><div class="sm:w-1/2 md:w-1/3 md:px-2 py-4 md:pb-8">
+                      <a href="https://www.modernhousenumbers.com/blogs/news/install-large-mailbox-numbers-rural-mailboxes"><img loading="lazy" decoding="async" src="https://www.modernhousenumbers.com/cdn/shop/articles/installing-mailbox-address-numbers.jpg?crop=center&height=600&v=1797844066&width=600" class="object-contain animated pb-4 scroll-fade" alt="How to Install Large Mailbox Numbers on Rural Mailboxes"/></a>
+                      <div class="text-grayMediumLight uppercase">
+                        <div class="text-xs">12.21.26</div>
+                        <div class="my-1 text-xs text-grayMediumLight tagwrapper"></div>
+                      </div>
+                      <h3 class="text-blogserif text-xl leading-7 font-semibold mt-4 mb-4 normal-case"><a href="https://www.modernhousenumbers.com/blogs/news/install-large-mailbox-numbers-rural-mailboxes">How to Install Large Mailbox Numbers on Rural Mailboxes</a></h3>
+                      <div class="text-sm">
+                        <p>
+Installing large mailbox numbers on rural mailboxes means selecting compliant, high-visibility numbers, preparing the surface correctly, and securing them with materials rated for outdoor conditions.
+This guide covers USPS compliance and visibility standards, tools and materials, surface preparation, step-by-step installation, long-term maintenance, and how architect-designed numbers improve b...</p>
+                        <br/><a href="https://www.modernhousenumbers.com/blogs/news/install-large-mailbox-numbers-rural-mailboxes" class="text-black inline-block mt-4 bg-grayLight py-1 text-xs tracking-wide px-4 hover:text-white hover:bg-gray" title="read more!">READ MORE</a>
+                      </div>
+                    </div><div class="sm:w-1/2 md:w-1/3 md:px-2 py-4 md:pb-8">
+                      <a href="https://www.modernhousenumbers.com/blogs/news/best-materials-for-outdoor-mailbox-numbers"><img loading="lazy" decoding="async" src="https://www.modernhousenumbers.com/cdn/shop/articles/best-outdoor-mailbox-number-materials.jpg?crop=center&height=600&v=1797447193&width=600" class="object-contain animated pb-4 scroll-fade" alt="Best Materials for Outdoor Mailbox Numbers: Comparison Guide"/></a>
+                      <div class="text-grayMediumLight uppercase">
+                        <div class="text-xs">12.16.26</div>
+                        <div class="my-1 text-xs text-grayMediumLight tagwrapper"></div>
+                      </div>
+                      <h3 class="text-blogserif text-xl leading-7 font-semibold mt-4 mb-4 normal-case"><a href="https://www.modernhousenumbers.com/blogs/news/best-materials-for-outdoor-mailbox-numbers">Best Materials for Outdoor Mailbox Numbers: Comparison Guide</a></h3>
+                      <div class="text-sm">
+                        <p>
+Outdoor mailbox numbers are a functional exterior detail that must withstand sun, rain, temperature swings, and in some climates, salt air, while remaining legible and visually intentional. The material you choose determines how long numbers last, how much upkeep they require, and how well they complement your home's exterior.
+This guide covers why material selection matters, how the most comm...</p>
+                        <br/><a href="https://www.modernhousenumbers.com/blogs/news/best-materials-for-outdoor-mailbox-numbers" class="text-black inline-block mt-4 bg-grayLight py-1 text-xs tracking-wide px-4 hover:text-white hover:bg-gray" title="read more!">READ MORE</a>
+                      </div>
+                    </div><div class="sm:w-1/2 md:w-1/3 md:px-2 py-4 md:pb-8">
+                      <a href="https://www.modernhousenumbers.com/blogs/news/reflective-mailbox-numbers-requirements-and-benefits"><img loading="lazy" decoding="async" src="https://www.modernhousenumbers.com/cdn/shop/articles/high-visibility-mailbox-address-numbers.jpg?crop=center&height=600&v=1797097464&width=600" class="object-contain animated pb-4 scroll-fade" alt="Reflective Mailbox Numbers: Are They Required and Worth It?"/></a>
+                      <div class="text-grayMediumLight uppercase">
+                        <div class="text-xs">12.12.26</div>
+                        <div class="my-1 text-xs text-grayMediumLight tagwrapper"></div>
+                      </div>
+                      <h3 class="text-blogserif text-xl leading-7 font-semibold mt-4 mb-4 normal-case"><a href="https://www.modernhousenumbers.com/blogs/news/reflective-mailbox-numbers-requirements-and-benefits">Reflective Mailbox Numbers: Are They Required and Worth It?</a></h3>
+                      <div class="text-sm">
+                        <p>
+Reflective mailbox numbers are address numerals manufactured with retroreflective materials that return incoming light directly toward its source, such as a driver's headlights. Unlike standard painted digits, retroreflective surfaces redirect light with precision, making addresses dramatically more readable at night and in adverse weather without any powered fixture.
+This guide covers how ref...</p>
+                        <br/><a href="https://www.modernhousenumbers.com/blogs/news/reflective-mailbox-numbers-requirements-and-benefits" class="text-black inline-block mt-4 bg-grayLight py-1 text-xs tracking-wide px-4 hover:text-white hover:bg-gray" title="read more!">READ MORE</a>
+                      </div>
+                    </div></div>
+            </div>
+    <div class="text-center md:text-left mb-12"><a class="post-back" href="https://www.modernhousenumbers.com/blogs/news">&laquo; BACK</a></div>
+    </div>
+  </article>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+
+      <nav class="foot-col" aria-label="Shop">
+        <h3>Shop</h3>
+        <ul>
+          <li><a href="https://www.modernhousenumbers.com/products/house-numbers-letters">Numbers + Letters</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/quick-ship">QuickShip</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/plaque">Plaques</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/restroom-signs">Restroom Signs</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/mailbox-numbers-letters">Decals</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/custom">Custom</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/gift-card">Gift Cards</a></li>
+          <li><a href="/">Trade</a></li>
+        </ul>
+      </nav>
+
+      <nav class="foot-col" aria-label="Help">
+        <h3>Help</h3>
+        <ul>
+          <li><a href="https://www.modernhousenumbers.com/pages/contact">Contact Us</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/installation">Installation</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/faqs">FAQs</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/resources">Resources</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/resources#design-guides">Design Guides</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/resources#specifications">Specifications</a></li>
+          <li><a href="https://app.modernhousenumbers.com/">Trade Portal</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/trade-program-signup">Trade Program Signup</a></li>
+        </ul>
+      </nav>
+
+      <nav class="foot-col" aria-label="About">
+        <h3>About</h3>
+        <ul>
+          <li><a href="https://www.modernhousenumbers.com/pages/our-story">Our Story</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/gallery">Gallery</a></li>
+          <li><a href="https://www.modernhousenumbers.com/blogs/news">Blog</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/sustainability">Sustainability</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/recycle-it">Recycle It</a></li>
+          <li><a href="https://cms.modernhousenumbers.com/partner/">Collaborate</a></li>
+        </ul>
+      </nav>
+
+      <div class="foot-col foot-signup">
+        <div class="foot-social">
+        <a href="https://www.instagram.com/modernhousenumbers/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.05 1.8.25 2.2.42.6.2 1 .46 1.4.9.44.43.7.83.9 1.4.17.4.37 1 .42 2.2.06 1.3.07 1.7.07 4.9s0 3.6-.07 4.9c-.05 1.2-.25 1.8-.42 2.2-.2.6-.46 1-.9 1.4-.43.44-.83.7-1.4.9-.4.17-1 .37-2.2.42-1.3.06-1.7.07-4.9.07s-3.6 0-4.9-.07c-1.2-.05-1.8-.25-2.2-.42-.6-.2-1-.46-1.4-.9-.44-.43-.7-.83-.9-1.4-.17-.4-.37-1-.42-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.9c.05-1.2.25-1.8.42-2.2.2-.6.46-1 .9-1.4.43-.44.83-.7 1.4-.9.4-.17 1-.37 2.2-.42C8.4 2.2 8.8 2.2 12 2.2zm0 5.4a4.4 4.4 0 1 0 0 8.8 4.4 4.4 0 0 0 0-8.8zm0 7.2a2.8 2.8 0 1 1 0-5.6 2.8 2.8 0 0 1 0 5.6zm5.6-7.4a1 1 0 1 1-2 0 1 1 0 0 1 2 0z"/></svg></a>
+        <a href="https://www.facebook.com/modernhousenumbers" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.25-1.5 1.55-1.5h1.65V3.6c-.29-.04-1.27-.13-2.41-.13-2.38 0-4.01 1.45-4.01 4.12V9.9H7.6V13h2.68v8h3.22z"/></svg></a>
+        <a href="https://www.pinterest.com/modernhousenumbers/" target="_blank" rel="noopener" aria-label="Pinterest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.65 19.3c-.09-.78-.17-1.98.03-2.83.18-.78 1.19-4.98 1.19-4.98s-.3-.6-.3-1.5c0-1.4.82-2.45 1.83-2.45.86 0 1.28.65 1.28 1.43 0 .87-.56 2.17-.84 3.38-.24 1.01.5 1.83 1.5 1.83 1.8 0 3.19-1.9 3.19-4.65 0-2.43-1.75-4.13-4.24-4.13-2.89 0-4.59 2.17-4.59 4.4 0 .88.34 1.81.76 2.32.08.1.1.19.07.29l-.28 1.15c-.05.18-.15.22-.34.13-1.26-.59-2.05-2.43-2.05-3.92 0-3.19 2.32-6.12 6.68-6.12 3.51 0 6.24 2.5 6.24 5.84 0 3.49-2.2 6.29-5.25 6.29-1.03 0-1.99-.53-2.32-1.17l-.63 2.4c-.23.88-.85 1.99-1.26 2.66A10 10 0 1 0 12 2z"/></svg></a>
+        <a href="https://www.houzz.com/professionals/building-supplies/modern-house-numbers-pfvwus-pf~1988483036" target="_blank" rel="noopener" aria-label="Houzz"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2h4.4v5.3L20 10.6V22h-6.9v-5.2h-2.2V22H4V2z"/></svg></a>
+        <a href="https://www.youtube.com/@modernhousenumbers" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2s-.2-1.4-.8-2c-.75-.8-1.6-.8-2-.85C16 4.2 12 4.2 12 4.2h-.01s-4 0-6.8.2c-.4.05-1.24.05-2 .85-.6.6-.79 2-.79 2S2.2 8.8 2.2 10.5v1.6c0 1.65.2 3.3.2 3.3s.19 1.4.79 2c.76.8 1.76.78 2.21.86 1.6.15 6.6.2 6.6.2s4 0 6.8-.21c.4-.05 1.25-.05 2-.85.6-.6.8-2 .8-2s.2-1.65.2-3.3v-1.6c0-1.65-.2-3.3-.2-3.3zM10 14.6V8.9l5.2 2.86L10 14.6z"/></svg></a>
+        </div>
+        <h3>Sign me up</h3>
+        <p>Get exclusive access to new products and deals. Unsubscribe at any time.</p>
+        <form method="get" action="https://www.modernhousenumbers.com/pages/trade-program-signup">
+          <label class="skip" for="foot-email">Email</label>
+          <input id="foot-email" name="email" type="email" placeholder="email" autocomplete="email" required>
+          <button type="submit">Sign up</button>
+        </form>
+      </div>
+
+    </div>
+
+    <div class="foot-legal">
+      <span>&copy; 2025 Modern House Numbers</span>
+      <span>Proudly Made in USA</span>
+      <a href="https://www.modernhousenumbers.com/policies/refund-policy">Policies</a>
+      <a href="https://www.modernhousenumbers.com/policies/privacy-policy">Privacy</a>
+      <a href="https://www.modernhousenumbers.com/pages/accessibility">Accessibility</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
