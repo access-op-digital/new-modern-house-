@@ -1,0 +1,1339 @@
+<!DOCTYPE html>
+<!--
+  REVIEW DRAFT on a copy of the Modern House Numbers blog post
+  Static replica of https://www.modernhousenumbers.com/blogs/news/how-to-install-house-numbers-the-easy-way
+  Article copy, author box and related posts: live post, copied 2026-12-31, unchanged. Added: the answer box under the H1.
+  Change the text in mhn-font-picker/build/answer_boxes.py and run build_answer_boxes.py.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Install House Numbers in the Easy Way</title>
+<meta name="description" content="Simple guide to mounting address signs with accurate spacing and alignment, using basic tools for a clean, professional look that stands out from the street.">
+<link rel="canonical" href="https://www.modernhousenumbers.com/blogs/news/how-to-install-house-numbers-the-easy-way">
+<meta name="robots" content="noindex,nofollow">
+<!-- Preview deployment: noindex so this copy never competes with the live post it replicates. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Muli:400,600,700%7CBarlow:200,300,400,500,600,700%7CLibre+Baskerville">
+<style>
+:root{
+  --ink:#393838;--orange:#f36a10;--orange-dk:#d65c0c;--line-soft:#e9e9eb;--maxw:1180px;
+  --head:Barlow,Helvetica,Arial,sans-serif;--body:Muli,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--body);font-size:16px;line-height:1.5;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+a{color:var(--ink);text-decoration:none}
+img{max-width:100%;display:block}
+.container{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+
+/* ---- header ---- */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.96);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line-soft)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:74px}
+.nav .logo img{height:38px;width:auto}
+.nav-links{display:flex;gap:1.6rem;align-items:center}
+.nav-links a{font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--ink)}
+.nav-links a:hover{color:var(--orange)}
+.nav-links a[aria-current]{color:var(--orange)}
+@media(max-width:900px){.nav-links{display:none}}
+
+
+/* ---- footer: dark, three link columns + signup, as on the live site ---- */
+.site-footer{background:#2b2b2b;color:#d9d7d4;padding:44px 0 28px;font-size:.8rem}
+.foot-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+@media(min-width:900px){.foot-grid{grid-template-columns:repeat(3,1fr) 1.4fr;gap:36px}}
+@media(max-width:620px){.foot-grid{grid-template-columns:repeat(2,1fr)}}
+.foot-col h3{font-family:var(--body);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;
+  font-weight:700;color:#fff;margin:0 0 .8rem}
+.foot-col ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.4rem}
+.foot-col a{color:#d9d7d4;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.foot-col a:hover{color:var(--orange)}
+.foot-signup p{font-size:.74rem;color:#b5b2ae;margin:0 0 .7rem}
+.foot-signup input{width:100%;padding:.5rem .6rem;border:1px solid #4a4a4a;background:#232323;
+  color:#fff;font-family:var(--body);font-size:.8rem;border-radius:0}
+.foot-signup button{margin-top:.6rem;width:100%;padding:.55rem 1rem;border:0;background:var(--orange);
+  color:#fff;font-family:var(--body);font-size:.72rem;font-weight:700;letter-spacing:.14em;
+  text-transform:uppercase;cursor:pointer}
+.foot-signup button:hover{background:var(--orange-dk)}
+.foot-social{display:flex;gap:.9rem;margin-bottom:1rem}
+.foot-social a{color:#d9d7d4}.foot-social svg{width:17px;height:17px;fill:currentColor}
+.foot-social a:hover{color:var(--orange)}
+.foot-legal{display:flex;flex-wrap:wrap;gap:1.2rem;margin-top:32px;padding-top:18px;
+  border-top:1px solid #3d3d3d;font-size:.72rem;color:#b5b2ae}
+.foot-legal a{color:#b5b2ae}.foot-legal a:hover{color:var(--orange)}
+
+
+/* ---- blog post, measured from the live post at 1280 and 375 px ---- */
+.post{font-family:var(--body);font-size:16px;line-height:1.5;color:var(--ink)}
+.post h1,.post h2,.post h3,.post p,.post ul,.post ol{margin:0;padding:0}
+.post img{display:block;max-width:100%;height:auto}
+.post-wrap{max-width:768px;margin:0 auto;padding:12px 8px 24px}
+@media(min-width:768px){.post-wrap{padding-left:48px;padding-right:48px}}
+.post-meta{color:rgba(183,182,182,.75);text-align:left}
+.post-return{color:var(--orange);margin-bottom:24px}
+.post-return a{color:var(--orange)}
+.post-date{font-size:12px;line-height:18px}
+.post-rule{width:96px;height:9px;border-bottom:1px solid rgba(183,182,182,.75)}
+.post-h1{margin:16px 0;font-family:"Libre Baskerville","Palatino Linotype",Palatino,Baskerville,Georgia,serif;
+  font-size:28.8px;font-weight:300;line-height:1.2;text-align:left;color:var(--ink)}
+@media(min-width:768px){.post-h1{font-size:35.2px}}
+.post .shopifycontent{margin-bottom:48px;font-size:18px;line-height:27px;text-align:left}
+.post .shopifycontent p{margin:0 0 16px;line-height:1.5}
+.post .shopifycontent h2{margin:24px 0 12px;font-family:var(--body);font-size:24px;font-weight:500;line-height:24px}
+.post .shopifycontent h3{margin:24px 0 48px;font-family:var(--head);font-size:24px;font-weight:700;line-height:36px;text-transform:uppercase}
+.post .shopifycontent ul{list-style:disc;margin:0 0 2em 20px}
+.post .shopifycontent ol{list-style:none}
+.post .shopifycontent img{margin-bottom:1em}
+.post .shopifycontent a,.post p a{font-weight:600;text-decoration:underline;color:var(--ink)}
+.post .shopifycontent a:hover,.post p a:hover{color:var(--orange)}
+.post-back{display:inline-block;margin-top:16px;padding:4px 16px;background:#f0f0f0;color:#000;
+  font-size:12px;line-height:18px;letter-spacing:.3px}
+.post-back:hover{background:var(--ink);color:#fff}
+
+/* ---- the theme utilities the author box and related posts use ---- */
+.post .flex{display:flex}.post .flex-wrap{flex-wrap:wrap}.post .justify-center{justify-content:center}
+.post .w-full{width:100%}.post .mx-auto{margin-left:auto;margin-right:auto}
+.post .text-left{text-align:left}.post .text-center{text-align:center}
+.post .p-6{padding:1.5rem}.post .pl-6{padding-left:1.5rem}.post .py-4{padding-top:1rem;padding-bottom:1rem}
+.post .py-1{padding-top:.25rem;padding-bottom:.25rem}.post .px-4{padding-left:1rem;padding-right:1rem}.post .pb-4{padding-bottom:1rem}
+.post .my-1{margin-top:.25rem;margin-bottom:.25rem}.post .my-4{margin-top:1rem;margin-bottom:1rem}
+.post .mt-4{margin-top:1rem}.post .mb-4{margin-bottom:1rem}.post .mt-6{margin-top:1.5rem}.post .mb-2{margin-bottom:.5rem}
+.post .mb-12{margin-bottom:3rem}.post .mb-24{margin-bottom:6rem}
+.post .text-xs{font-size:.75rem}.post .text-sm{font-size:.875rem}.post .text-base{font-size:1rem}.post .text-xl{font-size:1.25rem}
+.post .leading-7{line-height:1.75rem}.post .leading-tight{line-height:1.25}
+.post .font-light{font-weight:300}.post .font-semibold{font-weight:600}
+.post .uppercase{text-transform:uppercase}.post .normal-case{text-transform:none}.post .tracking-wide{letter-spacing:.025em}
+.post .inline-block{display:inline-block}.post .rounded-full{border-radius:9999px}.post .object-contain{object-fit:contain}
+.post .text-barlow{font-family:Barlow,Helvetica,Arial,sans-serif}
+.post .text-blogserif{font-family:"Libre Baskerville","Palatino Linotype",Palatino,Baskerville,Georgia,serif}
+.post .text-grayMediumLight{color:rgba(183,182,182,.75)}.post .text-black{color:#000}
+.post .bg-grayLight{background:#f0f0f0}
+.post .hover\:text-white:hover{color:#fff}.post .hover\:bg-gray:hover{background:var(--ink)}
+.post h3.text-blogserif a{color:var(--ink)}
+@media(min-width:640px){.post .sm\:w-1\/2{width:50%}}
+@media(min-width:768px){
+  .post .md\:flex{display:flex}.post .md\:p-0{padding:0}.post .md\:px-2{padding-left:.5rem;padding-right:.5rem}
+  .post .md\:pb-8{padding-bottom:2rem}.post .md\:w-1\/4{width:25%}.post .md\:w-3\/4{width:75%}.post .md\:w-1\/3{width:33.333333%}
+  .post .md\:text-left{text-align:left}
+}
+
+
+/* ---- phones ---- */
+.nav-mobile{display:none;position:relative}
+@media(max-width:900px){
+  .nav-mobile{display:block;flex:0 0 auto}
+  .nav-mobile summary{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 2px 0 8px;list-style:none;cursor:pointer;
+    font-size:.82rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+  .nav-mobile summary::-webkit-details-marker{display:none}
+  .nav-burger{position:relative;display:block;width:18px;height:2px;background:var(--ink)}
+  .nav-burger::before,.nav-burger::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink)}
+  .nav-burger::before{top:-6px}.nav-burger::after{top:6px}
+  .nav-mobile nav{position:absolute;right:0;top:calc(100% + 16px);z-index:70;min-width:210px;padding:6px 0;background:#fff;
+    border:1px solid var(--line-soft);box-shadow:0 10px 28px rgba(57,56,56,.14)}
+  .nav-mobile nav a{display:block;padding:13px 20px;font-size:.85rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+  .nav-mobile nav a:hover{color:var(--orange)}
+  /* The wide logo (1156 x 112) keeps its proportions and shrinks to fit beside the menu. */
+  .nav .logo{flex:1 1 auto;min-width:0;display:flex;align-items:center;min-height:44px}
+  .nav .logo img{width:auto;height:auto;max-width:100%;max-height:38px}
+}
+/* Bigger tap areas, same look. */
+.post-return a{display:inline-block;padding:12px 0;margin:-12px 0}
+.post a.bg-grayLight,.post .post-back{position:relative}
+.post a.bg-grayLight::after,.post .post-back::after{content:"";position:absolute;left:0;right:0;top:-9px;bottom:-9px}
+/* The live theme draws the author photo in a 3:2 box (312 x 208 on a phone, 168 x 112 on desktop). */
+.post .md\:flex.mb-24 img{width:100%;aspect-ratio:3/2;object-fit:contain}
+@media(max-width:620px){
+  .foot-col h3{font-size:.8rem}
+  .foot-col ul{gap:0}
+  .foot-col a{display:inline-block;padding:12px 0;font-size:.8rem}
+  /* Full-size social tap targets need the whole row, so the signup block spans both columns. */
+  .foot-signup{grid-column:1/-1}
+  .foot-signup p{font-size:.85rem}
+  .foot-signup input{min-height:44px;font-size:16px}
+  .foot-signup button{min-height:44px;font-size:.8rem}
+  .foot-social{gap:2px;margin-left:-13px}
+  .foot-social a{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px}
+  .foot-legal{gap:0 18px;font-size:.8rem}
+  .foot-legal a{display:inline-block;padding:12px 0}
+}
+
+
+/* ---- article + sticky font picker: the picker stays beside the article and stops where the article ends ---- */
+.post-wrap.has-side{max-width:1156px}
+.post-cols{display:grid;grid-template-columns:minmax(0,1fr)}
+.post-cols .mhnfp{margin:0 0 28px}
+.post-cols .shopifycontent{margin-bottom:0}
+.post .post-h1{margin:16px 0}
+.post-tail{max-width:672px;margin-top:48px}
+.post .shopifycontent h2 img{margin-top:12px}
+@media(min-width:1000px){
+  .post-cols{grid-template-columns:minmax(0,672px) 356px;column-gap:32px}
+  .post-cols .post-head{grid-column:1;grid-row:1}
+  .post-cols .shopifycontent{grid-column:1;grid-row:2}
+  .post-cols .mhnfp{grid-column:2;grid-row:1 / span 2;margin:0}
+}
+@media(min-width:1000px) and (max-width:1099px){.post-cols{column-gap:28px;grid-template-columns:minmax(0,1fr) 330px}.post-wrap.has-side{padding-left:24px;padding-right:24px}}
+.post-cols.is-top{display:block}
+.post-cols.is-top .mhnfp{margin:0 0 28px}
+
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;z-index:200;background:#fff;padding:.7rem 1rem;border:2px solid var(--orange)}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="https://www.modernhousenumbers.com" aria-label="Modern House Numbers home">
+      <img src="https://www.modernhousenumbers.com/cdn/shop/t/16/assets/logo_wide.png"
+           alt="Modern House Numbers" width="180" height="38">
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="https://www.modernhousenumbers.com/collections/all">Shop</a>
+      <a href="https://www.modernhousenumbers.com/pages/gallery">Gallery</a>
+      <a href="https://www.modernhousenumbers.com/pages/resources">Resources</a>
+      <a href="/trade">Trade</a>
+      <a href="https://www.modernhousenumbers.com/pages/our-story">About</a>
+    </nav>
+    <details class="nav-mobile">
+      <summary><span class="nav-burger" aria-hidden="true"></span>Menu</summary>
+      <nav aria-label="Mobile"><a href="https://www.modernhousenumbers.com/collections/all">Shop</a><a href="https://www.modernhousenumbers.com/pages/gallery">Gallery</a><a href="https://www.modernhousenumbers.com/pages/resources">Resources</a><a href="/trade">Trade</a><a href="https://www.modernhousenumbers.com/pages/our-story">About</a></nav>
+    </details>
+  </div>
+</header>
+
+<main id="main" class="post">
+<div class="post-wrap">
+  <article itemscope itemtype="https://schema.org/BlogPosting">
+    <div class="post-cols is-top">
+    <div class="post-head">
+      <div class="post-meta">
+        <div class="post-return">&laquo; <a href="https://www.modernhousenumbers.com/blogs/news">Return to Blog</a></div>
+        <div class="post-date">04.22.25</div>
+        <div class="post-rule"></div>
+      </div>
+      <h1 class="post-h1" itemprop="name">How to Install House Numbers in the Easy Way</h1>
+    </div>
+    <div class="shopifycontent blog" itemprop="articleBody">
+<div style="background: #7C832D; color: #ffffff; text-align: center; padding: 44px 9%; margin: 0 0 2em;">
+<p style="margin: 0; line-height: 1.8; color: #ffffff;">To install house numbers, level and tape the template (or measure spacing directly), drill pilot holes matched to the wall material and hardware, and mount either flush against the wall or floating on spacers.</p>
+<ul style="margin: 1em auto 0; padding-left: 1.4em; max-width: 560px; text-align: left; line-height: 1.8; list-style: disc;">
+<li>Pick a well-lit spot with a clear view from the street</li>
+<li>Use a hammer drill and masonry bit for brick, stone, or concrete</li>
+<li>Mark the stud depth on the drill bit with painter's tape</li>
+<li>Test the fit, then set the studs with exterior-grade epoxy</li>
+<li>Use mounting tape only on smooth surfaces, such as metal doors</li>
+</ul>
+</div>
+<!--div class="text-grayMediumLight mb-2">by sam stone</div-->
+
+                
+                <div style="text-align: left;"><img style="float: none;" alt="Install House Numbers" src="https://cdn.shopify.com/s/files/1/0326/2541/files/How_to_Install_House_Numbers_the_Easy_Way_23_11zon.webp?v=1747929435"></div>
+<p dir="ltr"><span>Clear and visible <a href="https://www.modernhousenumbers.com/"><strong>house numbers</strong></a> are not just a design choice. They are essential for navigation, safety, and curb appeal. Whether for homeowners, property managers, or contractors, ensuring that house numbers are properly installed can improve first impressions and make a property more functional.</span></p>
+<p dir="ltr"><span>For businesses delivering packages or emergency services responding to a call, every second counts. Well-placed, easy-to-read numbers eliminate confusion and enhance efficiency.</span></p>
+<p dir="ltr"><span>This guide simplifies the process of installing house numbers, offering a practical, professional approach suited for DIY enthusiasts and industry professionals alike. You will learn the best materials, techniques, and strategies for a clean, secure, and long-lasting installation.</span></p>
+<h2 dir="ltr"><strong>Materials and Tools You Need<br></strong></h2>
+<p><span><img alt="" src="https://cdn.shopify.com/s/files/1/0326/2541/files/Materials_and_Tools_You_Need.jpg?v=1745124630"></span><span style="font-size: 0.875rem;">Before you begin, having the right materials and tools is essential for a seamless installation. Using high-quality products ensures durability, precision, and a professional finish.</span></p>
+<h4 dir="ltr"><strong>Essential Materials</strong></h4>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><strong>House numbers</strong><span><strong>:</strong> Available in metal, acrylic, ceramic, or wood. Choose a finish that complements your exterior.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><strong>Mounting hardware</strong><span><strong>:</strong> Studs, nails, or adhesive, depending on the surface and type of house number.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><strong>Spacers (optional)</strong><span><strong>:</strong> Used for a floating effect, preventing moisture damage and adding depth.</span><span><br></span></p>
+</li>
+</ul>
+<h4 dir="ltr"><strong>Required Tools</strong></h4>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><strong>Drill and drill bits</strong><span><strong>: </strong>Needed for securing numbers to wood, brick, or stucco. Choose a bit size that matches your screws.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><strong>Screwdriver</strong><span><strong>: </strong>For tightening screws into place without stripping them.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><strong>Level</strong><span><strong>:</strong> Ensures numbers are perfectly straight for a polished, professional appearance.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><strong>Tape measure</strong><span><strong>: </strong>Helps in spacing numbers evenly and maintaining alignment. Our products come with a professionally spaced drilling template, which takes the guesswork out of spacing.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><strong>Pencil or chalk</strong><span><strong>:</strong> For marking placement before drilling or securing.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><strong>Adhesive (if applicable)</strong><span><strong>:</strong> Clear exterior fast drying exterior-grade epoxy.</span></p>
+</li>
+</ul>
+<p dir="ltr"><span>Invest or rent high-quality tools and materials to ensure a sturdy, long-lasting installation. Proper planning at this stage prevents errors and rework, saving time and effort.</span></p>
+<h2 dir="ltr"><strong>Step 1: Choosing the Right House Numbers<br></strong></h2>
+<p><span><img alt="" src="https://cdn.shopify.com/s/files/1/0326/2541/files/Right_House_Numbers.jpg?v=1745124777"></span><span style="font-size: 0.875rem;">Selecting the right house numbers is not just about function but also about enhancing your home’s exterior. The right choice improves visibility, complements architectural style, and adds a professional finish.</span></p>
+<h4 dir="ltr"><strong>Consider the Material</strong></h4>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><strong>Metal</strong><span><strong>:</strong> Durable and weather-resistant. Brass, stainless steel, and aluminum offer a sleek, modern look. Ideal for longevity.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><strong>Acrylic or Plastic</strong><span><strong>: </strong>Lightweight, cost-effective, and available in various colors. Ideal for contemporary homes, but a shorter lifespan.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><strong>Wood</strong><span><strong>:</strong> Offers a rustic charm but requires sealing for outdoor durability.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><strong>Ceramic or Tile</strong><span><strong>: </strong>Decorative and stylish, often used for Mediterranean or Spanish-style homes.</span><span><br></span></p>
+</li>
+</ul>
+<h4 dir="ltr"><strong>Select the Right Size</strong></h4>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Numbers should be large enough to be visible from the street.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>The ideal height is between 4 to 6 inches for single-family homes. Larger properties may require bigger numbers. Make sure to check your local building codes to ensure you meet requirements.</span><span><br></span></p>
+</li>
+</ul>
+<h4 dir="ltr"><strong>Choose a Font and Style</strong></h4>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Bold and sans-serif fonts</span><span> improve readability from a distance.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Traditional serif fonts</span><span> add elegance to classic and historic homes.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Modern minimalist fonts</span><span> accent sleek contemporary exteriors.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Script fonts</span><span> should be avoided as they reduce legibility.</span><span><br></span></p>
+</li>
+</ul>
+<h4 dir="ltr"><strong>Pick the Right Color and Finish</strong></h4>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>High contrast between numbers and background is essential.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Matte black or white provides clear visibility on a contrasting background.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Polished brass, chrome, or bronze adds a premium touch but may require maintenance.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Reflective or illuminated numbers improve nighttime visibility.</span><span><br></span></p>
+</li>
+</ul>
+<h4 dir="ltr"><strong>Ensure Weather Resistance</strong></h4>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Choose numbers with rust-proof and UV-resistant coatings for durability.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>If using adhesive-backed numbers, ensure they are weatherproof to prevent peeling.</span><span><br></span></p>
+</li>
+</ul>
+<p dir="ltr">The right selection sets the foundation for a visually appealing and long-lasting installation. With your house numbers chosen, it is time to determine the perfect location for them. You can refer to <a href="https://www.modernhousenumbers.com/blogs/news/best-placement-tips-for-house-numbers-and-letters"><strong data-start="2048" data-end="2171">best placement tips for house number</strong></a> to help with that.</p>
+<h2 dir="ltr"><strong>Step 2: Determining the Best Location for House Numbers</strong></h2>
+<div style="text-align: left;"><img src="https://cdn.shopify.com/s/files/1/0326/2541/files/Best_Location_for_House_Numbers_16_11zon_b2a14f88-0f61-4e0e-b0e2-48b3c4e8ed33.webp?v=1747926797" alt="Best Location for House Numbers" style="margin-bottom: 16px; float: none;"></div>
+<p><span style="font-size: 0.875rem;">Choosing the right placement for house numbers is critical. Proper positioning ensures that visitors, delivery drivers, and emergency responders can find your home quickly. Strategic placement also enhances curb appeal and integrates seamlessly with your home’s exterior design.</span></p>
+<h4 dir="ltr"><strong>Key Factors to Consider:</strong></h4>
+<h5 dir="ltr"><strong>Visibility from the Street</strong></h5>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>House numbers should be clearly visible from a distance, even in low light.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Avoid placing numbers behind bushes, trees, or decorative elements that obstruct the view.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Consider the usual line of sight for pedestrians and vehicles approaching your home.</span><span><br></span></p>
+</li>
+</ul>
+<h5 dir="ltr"><strong>Common Placement Areas</strong></h5>
+<ol>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><strong>Front Door or Entryway</strong><span><br></span></p>
+</li>
+<ul>
+<li dir="ltr" aria-level="2">
+<p dir="ltr" role="presentation"><span>The most traditional and common placement.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="2">
+<p dir="ltr" role="presentation"><span>Ensure numbers contrast with the background for maximum visibility.</span><span><br></span></p>
+</li>
+</ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><strong>Mailbox or Mailbox Post</strong><span><br></span></p>
+</li>
+<ul>
+<li dir="ltr" aria-level="2">
+<p dir="ltr" role="presentation"><span>Ideal for homes set back from the street.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="2">
+<p dir="ltr" role="presentation"><span>Numbers should be on both sides of the post for visibility from different directions.</span><span><br></span></p>
+</li>
+</ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><strong>Fence or Gate</strong><span><br></span></p>
+</li>
+<ul>
+<li dir="ltr" aria-level="2">
+<p dir="ltr" role="presentation"><span>Works well for large properties with perimeter fencing.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="2">
+<p dir="ltr" role="presentation"><span>Choose a spot near the main entrance for easy identification.</span><span><br></span></p>
+</li>
+</ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><strong>Garage or Driveway Entrance</strong><span><br></span></p>
+</li>
+<ul>
+<li dir="ltr" aria-level="2">
+<p dir="ltr" role="presentation"><span>Effective for homes with long driveways or side entrances.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="2">
+<p dir="ltr" role="presentation"><span>Use lighting or reflective numbers to improve night visibility.</span><span><br></span></p>
+</li>
+</ul>
+</ol>
+<h5 dir="ltr"><strong>Height and Alignment</strong></h5>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>The ideal mounting height is between 4 and 6 feet above the ground.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Numbers should be level and evenly spaced for a professional look.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Use a pre-spaced drilling template or pre-mark spots with tape to ensure correct positioning before installation.</span><span><br></span></p>
+</li>
+</ul>
+<h5 dir="ltr"><strong>Lighting Considerations</strong></h5>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>If the location is dimly lit, install a small spotlight or choose backlit house numbers.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Solar-powered or LED-lit numbers are energy-efficient options for nighttime visibility.</span><span><br></span></p>
+</li>
+</ul>
+<p dir="ltr"><span>With the right location determined, the next step is to measure and mark the placement accurately to ensure a precise and seamless installation.</span></p>
+<h2 dir="ltr"><span>Step 3: Measuring and Marking for Precise Placement</span></h2>
+<p><span><img alt="" src="https://cdn.shopify.com/s/files/1/0326/2541/files/Measuring_and_Marking_for_Precise.jpg?v=1745125114"></span><span style="font-size: 0.875rem;">Now that you have chosen the best location for your house numbers, it is time to measure and mark their placement accurately. Precision at this stage ensures a clean, professional look and prevents mistakes that could make the numbers appear uneven or misaligned.</span></p>
+<h4 dir="ltr"><strong>Why Accurate Measurements Matter</strong></h4>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Proper spacing enhances readability from a distance.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Even alignment improves visual appeal and maintains symmetry.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Accurate marks prevent unnecessary drilling mistakes.</span><span><br></span></p>
+</li>
+</ul>
+<h4 dir="ltr"><strong>Step-by-Step Guide to Measuring and Marking</strong></h4>
+<h5 dir="ltr"><strong>1. Gather Your Tools</strong></h5>
+<p dir="ltr"><span>Before starting, make sure you have:</span></p>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>A </span><span>tape measure</span><span> for precise spacing</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>A </span><span>level</span><span> to keep numbers straight</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>A </span><span>pencil</span><span> or chalk for temporary markings</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>A </span><span>ruler or straight edge</span><span> for consistency</span><span><br></span></p>
+</li>
+</ul>
+<h5 dir="ltr"><strong>2. Determine the Center and Spacing</strong></h5>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Our professionally spaced drilling template makes determining the proper spacing easy.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Measure the width of the area where the numbers will be installed.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Find the center point and mark it lightly with a pencil.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>If installing multiple digits, calculate equal spacing between them. Typically, a ½-inch to 1-inch gap between numbers works well.</span><span><br></span></p>
+</li>
+</ul>
+<h5 dir="ltr"><strong>3. Mark the Placement</strong></h5>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Hold each number against the surface and lightly trace its outline.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Use a straight edge to ensure all numbers are level and aligned.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Double-check the visibility from different angles before proceeding.</span><span><br></span></p>
+</li>
+</ul>
+<h5 dir="ltr"><strong>4. Verify Alignment</strong></h5>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Place a level along the bottom of the markings to confirm they are straight.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Adjust any misalignment before drilling or fastening.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Step back and view the markings from the street to ensure visibility and balance.</span><span><br></span></p>
+</li>
+</ul>
+<p dir="ltr"><span>With everything accurately marked, the next step is preparing the surface and drilling holes for a secure installation.</span></p>
+<h2 dir="ltr"><span>Step 4: Checking Alignment for a Professional Finish</span></h2>
+<p><span><img alt="" src="https://cdn.shopify.com/s/files/1/0326/2541/files/Alignment_for_a_Professional_Finish.jpg?v=1745125228"></span><span style="font-size: 0.875rem;">Before drilling holes or mounting the numbers, it is essential to confirm that they are perfectly aligned. Misaligned house numbers can look unprofessional and reduce visibility, making it harder for visitors and emergency services to locate your home. Taking a few extra minutes to verify alignment ensures a clean and polished final appearance.</span></p>
+<h4 dir="ltr"><strong>Why Alignment Matters</strong></h4>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><strong>Improves readability</strong><span><strong>: </strong>Proper alignment ensures numbers are easy to read from a distance.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><strong>Enhances curb appeal</strong><span><strong>:</strong> Straight, evenly spaced numbers create a professional and aesthetically pleasing look.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><strong>Prevents installation mistakes</strong><span><strong>:</strong> Fixing misalignment after drilling can be difficult, so it is best to check before committing.</span><span><br></span></p>
+</li>
+</ul>
+<h4 dir="ltr"><strong>Steps to Ensure Proper Alignment:</strong></h4>
+<h5 dir="ltr"><strong>1. Use a Level for Accuracy</strong></h5>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Place a </span><span>level</span><span> along the baseline of the marked positions.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>If the bubble is centered, your numbers are straight. If not, adjust the markings before moving forward.</span><span><br></span></p>
+</li>
+</ul>
+<h5 dir="ltr"><strong>2. Cross-Check with a Measuring Tape</strong></h5>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Measure from a fixed point, such as the edge of the door or mailbox, to each number.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Ensure each number is at the same height for consistency.</span><span><br></span></p>
+</li>
+</ul>
+<h5 dir="ltr"><strong>3. Step Back for a Visual Check</strong></h5>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>View the markings from different angles, including from the street.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>If something appears uneven, adjust accordingly before proceeding.</span><span><br></span></p>
+</li>
+</ul>
+<h5 dir="ltr"><strong>4. Confirm Spacing Between Numbers</strong></h5>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Each number should have equal spacing to maintain uniformity.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>A gap of </span><span>½ inch to 1.5 inches</span><span> between numbers is standard for clear visibility.</span><span><br></span></p>
+</li>
+</ul>
+<h4 dir="ltr"><span><strong>Final Verification</strong></span></h4>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Have another person check the alignment for a second opinion.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Take a picture and review it sometimes, misalignment is more noticeable in a photo.</span><span><br></span></p>
+</li>
+</ul>
+<p dir="ltr"><span>Once the alignment is perfect, you are ready to proceed with drilling and installing your house numbers securely.</span></p>
+<h2 dir="ltr"><span>Step 5: Drilling Holes for a Secure Installation</span></h2>
+<p><span><img alt="" src="https://cdn.shopify.com/s/files/1/0326/2541/files/Drilling_Holes_for_a_Secure_Installation.jpg?v=1745125330"></span><span style="font-size: 0.875rem;">With alignment confirmed, the next step is drilling holes to mount the house numbers. This step requires precision to prevent surface damage and ensure a firm attachment. Using the right tools and techniques will help achieve a clean, professional result.</span></p>
+<h4 dir="ltr"><strong>Why Proper Drilling Matters</strong></h4>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><strong>Prevents cracks and surface damage</strong><span><strong>:</strong> Choosing the correct drill bit prevents splitting or chipping.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><strong>Ensures a secure hold</strong><span><strong>:</strong> Properly drilled holes allow studs or screws to anchor firmly, preventing numbers from loosening over time.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><strong>Speeds up installation</strong><span><strong>: </strong>Pre-drilled holes make it easier to attach the numbers quickly and accurately.</span><span><br></span></p>
+</li>
+</ul>
+<h4 dir="ltr"><strong>Tools and Materials Needed</strong></h4>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Drill</span><span> (corded or cordless)</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Drill bits</span><span> (size depends on the stud type and mounting surface)</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Painter’s tape</span><span> (to prevent surface damage when drilling)</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Pencil</span><span> (for marking drill points)</span><span><br></span></p>
+</li>
+</ul>
+<h4 dir="ltr"><strong>Drilling Process for Different Surfaces</strong></h4>
+<h5 dir="ltr"><strong>1. Wood or Siding</strong></h5>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Use a </span><span>standard drill bit</span><span> slightly smaller than the screws.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Drill </span><span>straight into the surface</span><span> at each marked point.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Avoid over-drilling to prevent weakening the wood.</span><span><br></span></p>
+</li>
+</ul>
+<h5 dir="ltr"><strong>2. Brick, Concrete, or Stucco</strong></h5>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Apply </span><span>painter’s tape</span><span> over the drill marks to prevent chipping.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Use a </span><span>masonry drill bit</span><span> and a </span><span>hammer drill</span><span> for effective drilling.</span><span><br></span></p>
+</li>
+</ul>
+<h5 dir="ltr"><strong>3. Metal Surfaces</strong></h5>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Use a </span><span>metal drill bit</span><span> to prevent slipping.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Start at a low speed to create a pilot hole, then increase speed gradually.</span><span><br></span></p>
+</li>
+</ul>
+<h4 dir="ltr"><strong>Key Drilling Tips for a Flawless Installation</strong></h4>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Hold the drill steady and apply even pressure.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Drill at a </span><span>slow and controlled speed</span><span> to avoid damaging the material.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Keep the drill </span><span>perpendicular</span><span> to the surface for a straight hole.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Clear out dust from holes before inserting screws or anchors.</span></p>
+</li>
+</ul>
+<p dir="ltr"><span>Once the holes are drilled and prepared, you are ready to mount the house numbers securely in place.</span></p>
+<h2 dir="ltr"><span>Step 6: Attaching the House Numbers Securely</span></h2>
+<p><span><img alt="" src="https://cdn.shopify.com/s/files/1/0326/2541/files/Attaching_the_House_Numbers.jpg?v=1745125442"></span><span style="font-size: 0.875rem;">With the holes drilled, it is time to mount the house numbers. The goal is to ensure a strong attachment that can withstand weather conditions while maintaining a clean and polished look.</span></p>
+<h4 dir="ltr"><strong>Why a Secure Installation Matters</strong></h4>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><strong>Prevents loosening over time</strong><span><strong>:</strong> Proper fastening keeps the numbers firmly in place.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><strong>Enhances durability</strong><span><strong>:</strong> Securely mounted numbers resist wind, rain, and other environmental factors.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><strong>Ensures a professional appearance</strong><span><strong>: </strong>Well-installed numbers sit flush and aligned, improving curb appeal.</span><span><br></span></p>
+</li>
+</ul>
+<h4 dir="ltr"><strong>Methods for Mounting House Numbers:</strong></h4>
+<h5 dir="ltr"><strong>1. Stud and Epoxy (Most Common Method)</strong></h5>
+<ol>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><strong>Best for</strong><span><strong>:</strong> Brick, concrete, stucco, and wood surfaces.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><strong>Steps:</strong><span><br></span></p>
+</li>
+<ol>
+<li dir="ltr" aria-level="2">
+<p dir="ltr" role="presentation"><span>Gather supplies: house numbers, template, studs, spacers, (not included: tape, epoxy, rubber mallet, drill, level). Masonry, concrete, and stone installations may require a hammer drill.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="2">
+<p dir="ltr" role="presentation"><span>Tape template at desired location. Use a level to align template. Drill holes according to template. Use 11/64” drill bit or specialty 3/16” bit for masonry and rock. Carefully remove template.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="2">
+<p dir="ltr" role="presentation"><span>Apply a thin layer of epoxy to one end of the stud.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="2">
+<p dir="ltr" role="presentation"><span>Push studs into pre-drilled holes on the back of the number. Light tapping may be required. If so, place on a soft surface. Take care not to scratch the face of the number.</span></p>
+</li>
+<li dir="ltr" aria-level="2">
+<p dir="ltr" role="presentation"><span>Slide spacers over studs. Apply a thin layer of epoxy to the end of the exposed studs.</span></p>
+</li>
+<li dir="ltr" aria-level="2">
+<p dir="ltr" role="presentation"><span>Push number into holes. Light tapping with a rubber mallet may be required. Take care to not scratch the face of the number. Note: Steel studs must be fully encased to protect from the elements.</span><span><br></span></p>
+</li>
+</ol>
+</ol>
+<h5 dir="ltr"><strong>2. Adhesive or Mounting Tape (No-Drill Option)</strong></h5>
+<ol>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><strong>Best for</strong><span><strong>:</strong> Smooth surfaces like metal doors, vinyl siding, or glass.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><strong>Steps:</strong><span><br></span></p>
+</li>
+<ol>
+<li dir="ltr" aria-level="2">
+<p dir="ltr" role="presentation"><span>Clean the surface with </span><span>alcohol wipes</span><span> for better adhesion.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="2">
+<p dir="ltr" role="presentation"><span>Apply </span><span>industrial-grade exterior adhesive</span><span> or </span><span>double-sided mounting tape</span><span>.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="2">
+<p dir="ltr" role="presentation"><span>Press the numbers firmly onto the surface and hold for </span><span>30–60 seconds</span><span>.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="2">
+<p dir="ltr" role="presentation"><span>Allow the adhesive to cure according to the manufacturer’s instructions.</span><span><br></span></p>
+</li>
+</ol>
+</ol>
+<h5 dir="ltr"><strong>3. Floating Mount Installation (For a Modern Look)</strong></h5>
+<ol>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><strong>Best for</strong><span><strong>:</strong> High-end finishes and creating a 3D effect.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><strong>Steps:</strong><span><br></span></p>
+</li>
+<ol>
+<li dir="ltr" aria-level="2">
+<p dir="ltr" role="presentation"><span>Apply small bit of epoxy to one end of stud and insert into drill hole on backside of number</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="2">
+<p dir="ltr" role="presentation"><span>Slid spacer over stud</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="2">
+<p dir="ltr" role="presentation"><span>Apply small bit of epoxy to other end of stud</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="2">
+<p dir="ltr" role="presentation"><span>Insert into drill hole in installation surface</span><span><br></span></p>
+</li>
+</ol>
+</ol>
+<h4 dir="ltr"><strong>Key Tips for a Secure Fit</strong></h4>
+<ul>
+<li dir="ltr" aria-level="1">
+<h4 dir="ltr" role="presentation">Double-check alignment before final tightening.</h4>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>For adhesives, install in </span><span>dry, warm weather</span><span> for best results.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Use </span><span>corrosion-resistant screws</span><span> to prevent rust stains.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Apply </span><span>sealant</span><span> around screw holes on exterior walls for added weatherproofing.</span></p>
+</li>
+</ul>
+<p dir="ltr"><span>With the numbers securely in place, the final step is to patch any leftover holes or imperfections to complete the installation.</span></p>
+<h2 dir="ltr"><span>Step 7: Final Inspection and Finishing Touches</span></h2>
+<div style="text-align: left;"><img style="margin-bottom: 16px; float: none;" alt="Final Inspection and Finishing Touches" src="https://cdn.shopify.com/s/files/1/0326/2541/files/Final_Inspection_and_Finishing_Touches_22_11zon.webp?v=1747929308"></div>
+<p><span style="font-size: 0.875rem;">Now that the house numbers are securely attached, the last step is to ensure everything looks perfect. A final check ensures that the numbers are properly aligned, securely fastened, and highly visible from the street.</span></p>
+<h4 dir="ltr"><span>Performing a Final Check</span></h4>
+<ol>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><strong>Step Back and Assess from a Distance</strong><span><br></span></p>
+</li>
+<ul>
+<li dir="ltr" aria-level="2">
+<p dir="ltr" role="presentation"><span>Walk to the street and check if the numbers are </span><span>easy to read</span><span>.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="2">
+<p dir="ltr" role="presentation"><span>Ensure there is </span><span>no glare or obstruction</span><span> from trees, lighting, or décor.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="2">
+<p dir="ltr" role="presentation"><span>If necessary, reposition or adjust for better visibility.</span><span><br></span></p>
+</li>
+</ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><strong>Check for Stability</strong><span><br></span></p>
+</li>
+<ul>
+<li dir="ltr" aria-level="2">
+<p dir="ltr" role="presentation"><span>Lightly </span><span>press on each number</span><span> to confirm a firm attachment.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="2">
+<p dir="ltr" role="presentation"><span>If any number wobbles, tighten the screws or reinforce the adhesive.</span><span><br></span></p>
+</li>
+</ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><strong>Ensure a Clean and Professional Finish</strong><span><br></span></p>
+</li>
+<ul>
+<li dir="ltr" aria-level="2">
+<p dir="ltr" role="presentation"><span>Wipe off any </span><span>dust, fingerprints, or smudges</span><span>.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="2">
+<p dir="ltr" role="presentation"><span>If adhesive was used, check for any </span><span>excess glue</span><span> and remove it carefully.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="2">
+<p dir="ltr" role="presentation"><span>If drilled into brick or concrete, </span><span>patch any unwanted holes</span><span> with a matching sealant.</span><span><br></span></p>
+</li>
+</ul>
+</ol>
+<h4 dir="ltr"><span>Enhancing Visibility and Longevity</span></h4>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><strong>Lighting:</strong><span> If the numbers are difficult to see at night, consider </span><span>installing a small LED light or a solar-powered spotlight</span><span> to illuminate them.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><strong>Weatherproofing:</strong><span> For outdoor durability, apply a </span><span>protective sealant</span><span> to metal numbers to prevent rust or corrosion.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><strong>Regular Maintenance:</strong><span><strong> </strong>Over time, dirt and debris may accumulate. Wipe down the numbers occasionally to maintain a </span><span>clean and polished look</span><span>.</span></p>
+</li>
+</ul>
+<p dir="ltr"><span>By following these steps, your house numbers will not only serve a functional purpose but will also add to the overall aesthetics of your home’s exterior.</span></p>
+<h3 dir="ltr"><span>Frequently Asked Questions About Installing House Numbers</span></h3>
+<ol>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><strong>What is the best place to install house numbers for maximum visibility?<br></strong><span><br></span><span>House numbers should be installed in a spot that is clearly visible from the street. The best locations are near the front door, on a mailbox post, or above the garage. Ensure that the numbers are not blocked by trees, plants, or decorations.</span><span><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><strong>What is the ideal height for installing house numbers?<br></strong><span><br></span><span>House numbers should be placed at a height of 4 to 5 feet from the ground. This ensures they are easily readable from a distance while remaining accessible for maintenance or replacement.</span><span><br><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span><strong>What are the most durable materials for house numbers?</strong><br></span><span><br></span><span>Metal numbers, including stainless steel, brass, and aluminum, are the most durable and weather-resistant options. Plastic numbers are lightweight and affordable but may fade over time. Ceramic and wooden numbers offer a decorative touch but require extra protection against moisture.</span><span><br><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><strong>What tools are required to install house numbers securely?<br></strong><span><br></span><span>The essential tools for installation include a drill, screwdriver, level, tape measure, and pencil. For mounting on brick or concrete, wall anchors and masonry drill bits are necessary. Adhesive-backed numbers may only require a clean surface for application.</span><span><br><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span><strong>How do I ensure my house numbers are properly aligned?</strong><br></span><span><br></span><span>Using a level is the most effective way to maintain alignment. Marking the positions with a pencil or painter’s tape before drilling ensures accuracy. Stepping back and checking from the street helps confirm visibility and placement before final installation.</span><span><br><br></span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span><strong>How can I make my house numbers visible at night?</strong><br></span><span><br></span><span>Installing an overhead light, using reflective materials, or opting for backlit house numbers can improve nighttime visibility. Solar-powered or LED-lit numbers provide an energy-efficient solution for clear identification in low-light conditions.</span></p>
+</li>
+</ol>
+<h2 dir="ltr"><span>Enhance Your Home’s Curb Appeal with the Right House Numbers</span></h2>
+<p><span><img alt="" src="https://cdn.shopify.com/s/files/1/0326/2541/files/Home_s_Curb_Appeal_with_the_Right_House_Numbers.jpg?v=1745126081"></span><span style="font-size: 0.875rem;">Installing modern house numbers is a simple yet impactful way to elevate your home’s curb appeal and improve visibility. Whether you want to make your property easier to locate for guests and deliveries or add a stylish touch to your exterior, the right house numbers can make all the difference.</span></p>
+<p dir="ltr"><span>Choosing high-quality materials like stainless steel, acrylic, or illuminated options ensures durability and a sleek, contemporary look. Proper placement and contrast with your home’s exterior enhance readability, even from a distance.</span></p>
+<p dir="ltr"><span>A well-designed house number is more than just functional it complements your home’s architecture and reflects your personal style.</span></p>
+<p dir="ltr"><span>Discover our premium selection of Modern House Numbers today. Browse our collection to find the perfect fit for your home and create a bold, stylish statement. Shop now and enhance your home’s curb appeal instantly!</span></p>
+    </div>
+    </div>
+    <div class="post-tail">
+<div class="md:flex mb-24">
+                <div class="w-full text-center md:w-1/4 p-6 md:p-0">
+                    <img loading="lazy" decoding="async" src="https://cms.modernhousenumbers.com/wp-content/uploads/2022/08/about_rick.png"
+                         alt="Picture of the Author"
+                         class="mx-auto object-contain rounded-full"/>
+                </div>
+                <div class="w-full text-left md:w-3/4 pl-6">
+                    
+                    <span class="text-xl mb-2 text-barlow" itemprop="author" itemscope itemtype="https://schema.org/Person">rick mclain, author</span>
+                    <p class="text-base font-light leading-tight">
+                        Rick is a licensed architect at Repp McLain Design & Construction. He holds a Bachelor of Architecture from the University of Arizona and an MS from the Department of Architecture at the Massachusetts Institute of Technology (MIT). When he’s not designing and fabricating he enjoys spending time with Brandy, Jack, Avery & Taylor and restoring his grandfather’s Ford pickup truck. 
+                    </p>
+                    <p class="mt-6">
+                        You can learn more about Rick on the <a itemprop="url"  href="https://reppmclain.com/people/" title="Repp McLain team page" target="_blank">Repp McLain Website</a>, on <a href="https://www.linkedin.com/in/rickmclain" title="Rick's LinkedIn Profile" target="_blank">LinkedIn</a>, or on <a href="https://www.facebook.com/reppmclain" title="The Repp McLain Facebook Page" target="_blank">Facebook</a>.
+                    </p>
+                
+                </div>
+            </div>
+<div class="my-4 text-center">
+    <div class="text-sm font-semibold uppercase">You may also be interested in:</div>
+
+    <div class="flex flex-wrap justify-center">
+
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+
+                <div class="sm:w-1/2 md:w-1/3 md:px-2 py-4 md:pb-8">
+    <a href="https://www.modernhousenumbers.com/blogs/news/best-wood-for-outdoor-signs-types-durability-care"><img loading="lazy" decoding="async" src="https://www.modernhousenumbers.com/cdn/shop/articles/modern-house-number-wood-slat-wall.png?crop=center&height=600&v=1784646556&width=600"
+                                     class="object-contain animated pb-4 scroll-fade"
+                                     alt="Best Wood for Outdoor Signs: Types, Durability &amp; Care"/></a>
+    <div class="text-grayMediumLight uppercase">
+        <div class="text-xs">07.21.26</div>
+        <!--div class="w-1/2 border-b border-grayMediumLight h-1 py-1">&nbsp;</div -->
+        <div class="my-1 text-xs text-grayMediumLight tagwrapper">
+            
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+        </div>
+    </div>
+    <h3 class="text-blogserif text-xl leading-7 font-semibold mt-4 mb-4 normal-case"><a
+                href="https://www.modernhousenumbers.com/blogs/news/best-wood-for-outdoor-signs-types-durability-care">Best Wood for Outdoor Signs: Types, Durability & Care</a></h3>
+    <div class="text-sm">
+
+        <!--div class="text-grayMediumLight mb-2">by brandy mclain</div-->
+
+        
+            <p>The best woods for outdoor signs are Western Red Cedar, cypress, and white oak, with redwood and teak also valued for natural decay resistance. Western Red Cedar is light and easy to work, white oak blocks moisture, and teak costs more but needs less upkeep. MDO plywood is the top choice for painted signs because the smooth surface holds crisp...</p>
+        
+
+        <br/><a href="https://www.modernhousenumbers.com/blogs/news/best-wood-for-outdoor-signs-types-durability-care"
+                class="text-black inline-block mt-4 bg-grayLight py-1 text-xs tracking-wide px-4 hover:text-white hover:bg-gray"
+                title="read more!">READ MORE</a>
+    </div>
+</div>
+
+                <!--1-->
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+
+                <div class="sm:w-1/2 md:w-1/3 md:px-2 py-4 md:pb-8">
+    <a href="https://www.modernhousenumbers.com/blogs/news/house-number-plaque-vs-frame-which-is-best-for-you"><img loading="lazy" decoding="async" src="https://www.modernhousenumbers.com/cdn/shop/articles/modern-house-number-plaque-wood-frame-display_45693eb4-ede9-46b2-8d55-dd48a67a8c01.jpg?crop=center&height=600&v=1783524225&width=600"
+                                     class="object-contain animated pb-4 scroll-fade"
+                                     alt="House Number Plaque vs. Frame: Which is Best for You?"/></a>
+    <div class="text-grayMediumLight uppercase">
+        <div class="text-xs">07.02.26</div>
+        <!--div class="w-1/2 border-b border-grayMediumLight h-1 py-1">&nbsp;</div -->
+        <div class="my-1 text-xs text-grayMediumLight tagwrapper">
+            
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+        </div>
+    </div>
+    <h3 class="text-blogserif text-xl leading-7 font-semibold mt-4 mb-4 normal-case"><a
+                href="https://www.modernhousenumbers.com/blogs/news/house-number-plaque-vs-frame-which-is-best-for-you">House Number Plaque vs. Frame: Which is Best for You?</a></h3>
+    <div class="text-sm">
+
+        <!--div class="text-grayMediumLight mb-2">by brandy mclain</div-->
+
+        
+            <p>A house number plaque is a single unified plate that combines background and numerals into one fixed display, while a frame is a modular border that holds interchangeable individual digits against the wall surface behind them. This guide covers how each option differs structurally and visually, the advantages and trade-offs of plaques and frames, how cost and long-term value compare,...</p>
+        
+
+        <br/><a href="https://www.modernhousenumbers.com/blogs/news/house-number-plaque-vs-frame-which-is-best-for-you"
+                class="text-black inline-block mt-4 bg-grayLight py-1 text-xs tracking-wide px-4 hover:text-white hover:bg-gray"
+                title="read more!">READ MORE</a>
+    </div>
+</div>
+
+                <!--2-->
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+
+
+    </div>
+
+</div>
+    <div class="text-center md:text-left mb-12"><a class="post-back" href="https://www.modernhousenumbers.com/blogs/news">&laquo; BACK</a></div>
+    </div>
+  </article>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+
+      <nav class="foot-col" aria-label="Shop">
+        <h3>Shop</h3>
+        <ul>
+          <li><a href="https://www.modernhousenumbers.com/products/house-numbers-letters">Numbers + Letters</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/quick-ship">QuickShip</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/plaque">Plaques</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/restroom-signs">Restroom Signs</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/mailbox-numbers-letters">Decals</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/custom">Custom</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/gift-card">Gift Cards</a></li>
+          <li><a href="/">Trade</a></li>
+        </ul>
+      </nav>
+
+      <nav class="foot-col" aria-label="Help">
+        <h3>Help</h3>
+        <ul>
+          <li><a href="https://www.modernhousenumbers.com/pages/contact">Contact Us</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/installation">Installation</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/faqs">FAQs</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/resources">Resources</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/resources#design-guides">Design Guides</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/resources#specifications">Specifications</a></li>
+          <li><a href="https://app.modernhousenumbers.com/">Trade Portal</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/trade-program-signup">Trade Program Signup</a></li>
+        </ul>
+      </nav>
+
+      <nav class="foot-col" aria-label="About">
+        <h3>About</h3>
+        <ul>
+          <li><a href="https://www.modernhousenumbers.com/pages/our-story">Our Story</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/gallery">Gallery</a></li>
+          <li><a href="https://www.modernhousenumbers.com/blogs/news">Blog</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/sustainability">Sustainability</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/recycle-it">Recycle It</a></li>
+          <li><a href="https://cms.modernhousenumbers.com/partner/">Collaborate</a></li>
+        </ul>
+      </nav>
+
+      <div class="foot-col foot-signup">
+        <div class="foot-social">
+        <a href="https://www.instagram.com/modernhousenumbers/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.05 1.8.25 2.2.42.6.2 1 .46 1.4.9.44.43.7.83.9 1.4.17.4.37 1 .42 2.2.06 1.3.07 1.7.07 4.9s0 3.6-.07 4.9c-.05 1.2-.25 1.8-.42 2.2-.2.6-.46 1-.9 1.4-.43.44-.83.7-1.4.9-.4.17-1 .37-2.2.42-1.3.06-1.7.07-4.9.07s-3.6 0-4.9-.07c-1.2-.05-1.8-.25-2.2-.42-.6-.2-1-.46-1.4-.9-.44-.43-.7-.83-.9-1.4-.17-.4-.37-1-.42-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.9c.05-1.2.25-1.8.42-2.2.2-.6.46-1 .9-1.4.43-.44.83-.7 1.4-.9.4-.17 1-.37 2.2-.42C8.4 2.2 8.8 2.2 12 2.2zm0 5.4a4.4 4.4 0 1 0 0 8.8 4.4 4.4 0 0 0 0-8.8zm0 7.2a2.8 2.8 0 1 1 0-5.6 2.8 2.8 0 0 1 0 5.6zm5.6-7.4a1 1 0 1 1-2 0 1 1 0 0 1 2 0z"/></svg></a>
+        <a href="https://www.facebook.com/modernhousenumbers" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.25-1.5 1.55-1.5h1.65V3.6c-.29-.04-1.27-.13-2.41-.13-2.38 0-4.01 1.45-4.01 4.12V9.9H7.6V13h2.68v8h3.22z"/></svg></a>
+        <a href="https://www.pinterest.com/modernhousenumbers/" target="_blank" rel="noopener" aria-label="Pinterest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.65 19.3c-.09-.78-.17-1.98.03-2.83.18-.78 1.19-4.98 1.19-4.98s-.3-.6-.3-1.5c0-1.4.82-2.45 1.83-2.45.86 0 1.28.65 1.28 1.43 0 .87-.56 2.17-.84 3.38-.24 1.01.5 1.83 1.5 1.83 1.8 0 3.19-1.9 3.19-4.65 0-2.43-1.75-4.13-4.24-4.13-2.89 0-4.59 2.17-4.59 4.4 0 .88.34 1.81.76 2.32.08.1.1.19.07.29l-.28 1.15c-.05.18-.15.22-.34.13-1.26-.59-2.05-2.43-2.05-3.92 0-3.19 2.32-6.12 6.68-6.12 3.51 0 6.24 2.5 6.24 5.84 0 3.49-2.2 6.29-5.25 6.29-1.03 0-1.99-.53-2.32-1.17l-.63 2.4c-.23.88-.85 1.99-1.26 2.66A10 10 0 1 0 12 2z"/></svg></a>
+        <a href="https://www.houzz.com/professionals/building-supplies/modern-house-numbers-pfvwus-pf~1988483036" target="_blank" rel="noopener" aria-label="Houzz"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2h4.4v5.3L20 10.6V22h-6.9v-5.2h-2.2V22H4V2z"/></svg></a>
+        <a href="https://www.youtube.com/@modernhousenumbers" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2s-.2-1.4-.8-2c-.75-.8-1.6-.8-2-.85C16 4.2 12 4.2 12 4.2h-.01s-4 0-6.8.2c-.4.05-1.24.05-2 .85-.6.6-.79 2-.79 2S2.2 8.8 2.2 10.5v1.6c0 1.65.2 3.3.2 3.3s.19 1.4.79 2c.76.8 1.76.78 2.21.86 1.6.15 6.6.2 6.6.2s4 0 6.8-.21c.4-.05 1.25-.05 2-.85.6-.6.8-2 .8-2s.2-1.65.2-3.3v-1.6c0-1.65-.2-3.3-.2-3.3zM10 14.6V8.9l5.2 2.86L10 14.6z"/></svg></a>
+        </div>
+        <h3>Sign me up</h3>
+        <p>Get exclusive access to new products and deals. Unsubscribe at any time.</p>
+        <form method="get" action="https://www.modernhousenumbers.com/pages/trade-program-signup">
+          <label class="skip" for="foot-email">Email</label>
+          <input id="foot-email" name="email" type="email" placeholder="email" autocomplete="email" required>
+          <button type="submit">Sign up</button>
+        </form>
+      </div>
+
+    </div>
+
+    <div class="foot-legal">
+      <span>&copy; 2025 Modern House Numbers</span>
+      <span>Proudly Made in USA</span>
+      <a href="https://www.modernhousenumbers.com/policies/refund-policy">Policies</a>
+      <a href="https://www.modernhousenumbers.com/policies/privacy-policy">Privacy</a>
+      <a href="https://www.modernhousenumbers.com/pages/accessibility">Accessibility</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

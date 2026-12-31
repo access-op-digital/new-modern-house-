@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<!--
+  REVIEW DRAFT on a copy of the Modern House Numbers blog post
+  Static replica of https://www.modernhousenumbers.com/blogs/news/best-placement-tips-for-house-numbers-and-letters
+  Article copy, author box and related posts: live post, copied 2026-12-31, unchanged. Added: the answer box under the H1.
+  Change the text in mhn-font-picker/build/answer_boxes.py and run build_answer_boxes.py.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Best Placement Tips for House Numbers and Letters</title>
+<meta name="description" content="Placement ideas to improve address visibility, enhance curb appeal, and ensure clear identification for visitors, deliveries, and emergency responders.">
+<link rel="canonical" href="https://www.modernhousenumbers.com/blogs/news/best-placement-tips-for-house-numbers-and-letters">
+<meta name="robots" content="noindex,nofollow">
+<!-- Preview deployment: noindex so this copy never competes with the live post it replicates. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Muli:400,600,700%7CBarlow:200,300,400,500,600,700%7CLibre+Baskerville">
+<style>
+:root{
+  --ink:#393838;--orange:#f36a10;--orange-dk:#d65c0c;--line-soft:#e9e9eb;--maxw:1180px;
+  --head:Barlow,Helvetica,Arial,sans-serif;--body:Muli,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--body);font-size:16px;line-height:1.5;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+a{color:var(--ink);text-decoration:none}
+img{max-width:100%;display:block}
+.container{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+
+/* ---- header ---- */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.96);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line-soft)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:74px}
+.nav .logo img{height:38px;width:auto}
+.nav-links{display:flex;gap:1.6rem;align-items:center}
+.nav-links a{font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--ink)}
+.nav-links a:hover{color:var(--orange)}
+.nav-links a[aria-current]{color:var(--orange)}
+@media(max-width:900px){.nav-links{display:none}}
+
+
+/* ---- footer: dark, three link columns + signup, as on the live site ---- */
+.site-footer{background:#2b2b2b;color:#d9d7d4;padding:44px 0 28px;font-size:.8rem}
+.foot-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+@media(min-width:900px){.foot-grid{grid-template-columns:repeat(3,1fr) 1.4fr;gap:36px}}
+@media(max-width:620px){.foot-grid{grid-template-columns:repeat(2,1fr)}}
+.foot-col h3{font-family:var(--body);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;
+  font-weight:700;color:#fff;margin:0 0 .8rem}
+.foot-col ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.4rem}
+.foot-col a{color:#d9d7d4;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.foot-col a:hover{color:var(--orange)}
+.foot-signup p{font-size:.74rem;color:#b5b2ae;margin:0 0 .7rem}
+.foot-signup input{width:100%;padding:.5rem .6rem;border:1px solid #4a4a4a;background:#232323;
+  color:#fff;font-family:var(--body);font-size:.8rem;border-radius:0}
+.foot-signup button{margin-top:.6rem;width:100%;padding:.55rem 1rem;border:0;background:var(--orange);
+  color:#fff;font-family:var(--body);font-size:.72rem;font-weight:700;letter-spacing:.14em;
+  text-transform:uppercase;cursor:pointer}
+.foot-signup button:hover{background:var(--orange-dk)}
+.foot-social{display:flex;gap:.9rem;margin-bottom:1rem}
+.foot-social a{color:#d9d7d4}.foot-social svg{width:17px;height:17px;fill:currentColor}
+.foot-social a:hover{color:var(--orange)}
+.foot-legal{display:flex;flex-wrap:wrap;gap:1.2rem;margin-top:32px;padding-top:18px;
+  border-top:1px solid #3d3d3d;font-size:.72rem;color:#b5b2ae}
+.foot-legal a{color:#b5b2ae}.foot-legal a:hover{color:var(--orange)}
+
+
+/* ---- blog post, measured from the live post at 1280 and 375 px ---- */
+.post{font-family:var(--body);font-size:16px;line-height:1.5;color:var(--ink)}
+.post h1,.post h2,.post h3,.post p,.post ul,.post ol{margin:0;padding:0}
+.post img{display:block;max-width:100%;height:auto}
+.post-wrap{max-width:768px;margin:0 auto;padding:12px 8px 24px}
+@media(min-width:768px){.post-wrap{padding-left:48px;padding-right:48px}}
+.post-meta{color:rgba(183,182,182,.75);text-align:left}
+.post-return{color:var(--orange);margin-bottom:24px}
+.post-return a{color:var(--orange)}
+.post-date{font-size:12px;line-height:18px}
+.post-rule{width:96px;height:9px;border-bottom:1px solid rgba(183,182,182,.75)}
+.post-h1{margin:16px 0;font-family:"Libre Baskerville","Palatino Linotype",Palatino,Baskerville,Georgia,serif;
+  font-size:28.8px;font-weight:300;line-height:1.2;text-align:left;color:var(--ink)}
+@media(min-width:768px){.post-h1{font-size:35.2px}}
+.post .shopifycontent{margin-bottom:48px;font-size:18px;line-height:27px;text-align:left}
+.post .shopifycontent p{margin:0 0 16px;line-height:1.5}
+.post .shopifycontent h2{margin:24px 0 12px;font-family:var(--body);font-size:24px;font-weight:500;line-height:24px}
+.post .shopifycontent h3{margin:24px 0 48px;font-family:var(--head);font-size:24px;font-weight:700;line-height:36px;text-transform:uppercase}
+.post .shopifycontent ul{list-style:disc;margin:0 0 2em 20px}
+.post .shopifycontent ol{list-style:none}
+.post .shopifycontent img{margin-bottom:1em}
+.post .shopifycontent a,.post p a{font-weight:600;text-decoration:underline;color:var(--ink)}
+.post .shopifycontent a:hover,.post p a:hover{color:var(--orange)}
+.post-back{display:inline-block;margin-top:16px;padding:4px 16px;background:#f0f0f0;color:#000;
+  font-size:12px;line-height:18px;letter-spacing:.3px}
+.post-back:hover{background:var(--ink);color:#fff}
+
+/* ---- the theme utilities the author box and related posts use ---- */
+.post .flex{display:flex}.post .flex-wrap{flex-wrap:wrap}.post .justify-center{justify-content:center}
+.post .w-full{width:100%}.post .mx-auto{margin-left:auto;margin-right:auto}
+.post .text-left{text-align:left}.post .text-center{text-align:center}
+.post .p-6{padding:1.5rem}.post .pl-6{padding-left:1.5rem}.post .py-4{padding-top:1rem;padding-bottom:1rem}
+.post .py-1{padding-top:.25rem;padding-bottom:.25rem}.post .px-4{padding-left:1rem;padding-right:1rem}.post .pb-4{padding-bottom:1rem}
+.post .my-1{margin-top:.25rem;margin-bottom:.25rem}.post .my-4{margin-top:1rem;margin-bottom:1rem}
+.post .mt-4{margin-top:1rem}.post .mb-4{margin-bottom:1rem}.post .mt-6{margin-top:1.5rem}.post .mb-2{margin-bottom:.5rem}
+.post .mb-12{margin-bottom:3rem}.post .mb-24{margin-bottom:6rem}
+.post .text-xs{font-size:.75rem}.post .text-sm{font-size:.875rem}.post .text-base{font-size:1rem}.post .text-xl{font-size:1.25rem}
+.post .leading-7{line-height:1.75rem}.post .leading-tight{line-height:1.25}
+.post .font-light{font-weight:300}.post .font-semibold{font-weight:600}
+.post .uppercase{text-transform:uppercase}.post .normal-case{text-transform:none}.post .tracking-wide{letter-spacing:.025em}
+.post .inline-block{display:inline-block}.post .rounded-full{border-radius:9999px}.post .object-contain{object-fit:contain}
+.post .text-barlow{font-family:Barlow,Helvetica,Arial,sans-serif}
+.post .text-blogserif{font-family:"Libre Baskerville","Palatino Linotype",Palatino,Baskerville,Georgia,serif}
+.post .text-grayMediumLight{color:rgba(183,182,182,.75)}.post .text-black{color:#000}
+.post .bg-grayLight{background:#f0f0f0}
+.post .hover\:text-white:hover{color:#fff}.post .hover\:bg-gray:hover{background:var(--ink)}
+.post h3.text-blogserif a{color:var(--ink)}
+@media(min-width:640px){.post .sm\:w-1\/2{width:50%}}
+@media(min-width:768px){
+  .post .md\:flex{display:flex}.post .md\:p-0{padding:0}.post .md\:px-2{padding-left:.5rem;padding-right:.5rem}
+  .post .md\:pb-8{padding-bottom:2rem}.post .md\:w-1\/4{width:25%}.post .md\:w-3\/4{width:75%}.post .md\:w-1\/3{width:33.333333%}
+  .post .md\:text-left{text-align:left}
+}
+
+
+/* ---- phones ---- */
+.nav-mobile{display:none;position:relative}
+@media(max-width:900px){
+  .nav-mobile{display:block;flex:0 0 auto}
+  .nav-mobile summary{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 2px 0 8px;list-style:none;cursor:pointer;
+    font-size:.82rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+  .nav-mobile summary::-webkit-details-marker{display:none}
+  .nav-burger{position:relative;display:block;width:18px;height:2px;background:var(--ink)}
+  .nav-burger::before,.nav-burger::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink)}
+  .nav-burger::before{top:-6px}.nav-burger::after{top:6px}
+  .nav-mobile nav{position:absolute;right:0;top:calc(100% + 16px);z-index:70;min-width:210px;padding:6px 0;background:#fff;
+    border:1px solid var(--line-soft);box-shadow:0 10px 28px rgba(57,56,56,.14)}
+  .nav-mobile nav a{display:block;padding:13px 20px;font-size:.85rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+  .nav-mobile nav a:hover{color:var(--orange)}
+  /* The wide logo (1156 x 112) keeps its proportions and shrinks to fit beside the menu. */
+  .nav .logo{flex:1 1 auto;min-width:0;display:flex;align-items:center;min-height:44px}
+  .nav .logo img{width:auto;height:auto;max-width:100%;max-height:38px}
+}
+/* Bigger tap areas, same look. */
+.post-return a{display:inline-block;padding:12px 0;margin:-12px 0}
+.post a.bg-grayLight,.post .post-back{position:relative}
+.post a.bg-grayLight::after,.post .post-back::after{content:"";position:absolute;left:0;right:0;top:-9px;bottom:-9px}
+/* The live theme draws the author photo in a 3:2 box (312 x 208 on a phone, 168 x 112 on desktop). */
+.post .md\:flex.mb-24 img{width:100%;aspect-ratio:3/2;object-fit:contain}
+@media(max-width:620px){
+  .foot-col h3{font-size:.8rem}
+  .foot-col ul{gap:0}
+  .foot-col a{display:inline-block;padding:12px 0;font-size:.8rem}
+  /* Full-size social tap targets need the whole row, so the signup block spans both columns. */
+  .foot-signup{grid-column:1/-1}
+  .foot-signup p{font-size:.85rem}
+  .foot-signup input{min-height:44px;font-size:16px}
+  .foot-signup button{min-height:44px;font-size:.8rem}
+  .foot-social{gap:2px;margin-left:-13px}
+  .foot-social a{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px}
+  .foot-legal{gap:0 18px;font-size:.8rem}
+  .foot-legal a{display:inline-block;padding:12px 0}
+}
+
+
+/* ---- article + sticky font picker: the picker stays beside the article and stops where the article ends ---- */
+.post-wrap.has-side{max-width:1156px}
+.post-cols{display:grid;grid-template-columns:minmax(0,1fr)}
+.post-cols .mhnfp{margin:0 0 28px}
+.post-cols .shopifycontent{margin-bottom:0}
+.post .post-h1{margin:16px 0}
+.post-tail{max-width:672px;margin-top:48px}
+.post .shopifycontent h2 img{margin-top:12px}
+@media(min-width:1000px){
+  .post-cols{grid-template-columns:minmax(0,672px) 356px;column-gap:32px}
+  .post-cols .post-head{grid-column:1;grid-row:1}
+  .post-cols .shopifycontent{grid-column:1;grid-row:2}
+  .post-cols .mhnfp{grid-column:2;grid-row:1 / span 2;margin:0}
+}
+@media(min-width:1000px) and (max-width:1099px){.post-cols{column-gap:28px;grid-template-columns:minmax(0,1fr) 330px}.post-wrap.has-side{padding-left:24px;padding-right:24px}}
+.post-cols.is-top{display:block}
+.post-cols.is-top .mhnfp{margin:0 0 28px}
+
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;z-index:200;background:#fff;padding:.7rem 1rem;border:2px solid var(--orange)}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="https://www.modernhousenumbers.com" aria-label="Modern House Numbers home">
+      <img src="https://www.modernhousenumbers.com/cdn/shop/t/16/assets/logo_wide.png"
+           alt="Modern House Numbers" width="180" height="38">
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="https://www.modernhousenumbers.com/collections/all">Shop</a>
+      <a href="https://www.modernhousenumbers.com/pages/gallery">Gallery</a>
+      <a href="https://www.modernhousenumbers.com/pages/resources">Resources</a>
+      <a href="/trade">Trade</a>
+      <a href="https://www.modernhousenumbers.com/pages/our-story">About</a>
+    </nav>
+    <details class="nav-mobile">
+      <summary><span class="nav-burger" aria-hidden="true"></span>Menu</summary>
+      <nav aria-label="Mobile"><a href="https://www.modernhousenumbers.com/collections/all">Shop</a><a href="https://www.modernhousenumbers.com/pages/gallery">Gallery</a><a href="https://www.modernhousenumbers.com/pages/resources">Resources</a><a href="/trade">Trade</a><a href="https://www.modernhousenumbers.com/pages/our-story">About</a></nav>
+    </details>
+  </div>
+</header>
+
+<main id="main" class="post">
+<div class="post-wrap">
+  <article itemscope itemtype="https://schema.org/BlogPosting">
+    <div class="post-cols is-top">
+    <div class="post-head">
+      <div class="post-meta">
+        <div class="post-return">&laquo; <a href="https://www.modernhousenumbers.com/blogs/news">Return to Blog</a></div>
+        <div class="post-date">05.01.25</div>
+        <div class="post-rule"></div>
+      </div>
+      <h1 class="post-h1" itemprop="name">Best Placement Tips for House Numbers and Letters</h1>
+    </div>
+    <div class="shopifycontent blog" itemprop="articleBody">
+<div style="background: #7C832D; color: #ffffff; text-align: center; padding: 44px 9%; margin: 0 0 2em;">
+<p style="margin: 0; line-height: 1.8; color: #ffffff;">The best house number placement is on the street-facing side of the home, ideally next to the front door, on a porch column, or on/near the garage. A clear, well-lit spot helps visitors, delivery drivers, and first responders find the address.</p>
+<ul style="margin: 1em auto 0; padding-left: 1.4em; max-width: 560px; text-align: left; line-height: 1.8; list-style: disc;">
+<li>Mounting height: 4 to 5 feet above the ground</li>
+<li>Number size: at least 4 inches tall with a 1/2 inch stroke</li>
+<li>Spacing: 10% to 35% of the number height</li>
+<li>Long driveway: repeat the number on the mailbox or a post</li>
+<li>Corner lot: keep the number visible from each approach</li>
+</ul>
+</div>
+<!--div class="text-grayMediumLight mb-2">by rick mclain</div-->
+
+                
+                <p dir="ltr"><img alt="" src="https://cdn.shopify.com/s/files/1/0326/2541/files/featured-modern-metal-house-numbers-garage-door.jpg?v=1777380635"></p>
+<p dir="ltr"><span>House number placement is the deliberate positioning of address numbers and letters on a residential property to maximize street-level visibility, code compliance, and aesthetic harmony with the home's architecture.</span></p>
+<p dir="ltr"><span>This guide covers visibility and safety considerations, optimal mounting locations, height and spacing standards, material and finish selection, installation techniques, and personalization for curb appeal.</span></p>
+<p dir="ltr"><span>Properly displayed house numbers serve a dual purpose: they strengthen a home's first impression for visitors and potential buyers, and they enable emergency responders to locate the correct property without delay. Poorly visible addresses can cost critical seconds when firefighters or paramedics are searching for a home during a crisis.</span></p>
+<p dir="ltr"><span>Where you mount your numbers matters as much as the numbers themselves. Placement near the front door, on a mailbox, or at the curb each carries distinct advantages depending on your property's setback, landscaping, and street orientation. Proximity to a dedicated light source keeps the address readable after dark.</span></p>
+<p dir="ltr"><span>Many residential codes require address characters to be at least 4 inches tall with a half-inch stroke width, mounted at eye level between 4 and 5 feet above the ground. Proper character spacing, generally 10% to 35% of the letter height, ensures legibility from the street and complements the architectural lines of the facade.</span></p>
+<p dir="ltr"><span>Durable materials like recycled aluminum resist rust and weathering for years, while the right finish balances daytime glare reduction with nighttime reflectivity. Pairing material choice with correct mounting hardware and a level drilling template produces a clean, secure installation that lasts.</span></p>
+<p dir="ltr"><span>Thoughtful font selection and custom address plaques do more than look polished; a well-maintained exterior can meaningfully increase property value by signaling pride of ownership to every passerby.</span></p>
+<h2 dir="ltr"><span>Why Is the Placement of House Numbers and Letters Important?</span></h2>
+<p dir="ltr"><span>The placement of house numbers and letters is important because it directly affects how easily visitors, delivery drivers, and emergency responders locate a property. Proper positioning also influences curb appeal, code compliance, and safety outcomes.</span></p>
+<h3 dir="ltr"><span>How Does Proper Placement Affect Visibility and Curb Appeal?</span></h3>
+<p dir="ltr"><span>Proper placement affects visibility and curb appeal by ensuring address numbers are legible from the street while enhancing the home's exterior design. Numbers aligned with a home's architectural lines create a balanced, cohesive appearance that signals attention to detail.</span></p>
+<p dir="ltr"><span>Well-positioned house numbers also carry measurable financial value. According to TB Lawn Care research, 92% of realtors advise sellers to improve curb appeal before listing, and attractive properties can sell for 7% more than similar homes with uninviting exteriors. Address signage is one of the first details a visitor notices, so thoughtful placement transforms a functional requirement into a design statement. For homeowners weighing placement options, prioritizing both sightline visibility and architectural harmony delivers the strongest return on a relatively small investment.</span></p>
+<h3 dir="ltr"><span>What Are the Safety and Emergency Response Implications of House Number Placement?</span></h3>
+<p dir="ltr"><span>The safety and emergency response implications of house number placement center on how quickly first responders can locate the correct property during a crisis. Poorly visible address signs delay firefighters and paramedics because they cannot identify the right home from a moving vehicle, as reported by Merritt first responders.</span></p>
+<p dir="ltr"><span>These delays carry life-or-death consequences. Each minute of EMS response delay correlates with a significant reduction in survival probability for out-of-hospital cardiac arrest patients. Correct postal positioning, placing the house number before the street name per U.S. Postal Service standards, also ensures accurate mail and package delivery. Maximizing contrast, sizing numbers to local code minimums, and choosing an unobstructed mounting location are the most effective steps homeowners can take to support rapid identification.</span></p>
+<h3 dir="ltr"><span>How Do Local Regulations and HOA Requirements Impact Placement?</span></h3>
+<p dir="ltr"><span>Local regulations and HOA requirements impact placement by dictating minimum number height, stroke width, contrast, mounting location, and sometimes approved materials or fonts. Most U.S. jurisdictions follow the International Residential Code, which sets baseline standards, while individual cities may impose stricter rules.</span></p>
+<p dir="ltr"><span>HOA communities often add another layer of restrictions, specifying acceptable colors, sign styles, or precise mounting positions. Noncompliance can result in fines; California courts, for example, can impose a $500 penalty per denied request under Civil Code §5235 for HOA violations. Homeowners should review both municipal fire code requirements and any HOA architectural guidelines before selecting a placement location. Checking these rules early prevents costly reinstallation and ensures the address meets both legal standards and neighborhood expectations.</span></p>
+<h2 dir="ltr"><span>Which Locations on a Property Are Most Effective for Displaying House Numbers and Letters?</span></h2>
+<p dir="ltr"><img alt="" src="https://cdn.shopify.com/s/files/1/0326/2541/files/house-numbers-front-wall-property-placement.jpg?v=1777380637"></p>
+<p dir="ltr"><span>The most effective locations for displaying house numbers and letters include above the front door, on the mailbox or curb, and near exterior lighting. Each position offers distinct advantages depending on property layout and street visibility.</span></p>
+<h3 dir="ltr"><span>What Are the Pros and Cons of Placing Numbers Above the Door?</span></h3>
+<p dir="ltr"><span>The pros of placing numbers above the door include high visibility for visitors approaching the entrance and natural alignment with architectural focal points. This position keeps numbers protected under eaves or porches, reducing weather exposure.</span></p>
+<p dir="ltr"><span>The cons, however, are significant for street-facing readability. Numbers mounted above the door can be difficult to see from the road, especially on homes set far back from the street. Landscaping, columns, or recessed entryways may further obstruct sightlines. For properties with long driveways, pairing above-door placement with a secondary location closer to the street is the most practical solution.</span></p>
+<h3 dir="ltr"><span>Is It Better to Mount House Numbers on the Mailbox or Curb?</span></h3>
+<p dir="ltr"><span>Mounting house numbers on the mailbox or curb depends on how your property faces the street. Mailbox mounting places numbers at direct eye level for passing drivers, making identification fast and intuitive.</span></p>
+<p dir="ltr"><span>Curb-mounted numbers, such as painted stencils or reflective decals, offer strong visibility from the road but can wear quickly from weather and foot traffic. According to Post &amp; Porch, placing a dedicated light source nearby helps make address numbers visible from the street after dark, even if the numbers themselves are not illuminated. Mailbox numbers generally last longer and remain legible in more conditions. For best results, use both locations as complementary markers rather than relying on one alone.</span></p>
+<h3 dir="ltr"><span>How Does Placement Near Lighting Improve Readability?</span></h3>
+<p dir="ltr"><span>Placement near lighting improves readability by ensuring house numbers remain visible after sunset. A nearby porch light, sconce, or landscape spotlight illuminates the numbers without requiring built-in LED characters.</span></p>
+<p dir="ltr"><span>Positioning numbers within the cone of an existing light fixture eliminates the need for separate illuminated signage. Solar-powered path lights or low-voltage spotlights aimed at the address also work well for properties where wall-mounted fixtures are impractical. Without adjacent lighting, even high-contrast numbers become effectively invisible to drivers and delivery personnel once daylight fades. Prioritizing a placement zone already served by exterior lighting is one of the simplest ways to double your address visibility around the clock.</span></p>
+<h3 dir="ltr"><span>Should House Numbers Be Visible from Multiple Approaches or Streets?</span></h3>
+<div style="text-align: left;"><img style="float: none;" alt="Large house numbers installed on a front yard address sign visible from multiple street approaches" src="https://cdn.shopify.com/s/files/1/0326/2541/files/house-numbers-visible-multiple-street-approaches.jpg?v=1777380639"></div>
+<p dir="ltr"><span>House numbers should be visible from multiple approaches or streets, particularly on corner lots, cul-de-sacs, or properties with entrances facing different directions. NFPA 1 fire code requires address numbers to be plainly legible and visible from the street or road fronting the property.</span></p>
+<p dir="ltr"><span>Properties with dual frontage benefit from displaying numbers on each street-facing side. Consider these placement strategies for multi-approach visibility:</span></p>
+<ul>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><span>Mount primary numbers on the front facade facing the main road.</span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><span>Add secondary numbers on a side wall, fence, or gate visible from the cross street.</span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><span>Place reflective mailbox or curb numbers near intersections for passing traffic.</span></p>
+</li>
+</ul>
+<p dir="ltr"><span>For homes where a single location cannot serve every sightline, redundant placement ensures emergency responders and visitors identify the address quickly from any direction.</span></p>
+<h2 dir="ltr"><span>What Factors Should Influence the Height and Spacing of House Numbers and Letters?</span></h2>
+<p dir="ltr"><span>The factors that should influence the height and spacing of house numbers and letters include local building codes, viewing distance from the street, and your home's architectural style. The sections below cover recommended dimensions, proper character spacing, and design considerations.</span></p>
+<h3 dir="ltr"><span>What Is the Recommended Height for Maximum Visibility?</span></h3>
+<p dir="ltr"><span>The recommended height for maximum visibility is a minimum of 4 to 5 inches for the characters themselves, with mounting placement between 4 and 5 feet above ground level. The International Residential Code sets a baseline of 4 inches tall with a half-inch stroke width, though some municipalities require more. According to the City of Colorado Springs Fire Department, numbers and letters shall be a minimum of 5 inches in height with no less than a half-inch stroke. Homes set farther from the street often benefit from even larger characters, since distance reduces legibility quickly. Mounting at eye level, typically 48 to 60 inches above grade, keeps numbers within the natural sightline of visitors, delivery drivers, and first responders approaching on foot.</span></p>
+<h3 dir="ltr"><span>How Much Space Should Be Between Each Number or Letter?</span></h3>
+<p dir="ltr"><span>The space between each number or letter should fall between 10% and 35% of the character height. According to U.S. Access Board ADA standards, this range ensures maximum legibility for observers viewing from a distance. For a 5-inch-tall number, that translates to spacing of roughly 0.5 to 1.75 inches between characters.</span></p>
+<p dir="ltr"><span>Key spacing guidelines include:</span></p>
+<ul>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><span>Characters spaced below 10% of their height appear crowded and blur together at distance.</span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><span>Spacing beyond 35% causes viewers to read individual digits rather than a cohesive address.</span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><span>A minimum half-inch gap between characters maintains distinct recognition from the street.</span></p>
+</li>
+</ul>
+<p dir="ltr"><span>Tighter spacing suits shorter addresses with two or three digits, while longer addresses benefit from the wider end of the range to prevent visual compression.</span></p>
+<h3 dir="ltr"><span>How Do Architectural Styles Influence Height and Spacing Decisions?</span></h3>
+<p dir="ltr"><span>Architectural styles influence height and spacing decisions by establishing proportional relationships between house numbers and surrounding design elements. A mid-century modern facade with clean horizontal lines pairs well with oversized, widely spaced numbers that echo that openness. Traditional or Craftsman homes, with their detailed trim and layered textures, often call for more conservatively sized characters with tighter spacing to avoid overwhelming ornamental features. The goal is visual harmony: numbers should complement the facade rather than compete with it. For most homeowners, aligning character scale with the proportions of the door, trim, or mounting surface produces the most cohesive result.</span></p>
+<p dir="ltr"><span>With height and spacing established, choosing the right materials ensures those numbers remain legible for years.</span></p>
+<h2 dir="ltr"><span>How Do Materials and Finish Choices Impact Placement Options?</span></h2>
+<p dir="ltr"><span>Materials and finish choices impact placement options by determining where house numbers can withstand weather exposure and remain readable. The sections below cover outdoor durability and finish visibility under varying light.</span></p>
+<h3 dir="ltr"><span>Which Materials Offer the Best Durability for Outdoor Placement?</span></h3>
+<p dir="ltr"><span>The materials that offer the best durability for outdoor placement include aluminum, brass, and stainless steel. Aluminum resists rust, fading, and harsh weather, making it a low-maintenance option that stays sharp and readable for years. Brass is a solid, non-corrosive alloy that ages gracefully, consistently ranking among the most durable address number materials available. Stainless steel withstands moisture and temperature swings without warping.</span></p>
+<p dir="ltr"><span>For illuminated house numbers placed outdoors, models with at least an IP65 weather resistance rating ensure durability against rain and environmental exposure, according to Alibaba Product Insights. Recycled aluminum, like the ⅜-inch thick material Modern House Numbers uses, combines weather resistance with sustainability. Choosing the right material early prevents placement compromises later, since less durable options may restrict numbers to sheltered locations only.</span></p>
+<h3 dir="ltr"><span>How Does Finish Choice Affect Visibility Under Different Lighting Conditions?</span></h3>
+<p dir="ltr"><span>Finish choice affects visibility under different lighting conditions by controlling how light interacts with the surface of house numbers. Reflective or illuminated finishes help maintain visibility at night, while matte finishes reduce glare in direct sunlight during daylight hours, as noted by PacLights. A brushed metal finish scatters light softly, offering a balanced option for homes that receive both direct sun and ambient evening light.</span></p>
+<p dir="ltr"><span>Placement decisions should account for the finish selected. Numbers with a high-gloss reflective surface perform best in shaded or north-facing locations where glare is minimal. Matte black or powder-coated finishes suit south-facing walls that receive intense afternoon sun. Matching finish to the specific light exposure at your chosen mounting location ensures consistent readability around the clock.</span></p>
+<h2 dir="ltr"><span>What Are the Key Tips for Installing House Numbers and Letters Correctly?</span></h2>
+<p dir="ltr"><span>The key tips for installing house numbers correctly include using drilling templates, leveling tools, proper hardware, and a routine maintenance plan. The following subsections cover each step.</span></p>
+<h3 dir="ltr"><span>Should You Use Personalized Drilling Templates for Installation?</span></h3>
+<div style="text-align: left;"><img style="float: none;" alt="Homeowner using a drilling template to install house numbers evenly on exterior siding" src="https://cdn.shopify.com/s/files/1/0326/2541/files/personalized-drilling-template-house-number-installation.jpg?v=1777380640"></div>
+<p dir="ltr"><span>Yes, you should use personalized drilling templates for installation. A custom template marks exact hole positions on paper, which you tape directly to your mounting surface before drilling. This eliminates guesswork and prevents costly misaligned holes in siding, brick, or stucco. Taping a custom drilling template in the desired location and using a level to ensure it is straight is a crucial step for professional house number installation. Modern House Numbers includes a free personalized drilling template with every order, so each character aligns precisely with your home's architectural lines. For multi-character addresses, templates also lock consistent spacing between numbers.</span></p>
+<h3 dir="ltr"><span>How Can You Ensure Level and Even Placement?</span></h3>
+<p dir="ltr"><span>You can ensure level and even placement by combining a spirit level with consistent spacing measurements. Position the template at eye-level height, typically between 4 and 5 feet above ground, then confirm horizontal alignment with a torpedo or laser level before marking drill points. Character spacing should fall between 10% and 35% of the character height, as recommended by U.S. Access Board ADA standards, to ensure maximum legibility from the street. Maintaining at least half an inch between characters preserves distinct recognition at a distance. Aligning numbers with your home's horizontal architectural lines, such as window headers or trim edges, creates a balanced, cohesive appearance that complements the facade.</span></p>
+<h3 dir="ltr"><span>Which Tools and Hardware Are Essential for Secure Attachment?</span></h3>
+<p dir="ltr"><span>The essential tools and hardware for secure attachment include a drill with masonry or wood bits matched to your surface, a spirit level, a tape measure, a pencil, mounting studs or threaded rods, and appropriate wall anchors. Applying a small amount of adhesive to the rods before inserting them into pre-drilled holes helps secure house numbers, according to House Numbers Australia. Concealed hardware, like the steel studs and spacers Modern House Numbers provides, creates a floating effect with a clean, architect-designed finish. For brick or stucco, use masonry anchors rated for outdoor loads. Always drill pilot holes slightly smaller than the mounting rod diameter to ensure a snug, weather-resistant fit.</span></p>
+<h3 dir="ltr"><span>How Should You Maintain and Clean House Numbers After Installation?</span></h3>
+<p dir="ltr"><span>You should maintain and clean house numbers after installation by performing periodic inspections and gentle cleaning. Wipe surfaces with a soft cloth and mild soapy water every few months to remove dust, pollen, and grime. Avoid abrasive cleaners that scratch finishes. According to a 2025 study published in MDPI's Materials Journal, black acrylic materials can see a tenfold decrease in gloss after 12 months of exposure to destructive climatic factors, which underscores the importance of routine care. Aluminum and brass resist rust and fading more effectively, though all materials benefit from seasonal checks. Tighten any loosened hardware annually and inspect mounting points after severe weather to keep numbers secure and readable.</span></p>
+<p dir="ltr"><span>With installation and maintenance covered, personalizing your numbers further enhances curb appeal.</span></p>
+<h2 dir="ltr"><span>How Can House Numbers and Letters Be Personalized for Unique Curb Appeal?</span></h2>
+<p dir="ltr"><span>House numbers and letters can be personalized for unique curb appeal through deliberate font selection, custom materials, and architectural coordination. The following sections cover style choices that balance function with design and how customized address plaques can influence property value.</span></p>
+<h3 dir="ltr"><span>What Styles and Fonts Enhance Both Function and Design?</span></h3>
+<p dir="ltr"><span>The styles and fonts that enhance both function and design are minimalist sans-serif typefaces and oversized numerals that prioritize legibility from the street while reinforcing a modern aesthetic. Clean, geometric fonts pair naturally with contemporary architecture, while serif or script options complement traditional facades. Choosing a font with adequate stroke width ensures readability at distance, and scaling numbers slightly larger than code minimums creates a bold visual statement. For most homeowners, selecting a typeface that mirrors the home's architectural character produces the most cohesive result; the numbers should feel intentional, not like an afterthought.</span></p>
+<h3 dir="ltr"><span>Can Customized Address Plaques Improve Property Value?</span></h3>
+<div style="text-align: left;"><img style="float: none;" alt="Modern customized vertical address plaque beside a front door improving curb appeal" src="https://cdn.shopify.com/s/files/1/0326/2541/files/customized-address-plaque-front-door-curb-appeal.jpg?v=1777380642"></div>
+<p dir="ltr"><span>Yes, customized address plaques can improve property value by elevating a home's first impression. According to Property Investment 101, a well-maintained exterior can increase property value by up to 10% by creating a positive first impression for potential buyers. Address numbers crafted from premium materials signal attention to detail that prospective buyers notice immediately. Aluminum numbers with a matte brass powder coat finish, for example, offer lasting durability with visual character. The powder coat finish won't chip, peel, or flake, making it ideal for coastal and industrial areas. Investing in a quality plaque is one of the simplest exterior upgrades that delivers measurable return, making it a practical choice for homeowners planning to sell or simply wanting to enhance their home's streetside presence.</span></p>
+<h2 dir="ltr"><span>How Can Modern House Numbers Support You in Choosing and Installing the Ideal House Numbers and Letters?</span></h2>
+<p dir="ltr"><span>Modern House Numbers can support you by offering architect-designed custom address solutions, personalized drilling templates, and expert guidance that simplifies selection and installation. The following sections cover specific offerings and key placement takeaways.</span></p>
+<h3 dir="ltr"><span>What Custom Address Solutions and Personalized Support Does Modern House Numbers Offer?</span></h3>
+<p dir="ltr"><span>Modern House Numbers offers custom address solutions that include handcrafted house numbers, letters, and plaques made to order from recycled aluminum in Tucson, Arizona. Every purchase includes a personalized drilling template and step-by-step installation instructions for worry-free mounting.</span></p>
+<p dir="ltr"><span>Modern House Numbers designs products that meet visibility codes. According to the International Residential Code via UpCodes, residential address numbers shall be a minimum of 4 inches (102 mm) high with a minimum stroke width of 1/2 inch (12.7 mm). Modern House Numbers provides seven font options and five durable finishes sized to satisfy these requirements while complementing any architectural style.</span></p>
+<p dir="ltr"><span>For homeowners unsure which size, font, or placement works best, Modern House Numbers delivers responsive customer support within 24 hours or 1 business day. This level of personalized guidance, paired with architect-designed products, makes achieving code-compliant, visually striking curb appeal far more straightforward than navigating the process alone.</span></p>
+<h3 dir="ltr"><span>What Are the Key Takeaways on Best Placement Tips for House Numbers and Letters?</span></h3>
+<p dir="ltr"><span>The key takeaways on best placement tips for house numbers and letters center on visibility, spacing, alignment, and style:</span></p>
+<ul>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><span>House numbers should be placed in alignment with the architectural lines of your home to create a balanced and cohesive look.</span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><span>Address identification characters shall contrast with their background and use Arabic numbers or alphabetical letters for clear legibility.</span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><span>Spacing between characters should be at least half an inch apart to maintain distinct character recognition from the street.</span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><span>Design trends favor minimalist sans-serif fonts and oversized numbers to enhance both visibility and modern curb appeal.</span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><span>A dedicated light source near the numbers ensures readability after dark.</span></p>
+</li>
+</ul>
+<p dir="ltr"><span>Proper placement is ultimately a balance between local code compliance, aesthetic harmony, and practical readability. Investing time in getting height, spacing, and contrast right protects both your home's safety and its visual identity for years to come.</span></p>
+    </div>
+    </div>
+    <div class="post-tail">
+<div class="md:flex mb-24">
+                <div class="w-full text-center md:w-1/4 p-6 md:p-0">
+                    <img loading="lazy" decoding="async" src="https://cms.modernhousenumbers.com/wp-content/uploads/2022/08/about_rick.png"
+                         alt="Picture of the Author"
+                         class="mx-auto object-contain rounded-full"/>
+                </div>
+                <div class="w-full text-left md:w-3/4 pl-6">
+                    
+                    <span class="text-xl mb-2 text-barlow" itemprop="author" itemscope itemtype="https://schema.org/Person">rick mclain, author</span>
+                    <p class="text-base font-light leading-tight">
+                        Rick is a licensed architect at Repp McLain Design & Construction. He holds a Bachelor of Architecture from the University of Arizona and an MS from the Department of Architecture at the Massachusetts Institute of Technology (MIT). When he’s not designing and fabricating he enjoys spending time with Brandy, Jack, Avery & Taylor and restoring his grandfather’s Ford pickup truck. 
+                    </p>
+                    <p class="mt-6">
+                        You can learn more about Rick on the <a itemprop="url"  href="https://reppmclain.com/people/" title="Repp McLain team page" target="_blank">Repp McLain Website</a>, on <a href="https://www.linkedin.com/in/rickmclain" title="Rick's LinkedIn Profile" target="_blank">LinkedIn</a>, or on <a href="https://www.facebook.com/reppmclain" title="The Repp McLain Facebook Page" target="_blank">Facebook</a>.
+                    </p>
+                
+                </div>
+            </div>
+<div class="my-4 text-center">
+    <div class="text-sm font-semibold uppercase">You may also be interested in:</div>
+
+    <div class="flex flex-wrap justify-center">
+
+        
+    
+        
+            
+            
+
+                <div class="sm:w-1/2 md:w-1/3 md:px-2 py-4 md:pb-8">
+    <a href="https://www.modernhousenumbers.com/blogs/news/install-large-mailbox-numbers-rural-mailboxes"><img loading="lazy" decoding="async" src="https://www.modernhousenumbers.com/cdn/shop/articles/installing-mailbox-address-numbers.jpg?crop=center&height=600&v=1797844066&width=600"
+                                     class="object-contain animated pb-4 scroll-fade"
+                                     alt="How to Install Large Mailbox Numbers on Rural Mailboxes"/></a>
+    <div class="text-grayMediumLight uppercase">
+        <div class="text-xs">12.21.26</div>
+        <!--div class="w-1/2 border-b border-grayMediumLight h-1 py-1">&nbsp;</div -->
+        <div class="my-1 text-xs text-grayMediumLight tagwrapper">
+            
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+        </div>
+    </div>
+    <h3 class="text-blogserif text-xl leading-7 font-semibold mt-4 mb-4 normal-case"><a
+                href="https://www.modernhousenumbers.com/blogs/news/install-large-mailbox-numbers-rural-mailboxes">How to Install Large Mailbox Numbers on Rural Mailboxes</a></h3>
+    <div class="text-sm">
+
+        <!--div class="text-grayMediumLight mb-2">by rick mclain</div-->
+
+        
+            <p>Installing large mailbox numbers on rural mailboxes means selecting compliant, high-visibility numbers, preparing the surface correctly, and securing them with materials rated for outdoor conditions. This guide covers USPS compliance and visibility standards, tools and materials, surface preparation, step-by-step installation, long-term maintenance, and how architect-designed numbers improve both durability and curb appeal. USPS regulations set a 1-inch minimum number height...</p>
+        
+
+        <br/><a href="https://www.modernhousenumbers.com/blogs/news/install-large-mailbox-numbers-rural-mailboxes"
+                class="text-black inline-block mt-4 bg-grayLight py-1 text-xs tracking-wide px-4 hover:text-white hover:bg-gray"
+                title="read more!">READ MORE</a>
+    </div>
+</div>
+
+                <!--1-->
+            
+        
+    
+        
+            
+            
+
+                <div class="sm:w-1/2 md:w-1/3 md:px-2 py-4 md:pb-8">
+    <a href="https://www.modernhousenumbers.com/blogs/news/best-materials-for-outdoor-mailbox-numbers"><img loading="lazy" decoding="async" src="https://www.modernhousenumbers.com/cdn/shop/articles/best-outdoor-mailbox-number-materials.jpg?crop=center&height=600&v=1797447193&width=600"
+                                     class="object-contain animated pb-4 scroll-fade"
+                                     alt="Best Materials for Outdoor Mailbox Numbers: Comparison Guide"/></a>
+    <div class="text-grayMediumLight uppercase">
+        <div class="text-xs">12.16.26</div>
+        <!--div class="w-1/2 border-b border-grayMediumLight h-1 py-1">&nbsp;</div -->
+        <div class="my-1 text-xs text-grayMediumLight tagwrapper">
+            
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+        </div>
+    </div>
+    <h3 class="text-blogserif text-xl leading-7 font-semibold mt-4 mb-4 normal-case"><a
+                href="https://www.modernhousenumbers.com/blogs/news/best-materials-for-outdoor-mailbox-numbers">Best Materials for Outdoor Mailbox Numbers: Comparison Guide</a></h3>
+    <div class="text-sm">
+
+        <!--div class="text-grayMediumLight mb-2">by rick mclain</div-->
+
+        
+            <p>Outdoor mailbox numbers are a functional exterior detail that must withstand sun, rain, temperature swings, and in some climates, salt air, while remaining legible and visually intentional. The material you choose determines how long numbers last, how much upkeep they require, and how well they complement your home's exterior. This guide covers why material selection matters, how the most common...</p>
+        
+
+        <br/><a href="https://www.modernhousenumbers.com/blogs/news/best-materials-for-outdoor-mailbox-numbers"
+                class="text-black inline-block mt-4 bg-grayLight py-1 text-xs tracking-wide px-4 hover:text-white hover:bg-gray"
+                title="read more!">READ MORE</a>
+    </div>
+</div>
+
+                <!--2-->
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+
+
+    </div>
+
+</div>
+    <div class="text-center md:text-left mb-12"><a class="post-back" href="https://www.modernhousenumbers.com/blogs/news">&laquo; BACK</a></div>
+    </div>
+  </article>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+
+      <nav class="foot-col" aria-label="Shop">
+        <h3>Shop</h3>
+        <ul>
+          <li><a href="https://www.modernhousenumbers.com/products/house-numbers-letters">Numbers + Letters</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/quick-ship">QuickShip</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/plaque">Plaques</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/restroom-signs">Restroom Signs</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/mailbox-numbers-letters">Decals</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/custom">Custom</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/gift-card">Gift Cards</a></li>
+          <li><a href="/">Trade</a></li>
+        </ul>
+      </nav>
+
+      <nav class="foot-col" aria-label="Help">
+        <h3>Help</h3>
+        <ul>
+          <li><a href="https://www.modernhousenumbers.com/pages/contact">Contact Us</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/installation">Installation</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/faqs">FAQs</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/resources">Resources</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/resources#design-guides">Design Guides</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/resources#specifications">Specifications</a></li>
+          <li><a href="https://app.modernhousenumbers.com/">Trade Portal</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/trade-program-signup">Trade Program Signup</a></li>
+        </ul>
+      </nav>
+
+      <nav class="foot-col" aria-label="About">
+        <h3>About</h3>
+        <ul>
+          <li><a href="https://www.modernhousenumbers.com/pages/our-story">Our Story</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/gallery">Gallery</a></li>
+          <li><a href="https://www.modernhousenumbers.com/blogs/news">Blog</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/sustainability">Sustainability</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/recycle-it">Recycle It</a></li>
+          <li><a href="https://cms.modernhousenumbers.com/partner/">Collaborate</a></li>
+        </ul>
+      </nav>
+
+      <div class="foot-col foot-signup">
+        <div class="foot-social">
+        <a href="https://www.instagram.com/modernhousenumbers/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.05 1.8.25 2.2.42.6.2 1 .46 1.4.9.44.43.7.83.9 1.4.17.4.37 1 .42 2.2.06 1.3.07 1.7.07 4.9s0 3.6-.07 4.9c-.05 1.2-.25 1.8-.42 2.2-.2.6-.46 1-.9 1.4-.43.44-.83.7-1.4.9-.4.17-1 .37-2.2.42-1.3.06-1.7.07-4.9.07s-3.6 0-4.9-.07c-1.2-.05-1.8-.25-2.2-.42-.6-.2-1-.46-1.4-.9-.44-.43-.7-.83-.9-1.4-.17-.4-.37-1-.42-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.9c.05-1.2.25-1.8.42-2.2.2-.6.46-1 .9-1.4.43-.44.83-.7 1.4-.9.4-.17 1-.37 2.2-.42C8.4 2.2 8.8 2.2 12 2.2zm0 5.4a4.4 4.4 0 1 0 0 8.8 4.4 4.4 0 0 0 0-8.8zm0 7.2a2.8 2.8 0 1 1 0-5.6 2.8 2.8 0 0 1 0 5.6zm5.6-7.4a1 1 0 1 1-2 0 1 1 0 0 1 2 0z"/></svg></a>
+        <a href="https://www.facebook.com/modernhousenumbers" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.25-1.5 1.55-1.5h1.65V3.6c-.29-.04-1.27-.13-2.41-.13-2.38 0-4.01 1.45-4.01 4.12V9.9H7.6V13h2.68v8h3.22z"/></svg></a>
+        <a href="https://www.pinterest.com/modernhousenumbers/" target="_blank" rel="noopener" aria-label="Pinterest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.65 19.3c-.09-.78-.17-1.98.03-2.83.18-.78 1.19-4.98 1.19-4.98s-.3-.6-.3-1.5c0-1.4.82-2.45 1.83-2.45.86 0 1.28.65 1.28 1.43 0 .87-.56 2.17-.84 3.38-.24 1.01.5 1.83 1.5 1.83 1.8 0 3.19-1.9 3.19-4.65 0-2.43-1.75-4.13-4.24-4.13-2.89 0-4.59 2.17-4.59 4.4 0 .88.34 1.81.76 2.32.08.1.1.19.07.29l-.28 1.15c-.05.18-.15.22-.34.13-1.26-.59-2.05-2.43-2.05-3.92 0-3.19 2.32-6.12 6.68-6.12 3.51 0 6.24 2.5 6.24 5.84 0 3.49-2.2 6.29-5.25 6.29-1.03 0-1.99-.53-2.32-1.17l-.63 2.4c-.23.88-.85 1.99-1.26 2.66A10 10 0 1 0 12 2z"/></svg></a>
+        <a href="https://www.houzz.com/professionals/building-supplies/modern-house-numbers-pfvwus-pf~1988483036" target="_blank" rel="noopener" aria-label="Houzz"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2h4.4v5.3L20 10.6V22h-6.9v-5.2h-2.2V22H4V2z"/></svg></a>
+        <a href="https://www.youtube.com/@modernhousenumbers" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2s-.2-1.4-.8-2c-.75-.8-1.6-.8-2-.85C16 4.2 12 4.2 12 4.2h-.01s-4 0-6.8.2c-.4.05-1.24.05-2 .85-.6.6-.79 2-.79 2S2.2 8.8 2.2 10.5v1.6c0 1.65.2 3.3.2 3.3s.19 1.4.79 2c.76.8 1.76.78 2.21.86 1.6.15 6.6.2 6.6.2s4 0 6.8-.21c.4-.05 1.25-.05 2-.85.6-.6.8-2 .8-2s.2-1.65.2-3.3v-1.6c0-1.65-.2-3.3-.2-3.3zM10 14.6V8.9l5.2 2.86L10 14.6z"/></svg></a>
+        </div>
+        <h3>Sign me up</h3>
+        <p>Get exclusive access to new products and deals. Unsubscribe at any time.</p>
+        <form method="get" action="https://www.modernhousenumbers.com/pages/trade-program-signup">
+          <label class="skip" for="foot-email">Email</label>
+          <input id="foot-email" name="email" type="email" placeholder="email" autocomplete="email" required>
+          <button type="submit">Sign up</button>
+        </form>
+      </div>
+
+    </div>
+
+    <div class="foot-legal">
+      <span>&copy; 2025 Modern House Numbers</span>
+      <span>Proudly Made in USA</span>
+      <a href="https://www.modernhousenumbers.com/policies/refund-policy">Policies</a>
+      <a href="https://www.modernhousenumbers.com/policies/privacy-policy">Privacy</a>
+      <a href="https://www.modernhousenumbers.com/pages/accessibility">Accessibility</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

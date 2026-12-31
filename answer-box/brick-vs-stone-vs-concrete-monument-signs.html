@@ -1,0 +1,981 @@
+<!DOCTYPE html>
+<!--
+  REVIEW DRAFT on a copy of the Modern House Numbers blog post
+  Static replica of https://www.modernhousenumbers.com/blogs/news/brick-vs-stone-vs-concrete-monument-signs
+  Article copy, author box and related posts: live post, copied 2026-12-31, unchanged. Added: the answer box under the H1.
+  Change the text in mhn-font-picker/build/answer_boxes.py and run build_answer_boxes.py.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brick vs. Stone vs. Concrete Monument Signs: Which Suits Your Property</title>
+<meta name="description" content="Compare brick, stone, and concrete monument signs by cost, durability, upkeep, and design. Choose the right material for your HOA, school, or retail property.">
+<link rel="canonical" href="https://www.modernhousenumbers.com/blogs/news/brick-vs-stone-vs-concrete-monument-signs">
+<meta name="robots" content="noindex,nofollow">
+<!-- Preview deployment: noindex so this copy never competes with the live post it replicates. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Muli:400,600,700%7CBarlow:200,300,400,500,600,700%7CLibre+Baskerville">
+<style>
+:root{
+  --ink:#393838;--orange:#f36a10;--orange-dk:#d65c0c;--line-soft:#e9e9eb;--maxw:1180px;
+  --head:Barlow,Helvetica,Arial,sans-serif;--body:Muli,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--body);font-size:16px;line-height:1.5;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+a{color:var(--ink);text-decoration:none}
+img{max-width:100%;display:block}
+.container{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+
+/* ---- header ---- */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.96);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line-soft)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:74px}
+.nav .logo img{height:38px;width:auto}
+.nav-links{display:flex;gap:1.6rem;align-items:center}
+.nav-links a{font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--ink)}
+.nav-links a:hover{color:var(--orange)}
+.nav-links a[aria-current]{color:var(--orange)}
+@media(max-width:900px){.nav-links{display:none}}
+
+
+/* ---- footer: dark, three link columns + signup, as on the live site ---- */
+.site-footer{background:#2b2b2b;color:#d9d7d4;padding:44px 0 28px;font-size:.8rem}
+.foot-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+@media(min-width:900px){.foot-grid{grid-template-columns:repeat(3,1fr) 1.4fr;gap:36px}}
+@media(max-width:620px){.foot-grid{grid-template-columns:repeat(2,1fr)}}
+.foot-col h3{font-family:var(--body);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;
+  font-weight:700;color:#fff;margin:0 0 .8rem}
+.foot-col ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.4rem}
+.foot-col a{color:#d9d7d4;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.foot-col a:hover{color:var(--orange)}
+.foot-signup p{font-size:.74rem;color:#b5b2ae;margin:0 0 .7rem}
+.foot-signup input{width:100%;padding:.5rem .6rem;border:1px solid #4a4a4a;background:#232323;
+  color:#fff;font-family:var(--body);font-size:.8rem;border-radius:0}
+.foot-signup button{margin-top:.6rem;width:100%;padding:.55rem 1rem;border:0;background:var(--orange);
+  color:#fff;font-family:var(--body);font-size:.72rem;font-weight:700;letter-spacing:.14em;
+  text-transform:uppercase;cursor:pointer}
+.foot-signup button:hover{background:var(--orange-dk)}
+.foot-social{display:flex;gap:.9rem;margin-bottom:1rem}
+.foot-social a{color:#d9d7d4}.foot-social svg{width:17px;height:17px;fill:currentColor}
+.foot-social a:hover{color:var(--orange)}
+.foot-legal{display:flex;flex-wrap:wrap;gap:1.2rem;margin-top:32px;padding-top:18px;
+  border-top:1px solid #3d3d3d;font-size:.72rem;color:#b5b2ae}
+.foot-legal a{color:#b5b2ae}.foot-legal a:hover{color:var(--orange)}
+
+
+/* ---- blog post, measured from the live post at 1280 and 375 px ---- */
+.post{font-family:var(--body);font-size:16px;line-height:1.5;color:var(--ink)}
+.post h1,.post h2,.post h3,.post p,.post ul,.post ol{margin:0;padding:0}
+.post img{display:block;max-width:100%;height:auto}
+.post-wrap{max-width:768px;margin:0 auto;padding:12px 8px 24px}
+@media(min-width:768px){.post-wrap{padding-left:48px;padding-right:48px}}
+.post-meta{color:rgba(183,182,182,.75);text-align:left}
+.post-return{color:var(--orange);margin-bottom:24px}
+.post-return a{color:var(--orange)}
+.post-date{font-size:12px;line-height:18px}
+.post-rule{width:96px;height:9px;border-bottom:1px solid rgba(183,182,182,.75)}
+.post-h1{margin:16px 0;font-family:"Libre Baskerville","Palatino Linotype",Palatino,Baskerville,Georgia,serif;
+  font-size:28.8px;font-weight:300;line-height:1.2;text-align:left;color:var(--ink)}
+@media(min-width:768px){.post-h1{font-size:35.2px}}
+.post .shopifycontent{margin-bottom:48px;font-size:18px;line-height:27px;text-align:left}
+.post .shopifycontent p{margin:0 0 16px;line-height:1.5}
+.post .shopifycontent h2{margin:24px 0 12px;font-family:var(--body);font-size:24px;font-weight:500;line-height:24px}
+.post .shopifycontent h3{margin:24px 0 48px;font-family:var(--head);font-size:24px;font-weight:700;line-height:36px;text-transform:uppercase}
+.post .shopifycontent ul{list-style:disc;margin:0 0 2em 20px}
+.post .shopifycontent ol{list-style:none}
+.post .shopifycontent img{margin-bottom:1em}
+.post .shopifycontent a,.post p a{font-weight:600;text-decoration:underline;color:var(--ink)}
+.post .shopifycontent a:hover,.post p a:hover{color:var(--orange)}
+.post-back{display:inline-block;margin-top:16px;padding:4px 16px;background:#f0f0f0;color:#000;
+  font-size:12px;line-height:18px;letter-spacing:.3px}
+.post-back:hover{background:var(--ink);color:#fff}
+
+/* ---- the theme utilities the author box and related posts use ---- */
+.post .flex{display:flex}.post .flex-wrap{flex-wrap:wrap}.post .justify-center{justify-content:center}
+.post .w-full{width:100%}.post .mx-auto{margin-left:auto;margin-right:auto}
+.post .text-left{text-align:left}.post .text-center{text-align:center}
+.post .p-6{padding:1.5rem}.post .pl-6{padding-left:1.5rem}.post .py-4{padding-top:1rem;padding-bottom:1rem}
+.post .py-1{padding-top:.25rem;padding-bottom:.25rem}.post .px-4{padding-left:1rem;padding-right:1rem}.post .pb-4{padding-bottom:1rem}
+.post .my-1{margin-top:.25rem;margin-bottom:.25rem}.post .my-4{margin-top:1rem;margin-bottom:1rem}
+.post .mt-4{margin-top:1rem}.post .mb-4{margin-bottom:1rem}.post .mt-6{margin-top:1.5rem}.post .mb-2{margin-bottom:.5rem}
+.post .mb-12{margin-bottom:3rem}.post .mb-24{margin-bottom:6rem}
+.post .text-xs{font-size:.75rem}.post .text-sm{font-size:.875rem}.post .text-base{font-size:1rem}.post .text-xl{font-size:1.25rem}
+.post .leading-7{line-height:1.75rem}.post .leading-tight{line-height:1.25}
+.post .font-light{font-weight:300}.post .font-semibold{font-weight:600}
+.post .uppercase{text-transform:uppercase}.post .normal-case{text-transform:none}.post .tracking-wide{letter-spacing:.025em}
+.post .inline-block{display:inline-block}.post .rounded-full{border-radius:9999px}.post .object-contain{object-fit:contain}
+.post .text-barlow{font-family:Barlow,Helvetica,Arial,sans-serif}
+.post .text-blogserif{font-family:"Libre Baskerville","Palatino Linotype",Palatino,Baskerville,Georgia,serif}
+.post .text-grayMediumLight{color:rgba(183,182,182,.75)}.post .text-black{color:#000}
+.post .bg-grayLight{background:#f0f0f0}
+.post .hover\:text-white:hover{color:#fff}.post .hover\:bg-gray:hover{background:var(--ink)}
+.post h3.text-blogserif a{color:var(--ink)}
+@media(min-width:640px){.post .sm\:w-1\/2{width:50%}}
+@media(min-width:768px){
+  .post .md\:flex{display:flex}.post .md\:p-0{padding:0}.post .md\:px-2{padding-left:.5rem;padding-right:.5rem}
+  .post .md\:pb-8{padding-bottom:2rem}.post .md\:w-1\/4{width:25%}.post .md\:w-3\/4{width:75%}.post .md\:w-1\/3{width:33.333333%}
+  .post .md\:text-left{text-align:left}
+}
+
+
+/* ---- phones ---- */
+.nav-mobile{display:none;position:relative}
+@media(max-width:900px){
+  .nav-mobile{display:block;flex:0 0 auto}
+  .nav-mobile summary{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 2px 0 8px;list-style:none;cursor:pointer;
+    font-size:.82rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+  .nav-mobile summary::-webkit-details-marker{display:none}
+  .nav-burger{position:relative;display:block;width:18px;height:2px;background:var(--ink)}
+  .nav-burger::before,.nav-burger::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink)}
+  .nav-burger::before{top:-6px}.nav-burger::after{top:6px}
+  .nav-mobile nav{position:absolute;right:0;top:calc(100% + 16px);z-index:70;min-width:210px;padding:6px 0;background:#fff;
+    border:1px solid var(--line-soft);box-shadow:0 10px 28px rgba(57,56,56,.14)}
+  .nav-mobile nav a{display:block;padding:13px 20px;font-size:.85rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+  .nav-mobile nav a:hover{color:var(--orange)}
+  /* The wide logo (1156 x 112) keeps its proportions and shrinks to fit beside the menu. */
+  .nav .logo{flex:1 1 auto;min-width:0;display:flex;align-items:center;min-height:44px}
+  .nav .logo img{width:auto;height:auto;max-width:100%;max-height:38px}
+}
+/* Bigger tap areas, same look. */
+.post-return a{display:inline-block;padding:12px 0;margin:-12px 0}
+.post a.bg-grayLight,.post .post-back{position:relative}
+.post a.bg-grayLight::after,.post .post-back::after{content:"";position:absolute;left:0;right:0;top:-9px;bottom:-9px}
+/* The live theme draws the author photo in a 3:2 box (312 x 208 on a phone, 168 x 112 on desktop). */
+.post .md\:flex.mb-24 img{width:100%;aspect-ratio:3/2;object-fit:contain}
+@media(max-width:620px){
+  .foot-col h3{font-size:.8rem}
+  .foot-col ul{gap:0}
+  .foot-col a{display:inline-block;padding:12px 0;font-size:.8rem}
+  /* Full-size social tap targets need the whole row, so the signup block spans both columns. */
+  .foot-signup{grid-column:1/-1}
+  .foot-signup p{font-size:.85rem}
+  .foot-signup input{min-height:44px;font-size:16px}
+  .foot-signup button{min-height:44px;font-size:.8rem}
+  .foot-social{gap:2px;margin-left:-13px}
+  .foot-social a{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px}
+  .foot-legal{gap:0 18px;font-size:.8rem}
+  .foot-legal a{display:inline-block;padding:12px 0}
+}
+
+
+/* ---- article + sticky font picker: the picker stays beside the article and stops where the article ends ---- */
+.post-wrap.has-side{max-width:1156px}
+.post-cols{display:grid;grid-template-columns:minmax(0,1fr)}
+.post-cols .mhnfp{margin:0 0 28px}
+.post-cols .shopifycontent{margin-bottom:0}
+.post .post-h1{margin:16px 0}
+.post-tail{max-width:672px;margin-top:48px}
+.post .shopifycontent h2 img{margin-top:12px}
+@media(min-width:1000px){
+  .post-cols{grid-template-columns:minmax(0,672px) 356px;column-gap:32px}
+  .post-cols .post-head{grid-column:1;grid-row:1}
+  .post-cols .shopifycontent{grid-column:1;grid-row:2}
+  .post-cols .mhnfp{grid-column:2;grid-row:1 / span 2;margin:0}
+}
+@media(min-width:1000px) and (max-width:1099px){.post-cols{column-gap:28px;grid-template-columns:minmax(0,1fr) 330px}.post-wrap.has-side{padding-left:24px;padding-right:24px}}
+.post-cols.is-top{display:block}
+.post-cols.is-top .mhnfp{margin:0 0 28px}
+
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;z-index:200;background:#fff;padding:.7rem 1rem;border:2px solid var(--orange)}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="https://www.modernhousenumbers.com" aria-label="Modern House Numbers home">
+      <img src="https://www.modernhousenumbers.com/cdn/shop/t/16/assets/logo_wide.png"
+           alt="Modern House Numbers" width="180" height="38">
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="https://www.modernhousenumbers.com/collections/all">Shop</a>
+      <a href="https://www.modernhousenumbers.com/pages/gallery">Gallery</a>
+      <a href="https://www.modernhousenumbers.com/pages/resources">Resources</a>
+      <a href="/trade">Trade</a>
+      <a href="https://www.modernhousenumbers.com/pages/our-story">About</a>
+    </nav>
+    <details class="nav-mobile">
+      <summary><span class="nav-burger" aria-hidden="true"></span>Menu</summary>
+      <nav aria-label="Mobile"><a href="https://www.modernhousenumbers.com/collections/all">Shop</a><a href="https://www.modernhousenumbers.com/pages/gallery">Gallery</a><a href="https://www.modernhousenumbers.com/pages/resources">Resources</a><a href="/trade">Trade</a><a href="https://www.modernhousenumbers.com/pages/our-story">About</a></nav>
+    </details>
+  </div>
+</header>
+
+<main id="main" class="post">
+<div class="post-wrap">
+  <article itemscope itemtype="https://schema.org/BlogPosting">
+    <div class="post-cols is-top">
+    <div class="post-head">
+      <div class="post-meta">
+        <div class="post-return">&laquo; <a href="https://www.modernhousenumbers.com/blogs/news">Return to Blog</a></div>
+        <div class="post-date">11.11.26</div>
+        <div class="post-rule"></div>
+      </div>
+      <h1 class="post-h1" itemprop="name">Brick vs. Stone vs. Concrete Monument Signs: Which Suits Your Property?</h1>
+    </div>
+    <div class="shopifycontent blog" itemprop="articleBody">
+<div style="background: #7C832D; color: #ffffff; text-align: center; padding: 44px 9%; margin: 0 0 2em;">
+<p style="margin: 0; line-height: 1.8; color: #ffffff;">The best materials for a monument sign are stone, brick, and architectural concrete, because all three hold up outdoors and give an entrance a permanent look. Aluminum suits the letters, numbers, and plaques mounted on the base.</p>
+<ul style="margin: 1em auto 0; padding-left: 1.4em; max-width: 560px; text-align: left; line-height: 1.8; list-style: disc;">
+<li>Stone: longest life, often 100 years or more, with the highest upfront cost</li>
+<li>Brick: 60 to 100 years, a classic look, and a mid-range cost</li>
+<li>Concrete: lowest starting cost and the most freedom in shape, color, and texture</li>
+</ul>
+</div>
+<!--div class="text-grayMediumLight mb-2">by brandy mclain</div-->
+
+                
+                <div style="text-align: left;"><img src="https://cdn.shopify.com/s/files/1/0326/2541/files/apartment-complex-concrete-monument-sign.jpg?v=1794415190" alt="Red Branch Apartments entrance featuring a concrete monument sign with dimensional lettering." style="margin-bottom: 16px; float: none;"></div>
+<p><span style="font-weight: 400;">A monument sign is a freestanding, ground-level structure, typically built from brick, stone, or concrete, that marks a property's entrance and establishes its identity for drivers and pedestrians alike. Choosing the right material shapes how long that sign lasts, how much it costs to install and maintain, and how well it represents the property behind it.</span></p>
+<p><span style="font-weight: 400;">This guide covers what defines a monument sign and where it's used, how brick, stone, and concrete each perform on durability and design, a side-by-side comparison across cost and sustainability, matching materials to property type, navigating local codes, and finishing a sign with modern metal numbers and plaques.</span></p>
+<p><span style="font-weight: 400;">A monument sign differs from pylon or wall signage through its low, masonry-based structure. Properties ranging from HOAs and retail centers to schools and churches rely on this ground-level format for branding and wayfinding, while local zoning, speed limits, and traffic patterns influence how large and legible a sign needs to be.</span></p>
+<p><span style="font-weight: 400;">Brick delivers a timeless, upscale look with a 60 to 100 year lifespan, though mortar work and masonry labor add cost. Stone lasts the longest of the three, often 100 years or more, with granite and limestone requiring minimal upkeep despite higher upfront sourcing costs. Concrete offers the most budget-friendly starting point and the greatest design flexibility, since precast and poured-in-place methods can mimic brick, stone, or modern architectural finishes.</span></p>
+<p><span style="font-weight: 400;">Placed side by side, concrete wins on affordability and adaptability, stone wins on longevity and low maintenance, and brick sits in the middle, balancing classic appeal with moderate upkeep. Sustainability also varies: brick's firing process carries a notable carbon footprint, while concrete integrates more easily into recycled construction.</span></p>
+<p><span style="font-weight: 400;">Material choice should follow property type: HOAs and religious organizations often favor brick or stone for lasting curb appeal, while retail centers and mixed-use developments lean toward concrete or stone for flexibility across multiple tenants. Local codes then determine what's actually buildable, since height caps, setbacks, and wind-load requirements vary by municipality and can steer material and design decisions well before construction begins.</span></p>
+<p><span style="font-weight: 400;">Once a base material is chosen, pairing it with durable metal numbers, letters, and plaques ties the design together, keeping the address legible and the branding sharp for years to come.</span></p>
+<h2><strong>What Is a Monument Sign and Why Might Your Property Need One?</strong></h2>
+<p><span style="font-weight: 400;">A monument sign is a freestanding, ground-level sign that marks a property's entrance and identity, often built from brick, stone, or concrete. Property owners install one to boost curb visibility, branding, and wayfinding.</span></p>
+<ol>
+<li style="font-weight: 400;"><span style="font-weight: 400;">How monument signs are defined compared to other exterior sign types</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Their role in visibility, branding, and wayfinding</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">The property types that use them most often</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">How zoning, speed limits, and traffic patterns shape material and placement choices</span></li>
+</ol>
+<h3><strong>How is a monument sign defined compared to other exterior sign types?</strong></h3>
+<p><span style="font-weight: 400;">A monument sign is defined as a freestanding, ground-level structure built low to the ground, distinct from pole-mounted, pylon, or wall-attached signage. According to ES&amp;A Signs, this sign type is typically constructed from durable materials such as stone, brick, metal, or high-density foam and is used to display a building's address and name, identify tenants, or mark a property entrance. Unlike pylon signs, which rise on a single pole for long-distance visibility, or wall signs, which attach directly to a building facade, a true monument sign has a substantial masonry base, brick, stone, or concrete, poured on a concrete foundation. That masonry base is what separates it from lighter cabinet or channel-letter signage commonly seen on storefronts.</span></p>
+<h3><strong>What roles do monument signs play in visibility, branding, and wayfinding?</strong></h3>
+<p><span style="font-weight: 400;">Monument signs play a central role in visibility, branding, and wayfinding by anchoring a property's identity at ground level, where drivers and pedestrians register it instantly. Positioned lower than pole or pylon signage, they let visitors see a brand's name, logo, and address within seconds of approaching an entrance. According to Flexlume, the biggest structural difference between monument and pylon signs is height: monument signs stay at ground level, while pylon signs rise tall for visibility from greater distances. This lower profile also makes monument signs effective wayfinding tools on multi-building or campus properties, guiding visitors to the correct entrance without towering over the streetscape.</span></p>
+<h3><strong>What types of properties most commonly use monument signs in the United States?</strong></h3>
+<p><span style="font-weight: 400;">The types of properties that most commonly use monument signs in the United States include commercial developments, residential communities, schools, and religious organizations. Monument signs serve as the primary architectural identification for several property categories, such as:</span></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Commercial properties, including office parks and retail centers</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Residential communities and HOAs marking neighborhood entrances</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Schools and educational campuses</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Churches and other institutional facilities</span></li>
+</ul>
+<p><span style="font-weight: 400;">These property types share a common need: a durable, ground-level structure that establishes identity before a visitor ever reaches the front door.</span></p>
+<h3><strong>How do zoning, speed limits, and traffic patterns affect monument sign choices?</strong></h3>
+<p><span style="font-weight: 400;">Zoning, speed limits, and traffic patterns affect monument sign choices by dictating how large, tall, and close to the road a sign can legally sit, and how quickly its message must be read. Properties fronting high-speed roads generally need larger letters, simpler layouts, and taller placement so drivers can register the sign in a few seconds, while low-speed, pedestrian-heavy sites allow finer detail and smaller text. Traffic patterns, such as which direction most vehicles approach from, also influence where a sign faces and how it's angled. In our experience, signs on high-speed corridors perform best with oversized letters and minimal text, since drivers rarely get more than a glance. These placement factors set the stage for comparing how each material performs on-site.</span></p>
+<h2><strong>How Do Brick Monument Signs Perform for Durability, Cost, and Design?</strong></h2>
+<div style="text-align: left;"><img src="https://cdn.shopify.com/s/files/1/0326/2541/files/brick-wall-metal-address-numbers-lettering.jpg?v=1794415189" alt="Silver metal address numbers and Bower lettering mounted on a red brick wall." style="margin-bottom: 16px; float: none;"></div>
+<p><span style="font-weight: 400;">Brick monument signs perform strongly on durability and visual appeal, though they cost more than basic aluminum or PVC options. The sections below cover brick's pros and cons, weather resistance, design possibilities, and how installation complexity shapes overall pricing.</span></p>
+<h3><strong>What are the key pros and cons of choosing brick for a monument sign?</strong></h3>
+<p><span style="font-weight: 400;">The key pros and cons of choosing brick for a monument sign are durability versus added cost and complexity. Brick delivers a timeless, upscale appearance and ranks among the durable materials used for monument signs, alongside stone, metal, and high-density urethane, to display an address or mark an entrance. On the downside, brick construction requires precise mortar work. According to the Brick Industry Association, masonry mortars fall under four ASTM C270 types, M, S, N, and O, each combining aggregate, water, and binders differently, so installers must choose the correct blend for structural longevity. This specialized labor and the extra weight of brick typically raise costs and require stronger footings than prefabricated aluminum or PVC alternatives.</span></p>
+<h3><strong>How durable and weather-resistant are brick monument signs over time?</strong></h3>
+<p><span style="font-weight: 400;">Brick monument signs are durable and weather-resistant over time, holding up against sun, rain, and temperature swings better than many lighter materials. According to Sign Shop Illuminated, stone and brick weather the elements well, and keeping a monument sign easily accessible for maintenance helps preserve both its appearance and structural integrity. In practice, this means brick resists fading, cracking, and warping far longer than illuminated plastic or metal cabinet signs exposed to the same conditions. Property owners who choose brick benefit from a sign that ages gracefully, developing a richer patina rather than visible wear, provided the mortar joints are inspected periodically for erosion.</span></p>
+<h3><strong>What design styles and finishes are possible with brick monument signs?</strong></h3>
+<p><span style="font-weight: 400;">The design styles and finishes possible with brick monument signs include classic masonry bases, decorative brick coursing, and combinations with stone or metal accents. A masonry base of brick, block, or stone paired with dimensional letters remains one of the most popular looks, delivering an upscale, established aesthetic that suits corporate campuses and civic properties alike. Churches and religious organizations often favor custom brick designs, since custom designs can fit almost any budget. This flexibility makes brick suitable for both traditional and modern architectural styles.</span></p>
+<h3><strong>How do installation complexity and maintenance needs affect brick sign costs?</strong></h3>
+<p><span style="font-weight: 400;">Installation complexity and maintenance needs affect brick sign costs by adding labor, permitting, and compliance requirements beyond raw materials. Masonry monument signs with brick, stone, or concrete foundations typically range from $30,000 to $65,000, according to Signdealz. A custom brick sign generally takes 6 to 12 weeks total: 1 to 2 weeks for design, 2 to 5 weeks for permitting, 3 to 4 weeks for fabrication, and 1 to 3 days for installation. Brick projects must also meet International Building Code standards for materials, loads, and stresses, so most require a team of designers, fabricators, structural engineers, and permitting specialists, each adding to the final invoice. Skipping structural review to cut costs is a common mistake that often leads to expensive rework. With brick's costs and lifespan established, stone presents a different durability and cost profile.</span></p>
+<h2><strong>How Do Stone Monument Signs Perform for Durability, Cost, and Design?</strong></h2>
+<div style="text-align: left;"><img src="https://cdn.shopify.com/s/files/1/0326/2541/files/residential-brick-monument-sign-metal-letters.jpg?v=1794415190" alt="Residential property featuring a brick monument sign with metal lettering reading 27 Power Glen." style="margin-bottom: 16px; float: none;"></div>
+<p><span style="font-weight: 400;">Stone monument signs perform strongly on longevity, offer varied textures for design flexibility, and carry a wide cost range depending on stone type and installation complexity. The sections below cover stone's pros and cons, performance by stone type, design options, and cost drivers.</span></p>
+<h3><strong>What are the main advantages and disadvantages of natural stone monument signs?</strong></h3>
+<p><span style="font-weight: 400;">The main advantages of natural stone monument signs are exceptional durability, a premium architectural look, and low long-term upkeep, while the main disadvantages are higher upfront cost and heavier installation requirements. Granite and limestone can handle decades of outdoor exposure with minimal maintenance, and many stone monument signs stay in great shape for extended periods, according to Toronto Sign Media. This durability comes from stone's dense, weather-resistant composition, which resists cracking, fading, and moisture damage far better than softer building materials.</span></p>
+<p><span style="font-weight: 400;">The tradeoff is weight and sourcing cost: quarried stone requires heavier equipment and skilled masonry labor to install correctly. For property owners prioritizing a one-time investment over decades of near-zero upkeep, stone remains one of the strongest performers in the monument sign category.</span></p>
+<h3><strong>How do different stone types (granite, limestone, sandstone) change performance?</strong></h3>
+<p><span style="font-weight: 400;">Different stone types change performance mainly through density, porosity, and hardness, which affect how each material handles weathering, staining, and long-term wear. Granite, one of the hardest natural stones, resists scratching, chemical exposure, and freeze-thaw cycles exceptionally well, making it a strong choice for high-traffic commercial entrances. Limestone offers a softer, more uniform texture that carves cleanly for lettering but is somewhat more porous, meaning it can absorb moisture and staining over time in humid climates.</span></p>
+<p><span style="font-weight: 400;">Sandstone falls between the two: it provides warm, natural color variation but generally has higher porosity than granite, so it may require sealing in wetter regions. Property owners in coastal or high-rainfall areas typically get better long-term performance from granite, while limestone and sandstone suit drier climates where their softer finish and easier detailing are more advantageous.</span></p>
+<h3><strong>What design aesthetics and textures are possible with stone monument signs?</strong></h3>
+<p><span style="font-weight: 400;">The design aesthetics possible with stone monument signs include polished, honed, flamed, and rough-hewn textures, each producing a distinct architectural impression. Polished granite delivers a sleek, reflective surface suited to modern commercial properties, while honed or flamed finishes create a matte, understated look popular with upscale residential communities. Rough-hewn or natural-cleft textures preserve the stone's organic quarried edge, giving HOA entrances and campus signage a rustic, timeless character.</span></p>
+<p><span style="font-weight: 400;">Stone also allows for varied color palettes, from warm sandstone tones to cool granite grays, and can be paired with contrasting materials such as metal lettering or plaques for added dimension. Because stone is quarried rather than manufactured, no two installations look exactly alike, which appeals to properties seeking a distinctive, non-generic entrance statement.</span></p>
+<h3><strong>How do material sourcing and installation impact the total cost of stone signs?</strong></h3>
+<p><span style="font-weight: 400;">Material sourcing and installation impact the total cost of stone signs primarily through quarry location, stone type, and the mounting method chosen for letters and graphics. Most monument signs cost between $3,000 and $30,000, depending on size, materials, lighting, and installation requirements, according to Signage NY, and stone signs typically land toward the higher end of that range due to quarrying, cutting, and transport costs. Locally sourced stone reduces shipping expenses, while imported or rare stone types raise the budget considerably.</span></p>
+<p><span style="font-weight: 400;">Installation costs also depend on how lettering is applied to the stone face. Property owners should budget for this installation nuance when comparing quotes, as it can shift total cost more than the stone material itself. Once material and mounting choices are set, comparing these figures against concrete options helps clarify overall value.</span></p>
+<h2><strong>How Do Concrete Monument Signs Perform for Durability, Cost, and Design?</strong></h2>
+<div style="text-align: left;"><img src="https://cdn.shopify.com/s/files/1/0326/2541/files/concrete-monument-sign-raised-aluminum-letters.jpg?v=1794415190" alt="Smooth concrete monument sign featuring raised aluminum numbers and Elm Park lettering." style="margin-bottom: 16px; float: none;"></div>
+<p><span style="font-weight: 400;">Concrete monument signs perform well for durability and design flexibility while keeping costs moderate compared to natural stone. This section covers precast versus poured-in-place tradeoffs, longevity against brick and stone, achievable textures and finishes, and how engineering requirements shape final pricing.</span></p>
+<h3><strong>What are the strengths and weaknesses of precast and poured-in-place concrete?</strong></h3>
+<p><span style="font-weight: 400;">The strengths and weaknesses of precast and poured-in-place concrete come down to speed, customization, and consistency. Precast panels are manufactured off-site in controlled forms, delivered, and set on a prepared footing, giving faster installation and uniform quality. Poured-in-place concrete is cast directly at the sign location, allowing custom shapes but requiring longer curing time and weather-dependent scheduling. Both methods can use recycled aggregate; according to American Precast Fences, using recycled concrete reduces landfill waste, lowers carbon emissions, and conserves natural resources. Precast suits tight budgets and timelines, while poured-in-place fits highly custom architectural designs.</span></p>
+<h3><strong>How does concrete compare to brick and stone for longevity and maintenance?</strong></h3>
+<p><span style="font-weight: 400;">Concrete compares to brick and stone for longevity and maintenance by holding up well against weather while needing more upkeep than stone and less specialized repair than brick. Unlike stone, which resists erosion almost indefinitely, concrete can develop hairline cracks from freeze-thaw cycles and rebar corrosion over time, so periodic sealing helps extend its service life. Brick's mortar joints require occasional repointing, whereas concrete's monolithic surface needs resealing and crack repair instead of joint maintenance. In practice, concrete sits as a middle-ground option, offering more durability than typical siding but demanding more proactive care than solid stone.</span></p>
+<h3><strong>What textures, colors, and architectural styles can concrete monument signs mimic?</strong></h3>
+<p><span style="font-weight: 400;">The textures, colors, and architectural styles that concrete monument signs can mimic include smooth modern stucco, exposed aggregate stone, brick-pattern form liners, and rough-hewn granite finishes. Pigments mixed directly into the concrete or applied as stains create custom colors ranging from warm earth tones to bold architectural hues, matching a building's existing palette. Form liners and stamping techniques replicate the look of cut limestone or fieldstone at a fraction of natural stone's cost, giving designers flexibility across contemporary, traditional, and mixed-use property styles. This versatility makes concrete a practical choice when a property wants the visual weight of masonry without sourcing actual stone or brick.</span></p>
+<h3><strong>How do engineering, footings, and structural requirements affect concrete sign pricing?</strong></h3>
+<p><span style="font-weight: 400;">Engineering, footings, and structural requirements affect concrete sign pricing by determining how much reinforcement, foundation depth, and professional review a project needs. A basic concrete base with minimal reinforcement costs far less than a footing engineered for high wind zones or seismic areas, where additional rebar and concrete volume add material and labor expense. Structural engineer review, required for taller or heavier concrete monuments, adds a fixed professional fee on top of construction costs. This makes concrete pricing highly site-dependent: soil conditions, sign height, and local code requirements can shift the final budget more than the material itself. With each material's cost drivers clear, a side-by-side comparison helps finalize your choice.</span></p>
+<h2><strong>How Do Brick, Stone, and Concrete Monument Signs Compare Side by Side?</strong></h2>
+<p><span style="font-weight: 400;">Brick, stone, and concrete monument signs each perform differently across cost, durability, design flexibility, and environmental impact. The comparisons below cover:</span></p>
+<ol>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Cost</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Durability, maintenance, and weather resistance</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Design flexibility and customization</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Sustainability and environmental impact</span></li>
+</ol>
+<h3><strong>How do brick, stone, and concrete monument signs compare on cost?</strong></h3>
+<p><span style="font-weight: 400;">Brick, stone, and concrete monument signs compare on cost primarily through material sourcing, masonry complexity, and installation labor. Concrete offers the most budget-friendly starting point, brick sits in the mid-range due to bricklaying labor, and natural stone commands the highest price because of quarrying and hand-finishing. According to Mega Sign Inc., installation adds 10% to 30% beyond the sign itself. Because stone monument signs also last the longest, at 50+ years, their higher price often reflects a lower cost per year of service than lower-cost concrete alternatives.</span></p>
+<h3><strong>How do these materials differ in durability, maintenance, and weather resistance?</strong></h3>
+<p><span style="font-weight: 400;">These materials differ in durability, maintenance, and weather resistance primarily due to density, porosity, and structural composition. Brick resists cracking and impact well but relies on mortar joints that need occasional attention. Stone offers the densest, most weather-resistant surface, shedding moisture and resisting erosion with minimal upkeep. Concrete falls between the two, prone to hairline cracking and surface spalling in freeze-thaw climates unless properly sealed.</span></p>
+<table>
+<tbody>
+<tr>
+<td>
+<p><strong>Material</strong></p>
+</td>
+<td>
+<p><strong>Durability</strong></p>
+</td>
+<td>
+<p><strong>Maintenance Needs</strong></p>
+</td>
+<td>
+<p><strong>Weather Resistance</strong></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">Brick</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">High impact resistance</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Occasional mortar tuck-pointing</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Strong in freeze-thaw cycles</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">Stone</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Extremely dense and long-wearing</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Minimal, periodic cleaning only</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Excellent against moisture and erosion</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">Concrete</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Moderate, can develop hairline cracks</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Sealant reapplication recommended</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Vulnerable to spalling without sealing</span></p>
+</td>
+</tr>
+</tbody>
+</table>
+<h3><strong>Which monument sign materials offer the most design flexibility and customization?</strong></h3>
+<p><span style="font-weight: 400;">Concrete offers the most design flexibility among monument sign materials, followed by brick, while natural stone provides the least customization because its texture and color come from the quarry.</span></p>
+<p><span style="font-weight: 400;">Concrete and brick adapt readily to these modular and lighting-integrated trends, since both can be poured or laid around conduit and mounting hardware. Stone, while less adaptable to modular add-ons, delivers unmatched natural texture and color variation that many property owners prize for a premium, timeless look. For properties planning future rebrands, concrete's mold flexibility makes it the easiest material to update without a full rebuild.</span></p>
+<h3><strong>How do brick, stone, and concrete options compare on sustainability and environmental impact?</strong></h3>
+<p><span style="font-weight: 400;">Brick, stone, and concrete options compare on sustainability primarily through manufacturing emissions and recyclability. Concrete integrates more easily into circular construction; according to the U.S. Environmental Protection Agency, asphalt, concrete, and rubble are often recycled into aggregate or new concrete products. Natural stone requires no manufacturing emissions but demands energy-intensive quarrying. Overall, concrete's recyclability and stone's manufacturing-free extraction generally outperform fired brick on raw environmental footprint.</span></p>
+<p><span style="font-weight: 400;">With cost, durability, design, and sustainability compared, matching material to property type comes next.</span></p>
+<h2><strong>Which Monument Sign Material Best Fits Different Property Types?</strong></h2>
+<p><span style="font-weight: 400;">Monument sign material choice depends on property type: HOAs favor brick or stone for lasting curb appeal, retail and mixed-use properties lean toward stone or concrete for flexibility, and schools and churches favor brick or stone for permanence. Below: residential, retail/office, institutional, and multi-tenant campus selection.</span></p>
+<h3><strong>Which monument sign materials best suit residential communities and HOAs?</strong></h3>
+<p><span style="font-weight: 400;">The monument sign materials best suited for residential communities and HOAs are brick and stone, both offering durable, weather-resistant entrance identification. Brick suits suburban developments seeking a warm, traditional look, while stone conveys upscale permanence for higher-end communities. Because HOA boards often manage tighter budgets, brick typically balances cost and durability better than premium stone. Routine care stays minimal: inspecting and cleaning the sign every few months keeps either material looking sharp. For most HOAs, brick offers the stronger value, while stone fits communities prioritizing prestige.</span></p>
+<h3><strong>Which materials work best for retail centers, offices, and mixed-use properties?</strong></h3>
+<p><span style="font-weight: 400;">The materials that work best for retail centers, offices, and mixed-use properties are concrete and stone, valued for design flexibility and cost efficiency across large-scale commercial developments. Concrete can be cast into custom shapes, colors, and textures, making it easy to match multiple tenant brands or evolving property renovations. Stone lends a premium, high-end appearance that suits Class A office parks and upscale retail centers. Mixed-use developments, which combine retail, office, and residential spaces, often benefit from concrete bases with metal or stone accents, allowing each tenant's signage to stand out while sharing one cohesive structure. Because commercial properties frequently rebrand or add tenants, materials that accommodate face-plate changes without a full rebuild tend to serve these properties best.</span></p>
+<h3><strong>What monument sign options are ideal for schools, churches, and public facilities?</strong></h3>
+<p><span style="font-weight: 400;">The monument sign options ideal for schools, churches, and public facilities are brick and stone, chosen for their institutional durability and dignified appearance. According to Duval Sign Solutions, monument signs serve as the primary architectural identification for schools, churches, and other institutional facilities, alongside commercial and residential properties. Brick suits public schools and municipal buildings that need cost-effective, long-lasting signage built to withstand decades of foot and vehicle traffic. Stone fits churches and campuses seeking a more formal, established presence at their entrances. Both materials support clear wayfinding, helping visitors, students, and congregants identify a facility from the road. Public institutions typically prioritize longevity over quick rebranding, making brick and stone a practical long-term fit.</span></p>
+<h3><strong>How should multi-tenant and campus-style properties approach material selection?</strong></h3>
+<p><span style="font-weight: 400;">Multi-tenant and campus-style properties should approach material selection by prioritizing modular, adaptable systems over single-tenant designs. Concrete bases with removable panel inserts let managers update tenant names without rebuilding the structure, a common need in office parks, medical campuses, and multi-building complexes. Stone or brick accents anchor the base for a cohesive identity across buildings, while metal or acrylic tenant panels handle frequent turnover. These properties benefit from choosing one durable base material upfront so future signage additions match the original design, reducing long-term costs and keeping visual identity consistent as tenants change. With material selection settled, local codes and permits shape what's ultimately possible to build.</span></p>
+<h2><strong>How Do Local Codes, Permits, and Safety Standards Affect Material Choices?</strong></h2>
+<p><span style="font-weight: 400;">Local codes, permits, and safety standards affect material choices by setting height, setback, wind-load, and illumination limits that determine which materials qualify in a given zoning district. The sections below cover common zoning rules, how regulations shape material selection, structural requirements, and working with local authorities.</span></p>
+<h3><strong>What sign codes and zoning rules commonly apply to monument signs in the U.S.?</strong></h3>
+<p><span style="font-weight: 400;">Sign codes and zoning rules that commonly apply to monument signs include height caps, setback minimums, sign-face area limits, and illumination restrictions set by local zoning ordinances. Requirements vary widely by municipality and district. According to the International Code Council, IBC Appendix H prohibits combustible structural frames on ground signs taller than 35 feet, a rule that shapes material choice for larger installations.</span></p>
+<h3><strong>How do height, setback, and illumination regulations affect material selection?</strong></h3>
+<p><span style="font-weight: 400;">Height, setback, and illumination regulations affect material selection by determining how much structural reinforcement and lighting integration a monument sign needs. Taller sign allowances often require reinforced masonry or steel-framed cores rather than lightweight veneer. Stricter setback rules can also limit footprint, favoring compact brick or precast concrete bases over sprawling stone installations. Illumination rules further narrow material options: districts banning internal lighting push designers toward external floodlighting on opaque brick, stone, or concrete faces instead of translucent acrylic panels.</span></p>
+<h3><strong>What wind-load, seismic, and structural requirements must monument signs meet?</strong></h3>
+<p><span style="font-weight: 400;">The wind-load, seismic, and structural requirements that monument signs must meet include engineered footings, reinforced masonry or concrete cores, and calculations based on regional gust speeds and soil conditions. Structural engineers size footings to local frost depth and soil-bearing capacity, then reinforce brick or stone veneer over concrete or steel cores so the sign resists lateral wind pressure and seismic movement without cracking. Jurisdictions in higher-wind or seismic regions typically require stamped engineering drawings before permitting. Illumination components inspected alongside the structure must also meet code minimums. According to Industrial Commercial Lighting, externally illuminated signs require at least 5 ft-candles at the surface, while internally illuminated designs must follow ANSI/UL 924 standards.</span></p>
+<h3><strong>How can you work with local authorities and professionals to ensure compliance?</strong></h3>
+<p><span style="font-weight: 400;">Working with local authorities and professionals to ensure compliance starts with contacting the local planning or zoning department before finalizing a design. Staff can confirm height, setback, and illumination limits specific to the property's zoning district. A licensed sign contractor or structural engineer should then prepare stamped drawings showing footings, materials, and load calculations for permit submission. Many jurisdictions require a site survey when a sign sits near a required setback line. Scheduling inspections during fabrication and after installation confirms the finished structure matches approved plans. Skipping the permit step is one of the costliest mistakes in monument sign projects, often leading to fines and rework exceeding the permit fee. With compliance secured, planning shifts naturally toward design and budget.</span></p>
+<h2><strong>How Should You Plan, Design, and Budget for a Monument Sign Project?</strong></h2>
+<div style="text-align: left;"><img src="https://cdn.shopify.com/s/files/1/0326/2541/files/custom-monument-sign-metal-address-lettering.jpg?v=1794415189" alt="Contemporary gray monument sign displaying dimensional metal address numbers and lettering." style="margin-bottom: 16px; float: none;"></div>
+<p><span style="font-weight: 400;">Planning a monument sign project requires a clear process, attention to site conditions, accurate budgeting, and the right project team. The sections below cover the design-to-installation workflow, site and utility considerations, cost and timeline estimation, and the professionals needed for a successful build.</span></p>
+<h3><strong>What steps should you follow from initial concept to completed monument sign?</strong></h3>
+<p><span style="font-weight: 400;">The steps from initial concept to a completed monument sign are design development, site survey, permitting, fabrication, and installation:</span></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Design development: establish sign concept, typography, and material selection.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Site survey: confirm dimensions, sightlines, and utility locations.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Permitting: submit applications and secure zoning approval.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Fabrication: build the sign off-site to finalized specifications.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Installation: set the completed sign and connect any electrical components.</span></li>
+</ul>
+<p><span style="font-weight: 400;">During the design phase, decisions about typography, lighting, and spacing carry real weight. According to Metro Detroit Signs, a monument sign should be readable from a distance and make an impression within just a few seconds.</span></p>
+<h3><strong>How do site conditions and utilities influence design and material decisions?</strong></h3>
+<p><span style="font-weight: 400;">Site conditions and utilities influence design and material decisions by determining footing depth, sign height, and material weight capacity. Soil type and groundwater levels affect how deep a foundation must be poured, which matters most for heavier materials such as stone and brick. Underground utility lines, including water, gas, and electrical conduits, must be located before excavation begins, since foundation placement often shifts to avoid conflicts. Sight distance from the road and existing landscaping can also push a design toward a lower-profile, lighter material rather than a tall masonry structure. Properties with limited buildable area near the entrance may favor precast concrete over full masonry, since precast sections install faster and place less load on marginal soil.</span></p>
+<h3><strong>How should you estimate and compare total project costs and timelines?</strong></h3>
+<p><span style="font-weight: 400;">You should estimate and compare total project costs and timelines by requesting itemized quotes that separate design, permitting, materials, fabrication, and installation charges. Comparing quotes line by line reveals which contractor includes site prep, electrical hookups, or landscaping restoration, since these add-ons often explain price gaps between bids. Timelines should be compared the same way, since design, permitting, fabrication, and installation each run on separate schedules that can overlap or stack depending on the contractor's workflow. Property owners get the clearest comparison by asking each bidder for a phase-by-phase schedule rather than a single completion date. In my experience, the lowest bid rarely reflects the true total cost once permitting delays and site-specific complications surface.</span></p>
+<h3><strong>Which professionals (designers, fabricators, contractors) should be on your team?</strong></h3>
+<p><span style="font-weight: 400;">The professionals who should be on your team are a sign designer, a fabricator, an installation contractor, a structural engineer, and a permitting specialist. Each plays a distinct role:</span></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Sign designer: develops the concept, typography, and material palette.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Fabricator: builds the sign structure and mounts letters or plaques.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Installation contractor: prepares the site and sets the finished sign.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Structural engineer: confirms footings and wind-load compliance for masonry bases.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Permitting specialist: manages applications and zoning approval with local authorities.</span></li>
+</ul>
+<p><span style="font-weight: 400;">Bringing these roles together early prevents costly redesigns after permits or site surveys reveal conflicts. With the team assembled, focus shifts to branding, typography, and material integration.</span></p>
+<h2><strong>How Can You Integrate Branding, Typography, and Address Numbers into Monument Signs?</strong></h2>
+<div style="text-align: left;"><img src="https://cdn.shopify.com/s/files/1/0326/2541/files/modern-metal-address-numbers-wall-signage.jpg?v=1794415189" alt="Modern metal address numbers and Rising Glen lettering mounted on a gray exterior wall." style="margin-bottom: 16px; float: none;"></div>
+<p><span style="font-weight: 400;">Branding, typography, and address numbers integrate into monument signs through coordinated letter styles, contrast, logo placement, and mounting choices. The sections below cover readability, logo and color integration, masonry mounting practices, and day-to-night lighting effects.</span></p>
+<h3><strong>Why are typography, letter size, and contrast critical for sign readability?</strong></h3>
+<p><span style="font-weight: 400;">Typography, letter size, and contrast are critical for sign readability because they determine how quickly a driver or pedestrian can identify a property from a distance. Letter height should scale with viewing distance, and wider strokes with sans-serif fonts hold up better against masonry textures than thin serif fonts. High contrast between letter color and the sign's base material, such as brushed aluminum numbers against red brick or dark bronze against light limestone, keeps text legible in bright sun and shade alike. Cramped letter spacing blurs at speed, while excessive spacing weakens visual weight. Property owners should prioritize simple, bold typefaces for the primary address and business name, reserving decorative fonts for secondary branding elements only.</span></p>
+<h3><strong>How can you incorporate logos, brand colors, and modern address numbers?</strong></h3>
+<p><span style="font-weight: 400;">Logos, brand colors, and modern address numbers can be incorporated into monument signs by treating each element as a distinct visual layer rather than crowding them onto one surface. A raised or backlit logo typically anchors the top or center of the sign, brand colors appear in accent panels or lighting gels, and address numbers are mounted below or beside the main identification in a complementary metal finish. Coordinating materials matters, since brushed aluminum or bronze numbers read as more modern against brick or concrete than painted plastic digits. Prioritizing fewer, well-placed brand elements over dense signage typically produces a cleaner, more memorable monument sign than cramming every logo variation onto one face.</span></p>
+<h3><strong>What are the best practices for mounting metal letters and plaques on masonry?</strong></h3>
+<div style="text-align: left;"><img src="https://cdn.shopify.com/s/files/1/0326/2541/files/stone-monument-sign-mounted-metal-letters.jpg?v=1794415190" alt="Large silver dimensional letters mounted on a gray stone monument sign for The Marquee on 5th." style="margin-bottom: 16px; float: none;"></div>
+<p><span style="font-weight: 400;">Best practices for mounting metal letters and plaques on masonry are choosing a method that matches letter depth, wall texture, and long-term weather exposure. Common approaches include:</span></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Flush stud mounting, which anchors dimensional letters directly against the masonry surface for a clean, low-profile look.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Projected stud or spacer mounting, which holds letters slightly off the wall to create shadow lines and depth.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Rail mounting, which secures multiple letters or a plaque to a single hidden bar for easier leveling and future replacement.</span></li>
+</ul>
+<p><span style="font-weight: 400;">Concealed hardware and sealant protect masonry from moisture over time.</span></p>
+<h3><strong>How do lighting and material finishes affect visibility day and night?</strong></h3>
+<p><span style="font-weight: 400;">Lighting and material finishes affect visibility day and night by controlling glare, contrast, and how surfaces reflect available light. Matte or brushed metal finishes reduce glare from direct sunlight, while polished finishes can wash out lettering at midday. LED floodlights aimed at wide angles illuminate masonry evenly after dark, and light-colored or halo-lit numbers stand out against dark brick or stone bases. Backlighting performs well on lighter stone and stucco, while contrasting finishes such as bronze or black often read better against red brick. Choosing finishes that hold up under both daylight and artificial light keeps the sign legible around the clock. Consistent legibility sets the stage for choosing metal letters that pair well with any base material.</span></p>
+<h2><strong>How Do Modern Metal Numbers, Letters, and Plaques Work with Brick, Stone, and Concrete?</strong></h2>
+<p><span style="font-weight: 400;">Modern metal numbers, letters, and plaques attach to brick, stone, and concrete monument signs through hardware-based mounting rather than permanent alteration. The following sections cover finish pairing, replaceable design, masonry mounting methods, and updating an existing sign without a full rebuild.</span></p>
+<h3><strong>Which metal finishes and styles pair best with brick, stone, and concrete bases?</strong></h3>
+<p><span style="font-weight: 400;">The metal finishes that pair best with brick, stone, and concrete bases are brushed aluminum, dark bronze, and powder-coated black, each creating contrast against masonry texture. Lighter finishes such as brushed aluminum suit pale stone or concrete, while dark bronze and dark powder coats stand out against red brick or warm stone tones.</span></p>
+<p><span style="font-weight: 400;">Protecting the masonry base matters as much as selecting a finish. According to Brick &amp; Stone Master, brick monument sign repair in Fort Worth ranges from $500 to $2,500 for minor tuck-pointing and $7,500 to $20,000 or more for full structural restoration. Choosing corrosion-resistant metal and careful mounting techniques helps property owners avoid these costly repairs.</span></p>
+<h3><strong>How can you future-proof your monument sign with replaceable numbers and plaques?</strong></h3>
+<p><span style="font-weight: 400;">You can future-proof your monument sign with replaceable numbers and plaques by using modular, stud-mounted, or rail-mounted metal elements instead of letters carved or painted directly into masonry. This lets owners update a name, address, or tenant list without damaging the brick, stone, or concrete base. Options for future-proofing include:</span></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Standardized mounting hardware sized for easy removal and reinstallation</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Metal plaques with interchangeable panels for tenant or branding changes</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Numbers and letters set on rails rather than adhesive, allowing quick swaps</span></li>
+</ul>
+<p><span style="font-weight: 400;">Because masonry is expensive to repair, designing for replaceability from the start protects the sign's long-term value whenever a business rebrands or a property changes hands.</span></p>
+<h3><strong>How do drilled, stud-mounted, and rail-mounted installations differ on masonry?</strong></h3>
+<p><span style="font-weight: 400;">Drilled, stud-mounted, and rail-mounted installations differ on masonry in how they anchor letters and how much they alter the surface. Drilled installations create holes directly into brick, stone, or concrete to seat anchors, offering a flush, minimal-profile look but leaving permanent marks if letters are ever removed. Stud-mounted installations use threaded studs on the back of each letter, set into pre-drilled holes with adhesive, holding pieces slightly off the surface for a shadow effect. Rail-mounted installations attach one metal rail to the masonry, then let letters slide or clip onto it, limiting drilling to a few anchor points and easing future swaps.</span></p>
+<h3><strong>How can modern address numbers update an existing monument sign without rebuilding it?</strong></h3>
+<p><span style="font-weight: 400;">Modern address numbers can update an existing monument sign without rebuilding it by replacing outdated letters and plaques with new metal numbers mounted directly onto the current brick, stone, or concrete base. This retrofit approach uses the same stud-mounted or rail-mounted hardware discussed above, so installers remove old dimensional letters and attach updated numbers using the existing anchor points whenever possible. Because the masonry stays intact, owners avoid the cost of a full rebuild.</span></p>
+<p><span style="font-weight: 400;">This makes metal upgrades a cost-effective way to modernize a sign's look without replacing the masonry base. With mounting methods established, choosing the right address numbers becomes the final design step.</span></p>
+<h2><strong>How Should You Approach Monument Sign Design with Modern House Numbers?</strong></h2>
+<div style="text-align: left;"><img src="https://cdn.shopify.com/s/files/1/0326/2541/files/modern-black-monument-sign-custom-metal-lettering.jpg?v=1794415190" alt="Black monument sign featuring custom metal Wasko lettering, branding, and vertical address numbers." style="margin-bottom: 16px; float: none;"></div>
+<p><span style="font-weight: 400;">You should approach monument sign design with modern house numbers by pairing durable masonry materials with sleek metal numbers, letters, and plaques positioned for road visibility while meeting local zoning setbacks. This section covers how Modern House Numbers' products enhance monument signs and key material takeaways.</span></p>
+<h3><strong>How can Modern House Numbers' metal numbers, letters, and plaques enhance your monument sign?</strong></h3>
+<p><span style="font-weight: 400;">Modern House Numbers' metal numbers, letters, and plaques can enhance your monument sign by adding crisp, architecturally designed accents that stand out against brick, stone, or concrete bases. Crafted from solid, recycled 3/8-inch aluminum, these pieces mount securely onto masonry surfaces and resist corrosion, weathering, and fading. According to a 2025 signage industry analysis published on LinkedIn, traditional signage continues to offer physical presence and elevated brand visibility, with accessibility for all audiences remaining a key design consideration, a principle Modern House Numbers applies through bold, legible fonts and finishes. Every handcrafted number, letter, and plaque ships with a personalized drilling template and concealed hardware for a clean, professional installation.</span></p>
+<h3><strong>What are the key takeaways about choosing between brick, stone, and concrete monument signs for your property?</strong></h3>
+<p><span style="font-weight: 400;">The key takeaways about choosing between brick, stone, and concrete monument signs for your property are that each material trades cost, longevity, and maintenance differently. Stone offers the longest lifespan and lowest upkeep, brick balances durability with classic curb appeal, and concrete provides the most budget-friendly, customizable option. Whichever base you choose, pairing it with quality metal numbers, letters, and plaques ties the design together and keeps your address legible for years. For most properties, matching material choice to long-term maintenance budget matters more than upfront cost alone, since a lower-priced sign that needs frequent repair can cost more over its lifespan. With your material chosen, Modern House Numbers can craft the finishing details that make it shine.</span><br></p>
+    </div>
+    </div>
+    <div class="post-tail">
+<div class="md:flex mb-24">
+                <div class="w-full text-center md:w-1/4 p-6 md:p-0">
+                    <img loading="lazy" decoding="async" src="https://cms.modernhousenumbers.com/wp-content/uploads/2022/08/about_brandy.png"
+                         alt="Picture of the Author"
+                         class="mx-auto object-contain rounded-full"/>
+                </div>
+                <div class="w-full text-left md:w-3/4 pl-6">
+                    
+                    <span class="text-xl mb-2 text-barlow" itemprop="author" itemscope itemtype="https://schema.org/Person">brandy mclain, author</span>
+                    <p class="text-base font-light leading-tight">
+                        Brandy is an urban planner and site designer with experience at private & non-profit organizations and has been responsible for land development and regional visioning projects. She holds a Bachelor of Architecture and Master in Urban Planning from the University of Arizona. Brandy is passionate about community involvement, anything handmade and holds fond memories of learning to sew at age five. 
+                    </p>
+                    <p class="mt-6">
+                        You can learn more about Brandy on <a itemprop="url"  href="https://www.linkedin.com/in/brandymclain" title="Brandy's Linked In Profile" target="_blank">LinkedIn</a>, at <a href="https://shoutoutsocal.com/meet-rick-brandy-mclain-architect-designer-craftsman/" title="An interview with Brandy at the ShoutOut SoCal website" target="_blank">ShoutOut SoCal</a>, or at the <a href="https://sdvoyager.com/interview/exploring-life-business-with-brandy-rick-mclain-of-modern-house-numbers-modernhousenumbers-com/" title="An interview with Brandy at the San Diego Voyager website" target="_blank">San Diego Voyager</a>.
+                    </p>
+                
+                </div>
+            </div>
+<div class="my-4 text-center">
+    <div class="text-sm font-semibold uppercase">You may also be interested in:</div>
+
+    <div class="flex flex-wrap justify-center">
+
+        
+    
+        
+            
+            
+
+                <div class="sm:w-1/2 md:w-1/3 md:px-2 py-4 md:pb-8">
+    <a href="https://www.modernhousenumbers.com/blogs/news/install-large-mailbox-numbers-rural-mailboxes"><img loading="lazy" decoding="async" src="https://www.modernhousenumbers.com/cdn/shop/articles/installing-mailbox-address-numbers.jpg?crop=center&height=600&v=1797844066&width=600"
+                                     class="object-contain animated pb-4 scroll-fade"
+                                     alt="How to Install Large Mailbox Numbers on Rural Mailboxes"/></a>
+    <div class="text-grayMediumLight uppercase">
+        <div class="text-xs">12.21.26</div>
+        <!--div class="w-1/2 border-b border-grayMediumLight h-1 py-1">&nbsp;</div -->
+        <div class="my-1 text-xs text-grayMediumLight tagwrapper">
+            
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+        </div>
+    </div>
+    <h3 class="text-blogserif text-xl leading-7 font-semibold mt-4 mb-4 normal-case"><a
+                href="https://www.modernhousenumbers.com/blogs/news/install-large-mailbox-numbers-rural-mailboxes">How to Install Large Mailbox Numbers on Rural Mailboxes</a></h3>
+    <div class="text-sm">
+
+        <!--div class="text-grayMediumLight mb-2">by rick mclain</div-->
+
+        
+            <p>Installing large mailbox numbers on rural mailboxes means selecting compliant, high-visibility numbers, preparing the surface correctly, and securing them with materials rated for outdoor conditions. This guide covers USPS compliance and visibility standards, tools and materials, surface preparation, step-by-step installation, long-term maintenance, and how architect-designed numbers improve both durability and curb appeal. USPS regulations set a 1-inch minimum number height...</p>
+        
+
+        <br/><a href="https://www.modernhousenumbers.com/blogs/news/install-large-mailbox-numbers-rural-mailboxes"
+                class="text-black inline-block mt-4 bg-grayLight py-1 text-xs tracking-wide px-4 hover:text-white hover:bg-gray"
+                title="read more!">READ MORE</a>
+    </div>
+</div>
+
+                <!--1-->
+            
+        
+    
+        
+            
+            
+
+                <div class="sm:w-1/2 md:w-1/3 md:px-2 py-4 md:pb-8">
+    <a href="https://www.modernhousenumbers.com/blogs/news/best-materials-for-outdoor-mailbox-numbers"><img loading="lazy" decoding="async" src="https://www.modernhousenumbers.com/cdn/shop/articles/best-outdoor-mailbox-number-materials.jpg?crop=center&height=600&v=1797447193&width=600"
+                                     class="object-contain animated pb-4 scroll-fade"
+                                     alt="Best Materials for Outdoor Mailbox Numbers: Comparison Guide"/></a>
+    <div class="text-grayMediumLight uppercase">
+        <div class="text-xs">12.16.26</div>
+        <!--div class="w-1/2 border-b border-grayMediumLight h-1 py-1">&nbsp;</div -->
+        <div class="my-1 text-xs text-grayMediumLight tagwrapper">
+            
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+        </div>
+    </div>
+    <h3 class="text-blogserif text-xl leading-7 font-semibold mt-4 mb-4 normal-case"><a
+                href="https://www.modernhousenumbers.com/blogs/news/best-materials-for-outdoor-mailbox-numbers">Best Materials for Outdoor Mailbox Numbers: Comparison Guide</a></h3>
+    <div class="text-sm">
+
+        <!--div class="text-grayMediumLight mb-2">by rick mclain</div-->
+
+        
+            <p>Outdoor mailbox numbers are a functional exterior detail that must withstand sun, rain, temperature swings, and in some climates, salt air, while remaining legible and visually intentional. The material you choose determines how long numbers last, how much upkeep they require, and how well they complement your home's exterior. This guide covers why material selection matters, how the most common...</p>
+        
+
+        <br/><a href="https://www.modernhousenumbers.com/blogs/news/best-materials-for-outdoor-mailbox-numbers"
+                class="text-black inline-block mt-4 bg-grayLight py-1 text-xs tracking-wide px-4 hover:text-white hover:bg-gray"
+                title="read more!">READ MORE</a>
+    </div>
+</div>
+
+                <!--2-->
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+
+
+    </div>
+
+</div>
+    <div class="text-center md:text-left mb-12"><a class="post-back" href="https://www.modernhousenumbers.com/blogs/news">&laquo; BACK</a></div>
+    </div>
+  </article>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+
+      <nav class="foot-col" aria-label="Shop">
+        <h3>Shop</h3>
+        <ul>
+          <li><a href="https://www.modernhousenumbers.com/products/house-numbers-letters">Numbers + Letters</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/quick-ship">QuickShip</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/plaque">Plaques</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/restroom-signs">Restroom Signs</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/mailbox-numbers-letters">Decals</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/custom">Custom</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/gift-card">Gift Cards</a></li>
+          <li><a href="/">Trade</a></li>
+        </ul>
+      </nav>
+
+      <nav class="foot-col" aria-label="Help">
+        <h3>Help</h3>
+        <ul>
+          <li><a href="https://www.modernhousenumbers.com/pages/contact">Contact Us</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/installation">Installation</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/faqs">FAQs</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/resources">Resources</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/resources#design-guides">Design Guides</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/resources#specifications">Specifications</a></li>
+          <li><a href="https://app.modernhousenumbers.com/">Trade Portal</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/trade-program-signup">Trade Program Signup</a></li>
+        </ul>
+      </nav>
+
+      <nav class="foot-col" aria-label="About">
+        <h3>About</h3>
+        <ul>
+          <li><a href="https://www.modernhousenumbers.com/pages/our-story">Our Story</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/gallery">Gallery</a></li>
+          <li><a href="https://www.modernhousenumbers.com/blogs/news">Blog</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/sustainability">Sustainability</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/recycle-it">Recycle It</a></li>
+          <li><a href="https://cms.modernhousenumbers.com/partner/">Collaborate</a></li>
+        </ul>
+      </nav>
+
+      <div class="foot-col foot-signup">
+        <div class="foot-social">
+        <a href="https://www.instagram.com/modernhousenumbers/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.05 1.8.25 2.2.42.6.2 1 .46 1.4.9.44.43.7.83.9 1.4.17.4.37 1 .42 2.2.06 1.3.07 1.7.07 4.9s0 3.6-.07 4.9c-.05 1.2-.25 1.8-.42 2.2-.2.6-.46 1-.9 1.4-.43.44-.83.7-1.4.9-.4.17-1 .37-2.2.42-1.3.06-1.7.07-4.9.07s-3.6 0-4.9-.07c-1.2-.05-1.8-.25-2.2-.42-.6-.2-1-.46-1.4-.9-.44-.43-.7-.83-.9-1.4-.17-.4-.37-1-.42-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.9c.05-1.2.25-1.8.42-2.2.2-.6.46-1 .9-1.4.43-.44.83-.7 1.4-.9.4-.17 1-.37 2.2-.42C8.4 2.2 8.8 2.2 12 2.2zm0 5.4a4.4 4.4 0 1 0 0 8.8 4.4 4.4 0 0 0 0-8.8zm0 7.2a2.8 2.8 0 1 1 0-5.6 2.8 2.8 0 0 1 0 5.6zm5.6-7.4a1 1 0 1 1-2 0 1 1 0 0 1 2 0z"/></svg></a>
+        <a href="https://www.facebook.com/modernhousenumbers" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.25-1.5 1.55-1.5h1.65V3.6c-.29-.04-1.27-.13-2.41-.13-2.38 0-4.01 1.45-4.01 4.12V9.9H7.6V13h2.68v8h3.22z"/></svg></a>
+        <a href="https://www.pinterest.com/modernhousenumbers/" target="_blank" rel="noopener" aria-label="Pinterest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.65 19.3c-.09-.78-.17-1.98.03-2.83.18-.78 1.19-4.98 1.19-4.98s-.3-.6-.3-1.5c0-1.4.82-2.45 1.83-2.45.86 0 1.28.65 1.28 1.43 0 .87-.56 2.17-.84 3.38-.24 1.01.5 1.83 1.5 1.83 1.8 0 3.19-1.9 3.19-4.65 0-2.43-1.75-4.13-4.24-4.13-2.89 0-4.59 2.17-4.59 4.4 0 .88.34 1.81.76 2.32.08.1.1.19.07.29l-.28 1.15c-.05.18-.15.22-.34.13-1.26-.59-2.05-2.43-2.05-3.92 0-3.19 2.32-6.12 6.68-6.12 3.51 0 6.24 2.5 6.24 5.84 0 3.49-2.2 6.29-5.25 6.29-1.03 0-1.99-.53-2.32-1.17l-.63 2.4c-.23.88-.85 1.99-1.26 2.66A10 10 0 1 0 12 2z"/></svg></a>
+        <a href="https://www.houzz.com/professionals/building-supplies/modern-house-numbers-pfvwus-pf~1988483036" target="_blank" rel="noopener" aria-label="Houzz"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2h4.4v5.3L20 10.6V22h-6.9v-5.2h-2.2V22H4V2z"/></svg></a>
+        <a href="https://www.youtube.com/@modernhousenumbers" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2s-.2-1.4-.8-2c-.75-.8-1.6-.8-2-.85C16 4.2 12 4.2 12 4.2h-.01s-4 0-6.8.2c-.4.05-1.24.05-2 .85-.6.6-.79 2-.79 2S2.2 8.8 2.2 10.5v1.6c0 1.65.2 3.3.2 3.3s.19 1.4.79 2c.76.8 1.76.78 2.21.86 1.6.15 6.6.2 6.6.2s4 0 6.8-.21c.4-.05 1.25-.05 2-.85.6-.6.8-2 .8-2s.2-1.65.2-3.3v-1.6c0-1.65-.2-3.3-.2-3.3zM10 14.6V8.9l5.2 2.86L10 14.6z"/></svg></a>
+        </div>
+        <h3>Sign me up</h3>
+        <p>Get exclusive access to new products and deals. Unsubscribe at any time.</p>
+        <form method="get" action="https://www.modernhousenumbers.com/pages/trade-program-signup">
+          <label class="skip" for="foot-email">Email</label>
+          <input id="foot-email" name="email" type="email" placeholder="email" autocomplete="email" required>
+          <button type="submit">Sign up</button>
+        </form>
+      </div>
+
+    </div>
+
+    <div class="foot-legal">
+      <span>&copy; 2025 Modern House Numbers</span>
+      <span>Proudly Made in USA</span>
+      <a href="https://www.modernhousenumbers.com/policies/refund-policy">Policies</a>
+      <a href="https://www.modernhousenumbers.com/policies/privacy-policy">Privacy</a>
+      <a href="https://www.modernhousenumbers.com/pages/accessibility">Accessibility</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
