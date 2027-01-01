@@ -1,0 +1,1161 @@
+<!DOCTYPE html>
+<!--
+  REVIEW DRAFT on a copy of the Modern House Numbers blog post
+  Static replica of https://www.modernhousenumbers.com/blogs/news/how-to-quickly-get-stylish-mailbox-plaques-and-decals
+  Article copy, author box and related posts: live post, copied 2027-01-01, unchanged. Added: the answer box under the H1.
+  Change the text in mhn-font-picker/build/answer_boxes.py and run build_answer_boxes.py.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Quickly Get Stylish Mailbox Plaques and Decals</title>
+<meta name="description" content="Easily upgrade your curb appeal with stylish mailbox plaques and decals. Discover quick ways to find and install eye-catching designs for any mailbox style.">
+<link rel="canonical" href="https://www.modernhousenumbers.com/blogs/news/how-to-quickly-get-stylish-mailbox-plaques-and-decals">
+<meta name="robots" content="noindex,nofollow">
+<!-- Preview deployment: noindex so this copy never competes with the live post it replicates. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Muli:400,600,700%7CBarlow:200,300,400,500,600,700%7CLibre+Baskerville">
+<style>
+:root{
+  --ink:#393838;--orange:#f36a10;--orange-dk:#d65c0c;--line-soft:#e9e9eb;--maxw:1180px;
+  --head:Barlow,Helvetica,Arial,sans-serif;--body:Muli,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--body);font-size:16px;line-height:1.5;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+a{color:var(--ink);text-decoration:none}
+img{max-width:100%;display:block}
+.container{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+
+/* ---- header ---- */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.96);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line-soft)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:74px}
+.nav .logo img{height:38px;width:auto}
+.nav-links{display:flex;gap:1.6rem;align-items:center}
+.nav-links a{font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--ink)}
+.nav-links a:hover{color:var(--orange)}
+.nav-links a[aria-current]{color:var(--orange)}
+@media(max-width:900px){.nav-links{display:none}}
+
+
+/* ---- footer: dark, three link columns + signup, as on the live site ---- */
+.site-footer{background:#2b2b2b;color:#d9d7d4;padding:44px 0 28px;font-size:.8rem}
+.foot-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+@media(min-width:900px){.foot-grid{grid-template-columns:repeat(3,1fr) 1.4fr;gap:36px}}
+@media(max-width:620px){.foot-grid{grid-template-columns:repeat(2,1fr)}}
+.foot-col h3{font-family:var(--body);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;
+  font-weight:700;color:#fff;margin:0 0 .8rem}
+.foot-col ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.4rem}
+.foot-col a{color:#d9d7d4;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.foot-col a:hover{color:var(--orange)}
+.foot-signup p{font-size:.74rem;color:#b5b2ae;margin:0 0 .7rem}
+.foot-signup input{width:100%;padding:.5rem .6rem;border:1px solid #4a4a4a;background:#232323;
+  color:#fff;font-family:var(--body);font-size:.8rem;border-radius:0}
+.foot-signup button{margin-top:.6rem;width:100%;padding:.55rem 1rem;border:0;background:var(--orange);
+  color:#fff;font-family:var(--body);font-size:.72rem;font-weight:700;letter-spacing:.14em;
+  text-transform:uppercase;cursor:pointer}
+.foot-signup button:hover{background:var(--orange-dk)}
+.foot-social{display:flex;gap:.9rem;margin-bottom:1rem}
+.foot-social a{color:#d9d7d4}.foot-social svg{width:17px;height:17px;fill:currentColor}
+.foot-social a:hover{color:var(--orange)}
+.foot-legal{display:flex;flex-wrap:wrap;gap:1.2rem;margin-top:32px;padding-top:18px;
+  border-top:1px solid #3d3d3d;font-size:.72rem;color:#b5b2ae}
+.foot-legal a{color:#b5b2ae}.foot-legal a:hover{color:var(--orange)}
+
+
+/* ---- blog post, measured from the live post at 1280 and 375 px ---- */
+.post{font-family:var(--body);font-size:16px;line-height:1.5;color:var(--ink)}
+.post h1,.post h2,.post h3,.post p,.post ul,.post ol{margin:0;padding:0}
+.post img{display:block;max-width:100%;height:auto}
+.post-wrap{max-width:768px;margin:0 auto;padding:12px 8px 24px}
+@media(min-width:768px){.post-wrap{padding-left:48px;padding-right:48px}}
+.post-meta{color:rgba(183,182,182,.75);text-align:left}
+.post-return{color:var(--orange);margin-bottom:24px}
+.post-return a{color:var(--orange)}
+.post-date{font-size:12px;line-height:18px}
+.post-rule{width:96px;height:9px;border-bottom:1px solid rgba(183,182,182,.75)}
+.post-h1{margin:16px 0;font-family:"Libre Baskerville","Palatino Linotype",Palatino,Baskerville,Georgia,serif;
+  font-size:28.8px;font-weight:300;line-height:1.2;text-align:left;color:var(--ink)}
+@media(min-width:768px){.post-h1{font-size:35.2px}}
+.post .shopifycontent{margin-bottom:48px;font-size:18px;line-height:27px;text-align:left}
+.post .shopifycontent p{margin:0 0 16px;line-height:1.5}
+.post .shopifycontent h2{margin:24px 0 12px;font-family:var(--body);font-size:24px;font-weight:500;line-height:24px}
+.post .shopifycontent h3{margin:24px 0 48px;font-family:var(--head);font-size:24px;font-weight:700;line-height:36px;text-transform:uppercase}
+.post .shopifycontent ul{list-style:disc;margin:0 0 2em 20px}
+.post .shopifycontent ol{list-style:none}
+.post .shopifycontent img{margin-bottom:1em}
+.post .shopifycontent a,.post p a{font-weight:600;text-decoration:underline;color:var(--ink)}
+.post .shopifycontent a:hover,.post p a:hover{color:var(--orange)}
+.post-back{display:inline-block;margin-top:16px;padding:4px 16px;background:#f0f0f0;color:#000;
+  font-size:12px;line-height:18px;letter-spacing:.3px}
+.post-back:hover{background:var(--ink);color:#fff}
+
+/* ---- the theme utilities the author box and related posts use ---- */
+.post .flex{display:flex}.post .flex-wrap{flex-wrap:wrap}.post .justify-center{justify-content:center}
+.post .w-full{width:100%}.post .mx-auto{margin-left:auto;margin-right:auto}
+.post .text-left{text-align:left}.post .text-center{text-align:center}
+.post .p-6{padding:1.5rem}.post .pl-6{padding-left:1.5rem}.post .py-4{padding-top:1rem;padding-bottom:1rem}
+.post .py-1{padding-top:.25rem;padding-bottom:.25rem}.post .px-4{padding-left:1rem;padding-right:1rem}.post .pb-4{padding-bottom:1rem}
+.post .my-1{margin-top:.25rem;margin-bottom:.25rem}.post .my-4{margin-top:1rem;margin-bottom:1rem}
+.post .mt-4{margin-top:1rem}.post .mb-4{margin-bottom:1rem}.post .mt-6{margin-top:1.5rem}.post .mb-2{margin-bottom:.5rem}
+.post .mb-12{margin-bottom:3rem}.post .mb-24{margin-bottom:6rem}
+.post .text-xs{font-size:.75rem}.post .text-sm{font-size:.875rem}.post .text-base{font-size:1rem}.post .text-xl{font-size:1.25rem}
+.post .leading-7{line-height:1.75rem}.post .leading-tight{line-height:1.25}
+.post .font-light{font-weight:300}.post .font-semibold{font-weight:600}
+.post .uppercase{text-transform:uppercase}.post .normal-case{text-transform:none}.post .tracking-wide{letter-spacing:.025em}
+.post .inline-block{display:inline-block}.post .rounded-full{border-radius:9999px}.post .object-contain{object-fit:contain}
+.post .text-barlow{font-family:Barlow,Helvetica,Arial,sans-serif}
+.post .text-blogserif{font-family:"Libre Baskerville","Palatino Linotype",Palatino,Baskerville,Georgia,serif}
+.post .text-grayMediumLight{color:rgba(183,182,182,.75)}.post .text-black{color:#000}
+.post .bg-grayLight{background:#f0f0f0}
+.post .hover\:text-white:hover{color:#fff}.post .hover\:bg-gray:hover{background:var(--ink)}
+.post h3.text-blogserif a{color:var(--ink)}
+@media(min-width:640px){.post .sm\:w-1\/2{width:50%}}
+@media(min-width:768px){
+  .post .md\:flex{display:flex}.post .md\:p-0{padding:0}.post .md\:px-2{padding-left:.5rem;padding-right:.5rem}
+  .post .md\:pb-8{padding-bottom:2rem}.post .md\:w-1\/4{width:25%}.post .md\:w-3\/4{width:75%}.post .md\:w-1\/3{width:33.333333%}
+  .post .md\:text-left{text-align:left}
+}
+
+
+/* ---- phones ---- */
+.nav-mobile{display:none;position:relative}
+@media(max-width:900px){
+  .nav-mobile{display:block;flex:0 0 auto}
+  .nav-mobile summary{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 2px 0 8px;list-style:none;cursor:pointer;
+    font-size:.82rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+  .nav-mobile summary::-webkit-details-marker{display:none}
+  .nav-burger{position:relative;display:block;width:18px;height:2px;background:var(--ink)}
+  .nav-burger::before,.nav-burger::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink)}
+  .nav-burger::before{top:-6px}.nav-burger::after{top:6px}
+  .nav-mobile nav{position:absolute;right:0;top:calc(100% + 16px);z-index:70;min-width:210px;padding:6px 0;background:#fff;
+    border:1px solid var(--line-soft);box-shadow:0 10px 28px rgba(57,56,56,.14)}
+  .nav-mobile nav a{display:block;padding:13px 20px;font-size:.85rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+  .nav-mobile nav a:hover{color:var(--orange)}
+  /* The wide logo (1156 x 112) keeps its proportions and shrinks to fit beside the menu. */
+  .nav .logo{flex:1 1 auto;min-width:0;display:flex;align-items:center;min-height:44px}
+  .nav .logo img{width:auto;height:auto;max-width:100%;max-height:38px}
+}
+/* Bigger tap areas, same look. */
+.post-return a{display:inline-block;padding:12px 0;margin:-12px 0}
+.post a.bg-grayLight,.post .post-back{position:relative}
+.post a.bg-grayLight::after,.post .post-back::after{content:"";position:absolute;left:0;right:0;top:-9px;bottom:-9px}
+/* The live theme draws the author photo in a 3:2 box (312 x 208 on a phone, 168 x 112 on desktop). */
+.post .md\:flex.mb-24 img{width:100%;aspect-ratio:3/2;object-fit:contain}
+@media(max-width:620px){
+  .foot-col h3{font-size:.8rem}
+  .foot-col ul{gap:0}
+  .foot-col a{display:inline-block;padding:12px 0;font-size:.8rem}
+  /* Full-size social tap targets need the whole row, so the signup block spans both columns. */
+  .foot-signup{grid-column:1/-1}
+  .foot-signup p{font-size:.85rem}
+  .foot-signup input{min-height:44px;font-size:16px}
+  .foot-signup button{min-height:44px;font-size:.8rem}
+  .foot-social{gap:2px;margin-left:-13px}
+  .foot-social a{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px}
+  .foot-legal{gap:0 18px;font-size:.8rem}
+  .foot-legal a{display:inline-block;padding:12px 0}
+}
+
+
+/* ---- article + sticky font picker: the picker stays beside the article and stops where the article ends ---- */
+.post-wrap.has-side{max-width:1156px}
+.post-cols{display:grid;grid-template-columns:minmax(0,1fr)}
+.post-cols .mhnfp{margin:0 0 28px}
+.post-cols .shopifycontent{margin-bottom:0}
+.post .post-h1{margin:16px 0}
+.post-tail{max-width:672px;margin-top:48px}
+.post .shopifycontent h2 img{margin-top:12px}
+@media(min-width:1000px){
+  .post-cols{grid-template-columns:minmax(0,672px) 356px;column-gap:32px}
+  .post-cols .post-head{grid-column:1;grid-row:1}
+  .post-cols .shopifycontent{grid-column:1;grid-row:2}
+  .post-cols .mhnfp{grid-column:2;grid-row:1 / span 2;margin:0}
+}
+@media(min-width:1000px) and (max-width:1099px){.post-cols{column-gap:28px;grid-template-columns:minmax(0,1fr) 330px}.post-wrap.has-side{padding-left:24px;padding-right:24px}}
+.post-cols.is-top{display:block}
+.post-cols.is-top .mhnfp{margin:0 0 28px}
+
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;z-index:200;background:#fff;padding:.7rem 1rem;border:2px solid var(--orange)}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="https://www.modernhousenumbers.com" aria-label="Modern House Numbers home">
+      <img src="https://www.modernhousenumbers.com/cdn/shop/t/16/assets/logo_wide.png"
+           alt="Modern House Numbers" width="180" height="38">
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="https://www.modernhousenumbers.com/collections/all">Shop</a>
+      <a href="https://www.modernhousenumbers.com/pages/gallery">Gallery</a>
+      <a href="https://www.modernhousenumbers.com/pages/resources">Resources</a>
+      <a href="/trade">Trade</a>
+      <a href="https://www.modernhousenumbers.com/pages/our-story">About</a>
+    </nav>
+    <details class="nav-mobile">
+      <summary><span class="nav-burger" aria-hidden="true"></span>Menu</summary>
+      <nav aria-label="Mobile"><a href="https://www.modernhousenumbers.com/collections/all">Shop</a><a href="https://www.modernhousenumbers.com/pages/gallery">Gallery</a><a href="https://www.modernhousenumbers.com/pages/resources">Resources</a><a href="/trade">Trade</a><a href="https://www.modernhousenumbers.com/pages/our-story">About</a></nav>
+    </details>
+  </div>
+</header>
+
+<main id="main" class="post">
+<div class="post-wrap">
+  <article itemscope itemtype="https://schema.org/BlogPosting">
+    <div class="post-cols is-top">
+    <div class="post-head">
+      <div class="post-meta">
+        <div class="post-return">&laquo; <a href="https://www.modernhousenumbers.com/blogs/news">Return to Blog</a></div>
+        <div class="post-date">07.24.25</div>
+        <div class="post-rule"></div>
+      </div>
+      <h1 class="post-h1" itemprop="name">How to Quickly Get Stylish Mailbox Plaques and Decals</h1>
+    </div>
+    <div class="shopifycontent blog" itemprop="articleBody">
+<div style="background: #7C832D; color: #ffffff; text-align: center; padding: 44px 9%; margin: 0 0 2em;">
+<p style="margin: 0; line-height: 1.8; color: #ffffff;">The best mailbox address plaque is either a quick DIY reflective kit (~$20 to $30) or a weather-resistant custom metal sign (~$40 to $70+). Both make a home easier to find.</p>
+<ul style="margin: 1em auto 0; padding-left: 1.4em; max-width: 560px; text-align: left; line-height: 1.8; list-style: disc;">
+<li>Metal plaque: the longest-lasting choice</li>
+<li>Vinyl decals: light, low cost, and easy to apply</li>
+<li>Reflective numbers: bright in headlights at night</li>
+<li>Magnetic covers: simple to swap by season</li>
+<li>Wood plaques: a rustic, natural look</li>
+</ul>
+</div>
+<!--div class="text-grayMediumLight mb-2">by rick mclain</div-->
+
+                
+                <p dir="ltr"><span><img alt="" src="https://cdn.shopify.com/s/files/1/0326/2541/files/O_q2MtI8.jpg?v=1753341460"></span></p>
+<p dir="ltr"><span>Modern House Numbers<strong> </strong>specializes in providing high-quality, stylish mailbox plaques and decals that enhance your home's curb appeal. Our range of customizable products includes everything from elegant metal plaques to vibrant vinyl decals, ensuring that your mailbox stands out while reflecting your style.</span></p>
+<p dir="ltr"><span>What sets us apart from other providers is our commitment to exceptional quality, durability, and ease of installation. With our user-friendly designs, you can update your mailbox in minutes without the need for professional help. </span></p>
+<p dir="ltr"><span>Whether you're looking to increase visibility or simply add a touch of elegance, we've got the perfect solution for you.</span></p>
+<h2 dir="ltr"><span>Why Choose Stylish Mailbox Plaques &amp; Decals?</span></h2>
+<p dir="ltr"><span>When it comes to upgrading the appearance of your home, small details make a significant impact. A stylish mailbox plaque or decal not only enhances your property's exterior but also offers practical benefits that contribute to both style and functionality. Here’s why you should consider investing in high-quality mailbox plaques and decals:</span></p>
+<h3 dir="ltr"><span>Aesthetic Appeal<br></span></h3>
+<ul>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Personalized Design</strong><span><strong>:</strong> With a wide variety of customizable options, you can choose a design that complements your home's architecture and personality. Whether it's a sleek, modern design or a rustic, vintage look, mailbox plaques and decals offer endless possibilities for customization.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Instant Curb Appeal</strong><span><strong>:</strong> A stylish mailbox can significantly elevate the overall look of your property. As one of the first things people notice, a unique and personalized mailbox instantly boosts your home’s curb appeal.</span><span><br></span></p>
+</li>
+</ul>
+<h3 dir="ltr">Durability &amp; Weather Resistance<strong><br></strong>
+</h3>
+<ul>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Built to Last</strong><span><strong>:</strong> High-quality materials, such as metal, acrylic, and durable vinyl, ensure that your mailbox plaque or decal withstands the test of time. Resistant to fading, peeling, and chipping, these products maintain their pristine appearance through various weather conditions.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>All-Weather Protection</strong><span><strong>: </strong>Many mailbox decals are made from weather-resistant vinyl, ensuring they stay vibrant even in rain, snow, or intense sunlight. With UV protection built into the material, you won’t have to worry about frequent replacements.</span><span><br></span></p>
+</li>
+</ul>
+<h3 dir="ltr"><span>Ease of Installation<br></span></h3>
+<ul>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>User-Friendly</strong><span><strong>: </strong>One of the key advantages of <a href="https://www.modernhousenumbers.com/products/mailbox-numbers-letters">mailbox plaques and decals</a> is their ease of installation. All products come with step-by-step instructions and installation hardware, making it easy for homeowners to install them on their own without the need for professional help.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Quick Transformation</strong><span><strong>: </strong>In just a few minutes, you can transform your ordinary mailbox into an attractive feature of your home. Whether it's a vinyl decal or a metal plaque, the installation process is designed to be quick and hassle-free.</span><span><br></span></p>
+</li>
+</ul>
+<h3 dir="ltr"><span>Cost-Effective Enhancement<br></span></h3>
+<ul>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Affordable Elegance</strong><span><strong>:</strong> Upgrading your mailbox doesn’t have to break the bank. Mailbox plaques and decals are an affordable way to improve the exterior of your home. With options ranging from vinyl decals to custom metal plaques, you can choose a product that fits your budget while still achieving a high-end look.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Long-Term Investment</strong><span><strong>: </strong>Given their durability, mailbox plaques and decals provide excellent value for money. With minimal maintenance, your mailbox will continue to impress for years.</span><span><br></span></p>
+</li>
+</ul>
+<h3 dir="ltr"><span>Increased Visibility &amp; Identification<br></span></h3>
+<ul>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Easier Identification</strong><span><strong>:</strong> A well-designed mailbox plaque or decal can make your home easier to locate, especially if you live in a rural area or on a street with many similar-looking houses. Custom address decals make sure that your house number stands out and is easily visible from the road.</span></p>
+</li>
+</ul>
+<p dir="ltr"><span><span><img alt="" src="https://cdn.shopify.com/s/files/1/0326/2541/files/3bR1KMU0.jpg?v=1753341932"></span></span></p>
+<p dir="ltr"><span>In summary, stylish mailbox plaques and decals are not only a cost-effective and visually appealing solution to enhance your home’s exterior but also a practical choice that improves visibility and durability. With a wide range of customization options and easy installation, there’s no reason not to elevate your mailbox’s look today.</span></p>
+<h2 dir="ltr"><span>Types of Stylish Mailbox Plaques &amp; Decals</span></h2>
+<p dir="ltr"><span>Mailbox plaques and decals come in a wide variety of styles, materials, and designs, ensuring that there is an option for every homeowner. Whether you’re looking for a contemporary look, a more classic vibe, or something unique, you’ll find something that fits your vision. Let’s break down the most popular types of mailbox plaques and decals.</span></p>
+<h3 dir="ltr"><span>1. Custom Metal Address Plaques<br></span></h3>
+<h4 dir="ltr"><img src="https://cdn.shopify.com/s/files/1/0326/2541/files/6GOCJ89o.jpg?v=1753341983" alt="" style="display: block; margin-left: auto; margin-right: auto;"></h4>
+<ul>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Material</strong><span><strong>:</strong> Crafted from high-quality metals such as aluminum, steel, or copper, these plaques are built to last and offer a sleek, modern aesthetic.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Customization Options</strong><span><strong>:</strong> You can personalize these plaques with your street name, house number, or any other text you choose. Available in different finishes, including brushed, matte, and polished, these plaques are ideal for homeowners who want a sophisticated, timeless look.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Durability</strong><span><strong>:</strong> They are resistant to rust and corrosion, so they are perfect for all weather conditions. These plaques can endure years of exposure to the elements without losing their appeal.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Why Choose It</strong><span><strong>:</strong> Ideal for those seeking a high-end, durable, and classic look that stands out on any type of home exterior.</span><span><br></span></p>
+</li>
+</ul>
+<h3 dir="ltr"><span>2. Vinyl Decals</span></h3>
+<p dir="ltr"><span><img src="https://cdn.shopify.com/s/files/1/0326/2541/files/GtFtrZkY.jpg?v=1753342051" alt=""></span></p>
+<ul>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Material</strong><span><strong>:</strong> Made from high-quality vinyl, these decals are designed to be both lightweight and durable. Vinyl decals come in a wide array of colors, from matte to glossy, ensuring that you can match them to any home exterior.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Customization Options</strong><span><strong>:</strong> Vinyl decals are fully customizable. You can choose your preferred font, color, and even add decorative elements like scrolls, borders, or other graphics to make the design uniquely yours.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Weather-Resistant</strong><span><strong>:</strong> These decals are UV protected, meaning they won’t fade under the sun’s harsh rays. Additionally, they are water-resistant and can withstand rain or snow without peeling or losing their color.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Why Choose It</strong><span><strong>:</strong> If you’re looking for an affordable, easy-to-install option with a wide range of customization, vinyl decals are a perfect choice. They offer both visual appeal and functionality, with quick and simple application.</span><span><br></span></p>
+</li>
+</ul>
+<h3 dir="ltr"><span>3. Acrylic Address Signs with LED Backlighting<br></span></h3>
+<ul>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Material</strong><span><strong>:</strong> Acrylic address signs are a modern alternative to traditional metal plaques, offering a clean and sleek design. These signs can be illuminated with LED backlighting, creating an eye-catching effect that’s especially visible at night.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Customization Options</strong><span><strong>:</strong> Acrylic signs can be personalized with your house number, street name, and other details. The LED backlighting comes in various colors, allowing you to match it to your exterior lighting or home decor.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Durability</strong><span><strong>:</strong> Acrylic is a highly durable material that’s resistant to impacts and weather damage. The LED lighting is energy-efficient and long-lasting, ensuring your address remains visible in low-light conditions.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Why Choose It</strong><span><strong>:</strong> It is Perfect for modern homeowners who want a bold, illuminated look that provides increased visibility, especially at night. It combines the beauty of acrylic with the functionality of LED lighting.</span><span><br></span></p>
+</li>
+</ul>
+<h3 dir="ltr"><span>4. Magnetic Mailbox Covers<br></span></h3>
+<ul>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Material</strong><span><strong>:</strong> Magnetic mailbox covers are made from durable, weatherproof vinyl that easily attaches to the metal surface of your mailbox.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Customization Options</strong><span><strong>:</strong> Choose from a variety of designs, including floral, geometric, modern, or even seasonal themes. These covers are often customizable with your house number or street name to add a personal touch.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Convenience</strong><span><strong>:</strong> Magnetic covers are easy to install and remove. They don’t require screws or adhesives, making them ideal for renters or anyone who wants a non-permanent option.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Why Choose It</strong><span><strong>:</strong> A cost-effective solution for those who want a temporary or seasonal change to their mailbox. The convenience of magnetic covers allows for quick updates without much hassle.</span><span><br></span></p>
+</li>
+</ul>
+<h3 dir="ltr"><span>5. Reflective Mailbox Numbers<br></span></h3>
+<ul>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Material</strong><span><strong>:</strong> Reflective vinyl is a durable and highly visible material that shines brightly when light is directed at it, making it ideal for use on mailboxes.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Customization Options</strong><span><strong>:</strong> These decals come in various fonts, sizes, and colors. The reflective material ensures that the numbers or address are visible day or night.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Weather-Resistant</strong><span><strong>:</strong> Reflective vinyl is designed to withstand the elements, making it a perfect option for homes in any climate.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Why Choose It</strong><span><strong>: </strong>These are a practical choice for anyone who wants to ensure their address is visible at night, improving safety and accessibility. Reflective numbers are a great option for both aesthetics and function.</span><span><br></span></p>
+</li>
+</ul>
+<h3 dir="ltr"><span>6. Wooden Mailbox Plaques<br></span></h3>
+<ul>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Material</strong><span><strong>:</strong> Wooden mailbox plaques are a classic option that provides a rustic, natural look. These plaques are made from high-quality wood, such as cedar or mahogany, and can be treated to resist weather damage.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Customization Options</strong><span><strong>: </strong>You can personalize wooden plaques with laser-engraved text or painted designs. These plaques often feature decorative elements like carved borders, scrolls, or images, giving them a charming, handcrafted feel.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Durability</strong><span><strong>:</strong> While wood is a durable material, wooden plaques may require occasional maintenance (such as sealing or refinishing) to maintain their appearance and longevity in outdoor conditions.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Why Choose It</strong><span><strong>:</strong> Ideal for homeowners who want a traditional or rustic look. Wooden plaques bring a touch of warmth and charm to the exterior of your home.</span><span><br></span></p>
+</li>
+</ul>
+<h2 dir="ltr"><span>Which One Is Right for You?</span></h2>
+<p dir="ltr"><span>Each type of mailbox plaque or decal offers unique benefits depending on your style preferences and practical needs. Here’s a quick guide to help you <a href="https://www.modernhousenumbers.com/blogs/news/how-to-choose-the-perfect-welcome-sign-for-your-home"><strong>choose the best one</strong></a>:</span></p>
+<ul>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>For Modern Appeal</strong><span><strong>:</strong> Acrylic LED signs or metal plaques offer sleek, sophisticated looks.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>For Budget-Friendly Options</strong><span><strong>:</strong> Vinyl decals are affordable and easy to install while still delivering high-quality results.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>For Classic Charm</strong><span><strong>: </strong>Wooden plaques bring a timeless, rustic appeal to your home.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>For Visibility</strong><span><strong>:</strong> Reflective vinyl or LED backlit options ensure your address is visible both day and night.</span><span><br></span></p>
+</li>
+</ul>
+<p dir="ltr"><span>By understanding the different types of mailbox plaques and decals available, you can choose the one that best <a href="https://www.modernhousenumbers.com/blogs/news/how-to-match-numbers-with-your-home-style">fits your home’s style</a>, your budget, and your functional needs. Whether you’re aiming for modern sophistication or rustic charm, the right mailbox plaque can dramatically improve your home’s curb appeal.</span></p>
+<h2 dir="ltr"><span>How to Choose the Perfect Stylish Mailbox Plaque or Decal</span></h2>
+<p dir="ltr"><span>Choosing the right mailbox plaque or decal for your home is about balancing aesthetics, durability, and functionality. Here’s a step-by-step guide to help you make an informed decision.</span></p>
+<h3 dir="ltr"><span>1. Consider Your Home’s Style and Exterior</span></h3>
+<p dir="ltr"><span>The style of your mailbox plaque should complement the overall look and feel of your home’s exterior. Whether you have a modern, traditional, or rustic home, your mailbox plaque can either blend in or make a bold statement. Consider the following:</span></p>
+<ul>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Modern Homes: </strong>Go for sleek, clean designs, such as acrylic address signs with LED backlighting, <a href="https://www.modernhousenumbers.com/blogs/news/how-choose-aluminum-address-plaques-different-architectural-styles">aluminum address plaques</a>, or vinyl decals with minimalist fonts.<br></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Traditional Homes</strong><span><strong>:</strong> Classic wooden plaques, metal address signs, or reflective vinyl decals work well for more traditional homes, providing a timeless appeal.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Rustic or Cottage Homes</strong><span><strong>:</strong> Wooden mailbox plaques or decorative vinyl decals with nature-inspired designs are perfect for rustic homes. These options offer a warm, welcoming feel that aligns with the charm of a country setting.</span><span><br></span></p>
+</li>
+</ul>
+<h3 dir="ltr"><span>2. Think About Durability and Maintenance</span></h3>
+<p dir="ltr"><span>The mailbox plaque you choose will be exposed to outdoor elements year-round, so durability is a critical factor to consider. Here are some things to keep in mind:</span></p>
+<ul>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Weather Resistance</strong><span><strong>:</strong> If your area experiences harsh weather conditions, opt for materials like metal, acrylic, or weatherproof vinyl. These materials resist fading, rust, and damage from rain, snow, and sun exposure.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Maintenance</strong><span><strong>:</strong> Some materials, like wood, may require periodic maintenance, such as resealing or refinishing, to keep them looking fresh. If you prefer low-maintenance options, vinyl or metal plaques may be better choices.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Longevity</strong><span><strong>:</strong> Materials like aluminum and steel are highly durable and will last for years without significant wear and tear. Vinyl decals also offer long-lasting performance, especially if they are UV-protected.</span><span><br></span></p>
+</li>
+</ul>
+<h3 dir="ltr"><span>3. Personalization and Customization Options</span></h3>
+<p dir="ltr"><span>The ability to <a href="https://www.modernhousenumbers.com/blogs/news/the-benefits-of-personalized-plaques-and-signs-for-your-home">personalize your mailbox plaque</a> adds a unique touch to your home. Most providers allow you to customize text, colors, fonts, and even graphics. When choosing your plaque, think about:</span></p>
+<ul>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Text</strong><span><strong>:</strong> Your street name, house number, and even a special phrase can be included. Make sure the text is easy to read and stands out. This is important for visibility, especially at night.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Font and Style</strong><span><strong>: </strong>Choose a font that complements your home’s exterior design. For example, modern homes may benefit from bold, simple fonts, while traditional homes might look better with serif or script fonts.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Graphics and Logos</strong><span><strong>:</strong> Some mailbox plaques allow you to add logos, symbols, or decorative elements like flowers, scrolls, or geometric patterns. Choose design elements that reflect your personality and style.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Color Choices</strong><span><strong>:</strong> Many plaques and decals come with a variety of finish options. Make sure the color of your plaque contrasts well with your home’s exterior for optimal visibility.</span><span><br></span></p>
+</li>
+</ul>
+<h3 dir="ltr"><span>4. Consider Visibility and Safety</span></h3>
+<p dir="ltr"><span>One of the primary functions of a mailbox plaque is to ensure that your address is visible to mail carriers, visitors, and emergency responders. Consider the following:</span></p>
+<ul>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Reflective Elements</strong><span><strong>: </strong>Reflective vinyl or LED-backlit address signs are an excellent choice if you want your address to stand out at night. Reflective decals or plaques will catch the light from headlights, ensuring visibility even in low light.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Size and Placement</strong><span><strong>:</strong> Ensure that your mailbox plaque is large enough to be readable from the street but not so large that it looks out of proportion with your mailbox. Consider placing your plaque in a location where it’s easy to spot, either directly on the mailbox or on a post beside it.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Lighting</strong><span><strong>:</strong> If you opt for a non-illuminated plaque, consider adding outdoor lighting near the plaque to ensure visibility at night.</span><span><br></span></p>
+</li>
+</ul>
+<h3 dir="ltr"><span>5. Budget and Value</span></h3>
+<p dir="ltr"><span>Mailbox plaques come in a wide range of price points, and your budget will play a significant role in your choice. Here are some considerations:</span></p>
+<ul>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Affordable Options</strong><span><strong>:</strong> Vinyl decals are typically the most budget-friendly option. They offer customization and are easy to apply, making them a great choice for those on a budget.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Mid-Range Options</strong><span><strong>:</strong> Custom metal plaques or high-quality acrylic signs provide a balance of durability, style, and cost. These options can be personalized and are built to last.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Premium Options</strong><span><strong>:</strong> If you’re willing to invest in a high-end option, consider solid metal address plaques or LED-illuminated acrylic signs. These materials offer a sleek, polished look that stands out.</span><span><br></span></p>
+</li>
+</ul>
+<h3 dir="ltr"><span>6. Installation and Maintenance</span></h3>
+<ul>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Easy Installation</strong><span><strong>:</strong> Some plaques and decals come with installation kits that make setup a breeze. Magnetic covers and vinyl decals, for example, are easy to install and do not require screws or adhesives. For those who prefer a DIY approach, these options can be completed quickly and without hassle.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Long-Term Maintenance</strong><span><strong>: </strong>Consider how much maintenance your plaque will require over time. Metal plaques may need occasional polishing to maintain their shine, while wooden plaques may require sealing or refinishing to protect them from weather damage.</span><span><br></span></p>
+</li>
+</ul>
+<h3 dir="ltr"><span>7. Shipping and Delivery</span></h3>
+<p dir="ltr"><span>When ordering a mailbox plaque, be sure to check the delivery times and any associated shipping fees. Many providers offer fast and affordable shipping options. Keep in mind that custom orders may take longer to process and deliver, so plan ahead if you need the plaque by a specific date.</span></p>
+<h3 dir="ltr"><span>Simpler</span></h3>
+<ul>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><span>Consider your home’s style, exterior materials, and color scheme when selecting a mailbox plaque.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><span>Durability is essential—choose materials that can withstand weather conditions and require minimal maintenance.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><span>Personalize your plaque with your house number, street name, and decorative elements to match your style.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><span>Reflective or illuminated options improve visibility at night and are a great safety feature.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><span>Choose a plaque that fits your budget while providing the best value for your needs.</span><span><br></span></p>
+</li>
+</ul>
+<p dir="ltr"><span>By following these steps, you’ll be able to find the perfect mailbox plaque or decal that enhances your home’s curb appeal and ensures your address is visible to all who visit. With so many options to choose from, you can find a plaque that’s not only functional but also a beautiful addition to your home.</span></p>
+<h2 dir="ltr"><span>Why Choose Us for Your Stylish Mailbox Plaques and Decals</span></h2>
+<p dir="ltr"><span>When it comes to enhancing the curb appeal of your home with stylish mailbox plaques and decals, choosing the right provider is crucial. At <a href="https://www.modernhousenumbers.com">Modern House Number</a>, we pride ourselves on offering high-quality, personalized mailbox plaques and decals that stand out and last for years. Here’s why we are the best choice for your mailbox makeover:</span></p>
+<h3 dir="ltr"><span>1. Expertise in Customization</span></h3>
+<p dir="ltr"><span><img src="https://cdn.shopify.com/s/files/1/0326/2541/files/Ztqeo3cd.jpg?v=1753342737" alt="" style="display: block; margin-left: auto; margin-right: auto;"></span></p>
+<p dir="ltr"><span>Our team specializes in crafting custom mailbox plaques and decals tailored to your exact specifications. Whether you want to display your house number, street name, or a special design, we can make it happen. Our easy-to-use online customization tool allows you to:</span></p>
+<ul>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Choose from a wide range of <a href="https://www.modernhousenumbers.com/blogs/news/tips-to-pick-the-best-font-for-your-plaque">fonts and styles</a></strong><span><strong>:</strong> From modern sans-serif fonts to classic script, we have the perfect options to match your home’s exterior.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Personalize with custom graphics and symbols</strong><span><strong>: </strong>Add your family crest, a favorite symbol, or a unique graphic that reflects your personality. For larger, permanent signs, remember that <a href="https://www.modernhousenumbers.com/blogs/news/custom-logos-and-fonts-elevate-your-home-s-curb-appeal"><strong>custom logos and fonts elevate your homes curb appeal</strong></a>.</span></p>
+<p role="presentation" dir="ltr"><span><br><img src="https://cdn.shopify.com/s/files/1/0326/2541/files/zPIfkHS6.jpg?v=1753342789" alt=""></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Pick the perfect finish</strong><span><strong>:</strong> We offer a variety of finish options to ensure your plaque complements your home’s exterior, ensuring it catches the eye while being easy to read.</span><span><br></span></p>
+</li>
+</ul>
+<h3 dir="ltr"><span>2. High-Quality Materials</span></h3>
+<p dir="ltr"><span>We understand that a mailbox plaque is an investment in your home’s curb appeal, which is why we only use the best materials to ensure longevity and durability. Our plaques and decals are made from:</span></p>
+<ul>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Weather-resistant vinyl</strong><span><strong>:</strong> Our vinyl decals can withstand rain, snow, heat, and sun without fading, cracking, or peeling. They are designed to last for years, making them a cost-effective choice for your home.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Durable metal options</strong><span><strong>:</strong> For those looking for a more robust and sophisticated option, we offer metal plaques that are both stylish and durable. If you are debating materials, you should know <a href="https://www.modernhousenumbers.com/blogs/news/why-metal-restroom-signs-are-the-most-durable-choice"><strong>why metal restroom signs are the most durable choice</strong></a> for any high-traffic or high-moisture area. These plaques can withstand harsh outdoor elements and maintain their aesthetic appeal for many years. You can also explore the <a href="https://www.modernhousenumbers.com/blogs/news/best-modern-plaques-to-personalize-your-space"><b>best modern plaques to personalize your space</b></a> that are made from these highly durable materials.</span><span><br></span></p>
+</li>
+</ul>
+<h3 dir="ltr"><span>3. Easy Installation</span></h3>
+<p dir="ltr"><span>We believe in making the process as smooth and hassle-free as possible. Our mailbox plaques and decals come with clear, step-by-step instructions for easy installation. Whether you opt for vinyl decals or a metal plaque, you’ll be able to install your new address sign with minimal effort. For vinyl decals, we even include a practice piece to ensure you get the perfect application every time.</span></p>
+<h3 dir="ltr"><span>4. Exceptional Customer Service</span></h3>
+<p dir="ltr"><span>At Modern House Numbers, we prioritize customer satisfaction. Our team is always ready to assist you with any questions or customization requests you may have. From selecting the right font and finish to ensuring your order arrives on time, we provide:</span></p>
+<ul>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Personalized support</strong><span><strong>: </strong>We work closely with you to bring your vision to life, offering guidance and recommendations throughout the process.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Quick response times</strong><span><strong>: </strong>Our team responds promptly to inquiries, ensuring you’re never left in the dark about your order.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>After-sales support</strong><span><strong>: </strong>We stand behind the quality of our products and offer support if you need assistance with installation or maintenance.</span><span><br></span></p>
+</li>
+</ul>
+<h3 dir="ltr"><span>5. Fast and Reliable Shipping</span></h3>
+<p dir="ltr"><span>We understand that when you order a mailbox plaque, you want it delivered quickly and safely. That’s why we offer:</span></p>
+<ul>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Fast processing</strong><span><strong>:</strong> Most orders are processed within 10 business days, ensuring you don’t have to wait long to receive your new mailbox plaque.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Affordable shipping options</strong><span><strong>:</strong> We provide a variety of shipping choices, including expedited options for those in a rush.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Secure packaging</strong><span><strong>: </strong>All our products are carefully packaged to prevent any damage during transit, ensuring your plaque arrives in perfect condition.</span><span><br></span></p>
+</li>
+</ul>
+<h3 dir="ltr"><span>6. Competitive Pricing</span></h3>
+<p dir="ltr"><span>We offer premium-quality mailbox plaques and decals at prices that fit your budget. Our wide range of options means you can find a product that suits your style and financial preferences without compromising on quality. Whether you’re looking for an affordable vinyl decal or a more luxurious metal plaque, we have something for every homeowner.</span></p>
+<h3 dir="ltr"><span>7. A Wide Selection of Designs</span></h3>
+<p dir="ltr"><span>No two homes are the same, and neither should their mailbox plaques be. We offer an extensive collection of designs, including:</span></p>
+<ul>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Modern and minimalist designs</strong><span><strong>:</strong> Sleek lines, geometric shapes, and bold fonts for contemporary homes.</span><span><br></span></p>
+</li>
+</ul>
+<p dir="ltr"><span>Whether you prefer something understated or want a design that makes a bold statement, our collection has something for everyone.</span></p>
+<h3 dir="ltr"><span>8. Eco-Friendly Options</span></h3>
+<p dir="ltr"><span>We are committed to sustainability and offer eco-friendly materials for customers who prioritize environmentally conscious products. Our plaques are made with eco-friendly recycled aluminum  and processes, ensuring that your mailbox plaque looks great while also minimizing environmental impact.</span></p>
+<p dir="ltr"><span>Because of the inherent strength and longevity of the material, you can see <a href="https://www.modernhousenumbers.com/blogs/news/why-aluminum-house-numbers-last-the-longest"><b>why aluminum house numbers last the longest</b></a> on any exterior. Given the focus on quality and environmental responsibility, this approach is a key reason<a href="https://www.modernhousenumbers.com/blogs/news/why-custom-plaques-are-perfect-for-any-property"> <b>why custom plaques are perfect for any property</b></a>.</span></p>
+<h2 dir="ltr"><span>How to Get Started with Your Custom Mailbox Plaque or Decal</span></h2>
+<p dir="ltr"><span>Ready to transform your curb appeal? Getting started with your custom mailbox plaque or decal is simple and fast. At Modern House Numbers, we’ve designed a seamless process so homeowners can shop confidently and receive a product that feels personal and premium.</span></p>
+<p dir="ltr"><span>Here’s how to order your mailbox plaque or decal in just a few steps:</span></p>
+<h3 dir="ltr"><strong>Step 1: Choose Your Style</strong></h3>
+<p dir="ltr"><span>We offer multiple product styles to suit different aesthetics and needs:</span></p>
+<ul>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Vinyl Decals</strong><span><strong>:</strong> Ideal for smooth metal or plastic mailboxes. These decals are easy to apply and budget-friendly.<br><br></span><span></span><span><img alt="" src="https://cdn.shopify.com/s/files/1/0326/2541/files/oOoODJ0U.jpg?v=1753342988"></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Metal Mailbox Plaques</strong><span><strong>:</strong> Perfect for homeowners looking for a long-lasting, refined option. Available in brushed aluminum and powder-coated finishes.</span><span><br></span></p>
+</li>
+</ul>
+<p dir="ltr"><span>Each style is backed by our quality standards and customer satisfaction guarantee.</span></p>
+<h3 dir="ltr"><strong>Step 2: Personalize Your Design</strong></h3>
+<p dir="ltr"><span>Our design tool makes personalization effortless:</span></p>
+<ul>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Enter Your Address Details</strong><span><strong>:</strong> Type in your house number, street name, or any other custom text.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Pick a Font &amp; Layout</strong><span><strong>: </strong>Browse our curated collection of typefaces—from bold and modern to elegant and classic.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Select a Color Scheme</strong><span><strong>:</strong> Choose high-contrast combinations for readability or opt for subtle tones that match your home’s palette.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Add Optional Graphics</strong><span><strong>:</strong> Include unique icons, directional arrows, or a family crest if desired.</span><span><br></span></p>
+</li>
+</ul>
+<p dir="ltr"><span>Preview your design in real-time to make sure it’s exactly what you want.</span></p>
+<h3 dir="ltr"><strong>Step 3: Select Size &amp; Finish</strong></h3>
+<p dir="ltr"><span>Every mailbox and home exterior is unique. That’s why we offer multiple size and finish options:</span></p>
+<ul>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Size Options</strong><span><strong>: </strong>Small for minimal looks, standard for clear visibility, or oversized for dramatic impact.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Finishes</strong><span><strong>:</strong> Choose from matte, brushed aluminum, or vinyl finishes, depending on the style and material you choose.</span><span><br></span></p>
+</li>
+</ul>
+<p dir="ltr"><span>We also include clear installation instructions and hardware, depending on your selection.</span></p>
+<h3 dir="ltr"><strong>Step 4: Place Your Order</strong></h3>
+<p dir="ltr"><span>Once you're satisfied with your design:</span></p>
+<ul>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Add to Cart and Checkout</strong><span><strong>:</strong> Our secure checkout process ensures your information stays safe.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><strong>Receive Order Confirmation</strong><span><strong>:</strong> You’ll receive a confirmation email with your order summary and tracking info once it ships.</span><span><br></span></p>
+</li>
+</ul>
+<h3 dir="ltr"><strong>Step 5: Install and Enjoy</strong></h3>
+<p dir="ltr"><span>All of our products are designed for DIY installation:</span></p>
+<ul>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><span>Vinyl Decals</span><span> come with clear installation instructions.</span><span><br></span></p>
+</li>
+<li dir="ltr">
+<p role="presentation" dir="ltr"><span>Plaques and Signs</span><span> include an installation template and mounting hardware along with <a href="https://www.modernhousenumbers.com/blogs/news/how-to-pull-off-the-perfect-plaque-install">easy step-by-step guides</a>.</span><span><br></span></p>
+</li>
+</ul>
+<p dir="ltr"><span>Most installations take less than 15 minutes, giving your home an instant curb appeal boost.</span></p>
+<h3 dir="ltr"><span>Customer Success Story</span></h3>
+<p dir="ltr"><span>Kelly S., Austin, TX:</span><span> "I ordered a custom aluminum plaque for our new home, and the quality blew me away. The process was quick, the instructions were clear, and now our mailbox is the best-looking one on the block." </span></p>
+<p dir="ltr"><span>From a Production Team for HGTV Canada:</span><span> "We ordered house numbers for a TV show we were working on for <a href="https://www.hgtv.com/"><strong>HGTV Canada</strong></a>. The order was processed quickly and efficiently. The numbers were installed and looked amazing on the house. The homeowners loved them!"</span><span><br></span><span>From a Happy Homeowner:</span><span> "I love my numbers and get lots of compliments from neighbors and passersby. I’m happy to direct them to your website!"</span></p>
+<h3 dir="ltr"><span>Frequently Asked Questions</span></h3>
+<h4 dir="ltr"><span>1. Will the mailbox decal stick to my curved mailbox?</span></h4>
+<p dir="ltr"><span>Yes! Our vinyl decals are made with high-quality adhesive that works on both flat and curved smooth surfaces. If your mailbox has a rough texture, we recommend a plaque.</span></p>
+<h4 dir="ltr"><span>2. How long do mailbox decals last outdoors?</span></h4>
+<p dir="ltr"><span>Our decals are built to last. On average, they remain vibrant and secure for </span><span>5–7 years</span><span>, depending on weather conditions. We use UV-resistant and waterproof materials so your address stays sharp through sun, snow, and rain.</span></p>
+<h4 dir="ltr"><span>3. Can I remove the decal without damaging my mailbox?</span></h4>
+<p dir="ltr"><span>Our decals are removable and leave </span><span>no sticky residue</span><span> behind. For best results, use a hairdryer to gently heat the decal, then peel it off slowly. Perfect if you're renting, upgrading, or changing designs.</span></p>
+<h4 dir="ltr"><span>4. Are the custom plaques weatherproof?</span></h4>
+<p dir="ltr"><span>Yes! All our metal plaques are </span><span>weather-sealed</span><span>, rust-resistant, and fade-proof. Whether you're dealing with coastal humidity, icy winters, or desert heat, your sign will stay looking brand new.</span></p>
+<h4 dir="ltr"><span>5. Can I preview my custom design before I order?</span></h4>
+<p dir="ltr"><span>Yes, you can! Our live preview tool lets you </span><span>see your custom design in real time</span><span> before checkout. You can test different fonts, colors, and layouts until you’re 100% happy with the final look.</span></p>
+<h2 dir="ltr"><span>Give Your Mailbox the Upgrade It Deserves</span></h2>
+<p dir="ltr"><span><img src="https://cdn.shopify.com/s/files/1/0326/2541/files/37B5t1rI.jpg?v=1753343166" alt=""></span></p>
+<p dir="ltr"><span>When it comes to first impressions, the small details make a big difference, and your mailbox is one of them. Whether you're refreshing your curb appeal, moving into a new home, or simply want something that reflects your style, our <a href="https://www.modernhousenumbers.com/blogs/news/how-to-quickly-get-a-custom-plaque-for-your-home">custom mailbox plaques</a> and decals make the process easy, fast, and stylish.</span></p>
+<p dir="ltr"><span>From long-lasting vinyl decals to modern aluminum signs, we offer everything you need to turn an ordinary mailbox into something personal and polished. With fast shipping, 5-star support, and <a href="https://www.modernhousenumbers.com/pages/custom"><strong>effortless customization</strong></a>, your mailbox makeover starts here.</span><span></span></p>
+    </div>
+    </div>
+    <div class="post-tail">
+<div class="md:flex mb-24">
+                <div class="w-full text-center md:w-1/4 p-6 md:p-0">
+                    <img loading="lazy" decoding="async" src="https://cms.modernhousenumbers.com/wp-content/uploads/2022/08/about_rick.png"
+                         alt="Picture of the Author"
+                         class="mx-auto object-contain rounded-full"/>
+                </div>
+                <div class="w-full text-left md:w-3/4 pl-6">
+                    
+                    <span class="text-xl mb-2 text-barlow" itemprop="author" itemscope itemtype="https://schema.org/Person">rick mclain, author</span>
+                    <p class="text-base font-light leading-tight">
+                        Rick is a licensed architect at Repp McLain Design & Construction. He holds a Bachelor of Architecture from the University of Arizona and an MS from the Department of Architecture at the Massachusetts Institute of Technology (MIT). When he’s not designing and fabricating he enjoys spending time with Brandy, Jack, Avery & Taylor and restoring his grandfather’s Ford pickup truck. 
+                    </p>
+                    <p class="mt-6">
+                        You can learn more about Rick on the <a itemprop="url"  href="https://reppmclain.com/people/" title="Repp McLain team page" target="_blank">Repp McLain Website</a>, on <a href="https://www.linkedin.com/in/rickmclain" title="Rick's LinkedIn Profile" target="_blank">LinkedIn</a>, or on <a href="https://www.facebook.com/reppmclain" title="The Repp McLain Facebook Page" target="_blank">Facebook</a>.
+                    </p>
+                
+                </div>
+            </div>
+<div class="my-4 text-center">
+    <div class="text-sm font-semibold uppercase">You may also be interested in:</div>
+
+    <div class="flex flex-wrap justify-center">
+
+        
+    
+        
+            
+            
+
+                <div class="sm:w-1/2 md:w-1/3 md:px-2 py-4 md:pb-8">
+    <a href="https://www.modernhousenumbers.com/blogs/news/install-large-mailbox-numbers-rural-mailboxes"><img loading="lazy" decoding="async" src="https://www.modernhousenumbers.com/cdn/shop/articles/installing-mailbox-address-numbers.jpg?crop=center&height=600&v=1797844066&width=600"
+                                     class="object-contain animated pb-4 scroll-fade"
+                                     alt="How to Install Large Mailbox Numbers on Rural Mailboxes"/></a>
+    <div class="text-grayMediumLight uppercase">
+        <div class="text-xs">12.21.26</div>
+        <!--div class="w-1/2 border-b border-grayMediumLight h-1 py-1">&nbsp;</div -->
+        <div class="my-1 text-xs text-grayMediumLight tagwrapper">
+            
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+        </div>
+    </div>
+    <h3 class="text-blogserif text-xl leading-7 font-semibold mt-4 mb-4 normal-case"><a
+                href="https://www.modernhousenumbers.com/blogs/news/install-large-mailbox-numbers-rural-mailboxes">How to Install Large Mailbox Numbers on Rural Mailboxes</a></h3>
+    <div class="text-sm">
+
+        <!--div class="text-grayMediumLight mb-2">by rick mclain</div-->
+
+        
+            <p>Installing large mailbox numbers on rural mailboxes means selecting compliant, high-visibility numbers, preparing the surface correctly, and securing them with materials rated for outdoor conditions. This guide covers USPS compliance and visibility standards, tools and materials, surface preparation, step-by-step installation, long-term maintenance, and how architect-designed numbers improve both durability and curb appeal. USPS regulations set a 1-inch minimum number height...</p>
+        
+
+        <br/><a href="https://www.modernhousenumbers.com/blogs/news/install-large-mailbox-numbers-rural-mailboxes"
+                class="text-black inline-block mt-4 bg-grayLight py-1 text-xs tracking-wide px-4 hover:text-white hover:bg-gray"
+                title="read more!">READ MORE</a>
+    </div>
+</div>
+
+                <!--1-->
+            
+        
+    
+        
+            
+            
+
+                <div class="sm:w-1/2 md:w-1/3 md:px-2 py-4 md:pb-8">
+    <a href="https://www.modernhousenumbers.com/blogs/news/best-materials-for-outdoor-mailbox-numbers"><img loading="lazy" decoding="async" src="https://www.modernhousenumbers.com/cdn/shop/articles/best-outdoor-mailbox-number-materials.jpg?crop=center&height=600&v=1797447193&width=600"
+                                     class="object-contain animated pb-4 scroll-fade"
+                                     alt="Best Materials for Outdoor Mailbox Numbers: Comparison Guide"/></a>
+    <div class="text-grayMediumLight uppercase">
+        <div class="text-xs">12.16.26</div>
+        <!--div class="w-1/2 border-b border-grayMediumLight h-1 py-1">&nbsp;</div -->
+        <div class="my-1 text-xs text-grayMediumLight tagwrapper">
+            
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+        </div>
+    </div>
+    <h3 class="text-blogserif text-xl leading-7 font-semibold mt-4 mb-4 normal-case"><a
+                href="https://www.modernhousenumbers.com/blogs/news/best-materials-for-outdoor-mailbox-numbers">Best Materials for Outdoor Mailbox Numbers: Comparison Guide</a></h3>
+    <div class="text-sm">
+
+        <!--div class="text-grayMediumLight mb-2">by rick mclain</div-->
+
+        
+            <p>Outdoor mailbox numbers are a functional exterior detail that must withstand sun, rain, temperature swings, and in some climates, salt air, while remaining legible and visually intentional. The material you choose determines how long numbers last, how much upkeep they require, and how well they complement your home's exterior. This guide covers why material selection matters, how the most common...</p>
+        
+
+        <br/><a href="https://www.modernhousenumbers.com/blogs/news/best-materials-for-outdoor-mailbox-numbers"
+                class="text-black inline-block mt-4 bg-grayLight py-1 text-xs tracking-wide px-4 hover:text-white hover:bg-gray"
+                title="read more!">READ MORE</a>
+    </div>
+</div>
+
+                <!--2-->
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+
+
+    </div>
+
+</div>
+    <div class="text-center md:text-left mb-12"><a class="post-back" href="https://www.modernhousenumbers.com/blogs/news">&laquo; BACK</a></div>
+    </div>
+  </article>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+
+      <nav class="foot-col" aria-label="Shop">
+        <h3>Shop</h3>
+        <ul>
+          <li><a href="https://www.modernhousenumbers.com/products/house-numbers-letters">Numbers + Letters</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/quick-ship">QuickShip</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/plaque">Plaques</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/restroom-signs">Restroom Signs</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/mailbox-numbers-letters">Decals</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/custom">Custom</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/gift-card">Gift Cards</a></li>
+          <li><a href="/">Trade</a></li>
+        </ul>
+      </nav>
+
+      <nav class="foot-col" aria-label="Help">
+        <h3>Help</h3>
+        <ul>
+          <li><a href="https://www.modernhousenumbers.com/pages/contact">Contact Us</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/installation">Installation</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/faqs">FAQs</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/resources">Resources</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/resources#design-guides">Design Guides</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/resources#specifications">Specifications</a></li>
+          <li><a href="https://app.modernhousenumbers.com/">Trade Portal</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/trade-program-signup">Trade Program Signup</a></li>
+        </ul>
+      </nav>
+
+      <nav class="foot-col" aria-label="About">
+        <h3>About</h3>
+        <ul>
+          <li><a href="https://www.modernhousenumbers.com/pages/our-story">Our Story</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/gallery">Gallery</a></li>
+          <li><a href="https://www.modernhousenumbers.com/blogs/news">Blog</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/sustainability">Sustainability</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/recycle-it">Recycle It</a></li>
+          <li><a href="https://cms.modernhousenumbers.com/partner/">Collaborate</a></li>
+        </ul>
+      </nav>
+
+      <div class="foot-col foot-signup">
+        <div class="foot-social">
+        <a href="https://www.instagram.com/modernhousenumbers/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.05 1.8.25 2.2.42.6.2 1 .46 1.4.9.44.43.7.83.9 1.4.17.4.37 1 .42 2.2.06 1.3.07 1.7.07 4.9s0 3.6-.07 4.9c-.05 1.2-.25 1.8-.42 2.2-.2.6-.46 1-.9 1.4-.43.44-.83.7-1.4.9-.4.17-1 .37-2.2.42-1.3.06-1.7.07-4.9.07s-3.6 0-4.9-.07c-1.2-.05-1.8-.25-2.2-.42-.6-.2-1-.46-1.4-.9-.44-.43-.7-.83-.9-1.4-.17-.4-.37-1-.42-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.9c.05-1.2.25-1.8.42-2.2.2-.6.46-1 .9-1.4.43-.44.83-.7 1.4-.9.4-.17 1-.37 2.2-.42C8.4 2.2 8.8 2.2 12 2.2zm0 5.4a4.4 4.4 0 1 0 0 8.8 4.4 4.4 0 0 0 0-8.8zm0 7.2a2.8 2.8 0 1 1 0-5.6 2.8 2.8 0 0 1 0 5.6zm5.6-7.4a1 1 0 1 1-2 0 1 1 0 0 1 2 0z"/></svg></a>
+        <a href="https://www.facebook.com/modernhousenumbers" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.25-1.5 1.55-1.5h1.65V3.6c-.29-.04-1.27-.13-2.41-.13-2.38 0-4.01 1.45-4.01 4.12V9.9H7.6V13h2.68v8h3.22z"/></svg></a>
+        <a href="https://www.pinterest.com/modernhousenumbers/" target="_blank" rel="noopener" aria-label="Pinterest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.65 19.3c-.09-.78-.17-1.98.03-2.83.18-.78 1.19-4.98 1.19-4.98s-.3-.6-.3-1.5c0-1.4.82-2.45 1.83-2.45.86 0 1.28.65 1.28 1.43 0 .87-.56 2.17-.84 3.38-.24 1.01.5 1.83 1.5 1.83 1.8 0 3.19-1.9 3.19-4.65 0-2.43-1.75-4.13-4.24-4.13-2.89 0-4.59 2.17-4.59 4.4 0 .88.34 1.81.76 2.32.08.1.1.19.07.29l-.28 1.15c-.05.18-.15.22-.34.13-1.26-.59-2.05-2.43-2.05-3.92 0-3.19 2.32-6.12 6.68-6.12 3.51 0 6.24 2.5 6.24 5.84 0 3.49-2.2 6.29-5.25 6.29-1.03 0-1.99-.53-2.32-1.17l-.63 2.4c-.23.88-.85 1.99-1.26 2.66A10 10 0 1 0 12 2z"/></svg></a>
+        <a href="https://www.houzz.com/professionals/building-supplies/modern-house-numbers-pfvwus-pf~1988483036" target="_blank" rel="noopener" aria-label="Houzz"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2h4.4v5.3L20 10.6V22h-6.9v-5.2h-2.2V22H4V2z"/></svg></a>
+        <a href="https://www.youtube.com/@modernhousenumbers" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2s-.2-1.4-.8-2c-.75-.8-1.6-.8-2-.85C16 4.2 12 4.2 12 4.2h-.01s-4 0-6.8.2c-.4.05-1.24.05-2 .85-.6.6-.79 2-.79 2S2.2 8.8 2.2 10.5v1.6c0 1.65.2 3.3.2 3.3s.19 1.4.79 2c.76.8 1.76.78 2.21.86 1.6.15 6.6.2 6.6.2s4 0 6.8-.21c.4-.05 1.25-.05 2-.85.6-.6.8-2 .8-2s.2-1.65.2-3.3v-1.6c0-1.65-.2-3.3-.2-3.3zM10 14.6V8.9l5.2 2.86L10 14.6z"/></svg></a>
+        </div>
+        <h3>Sign me up</h3>
+        <p>Get exclusive access to new products and deals. Unsubscribe at any time.</p>
+        <form method="get" action="https://www.modernhousenumbers.com/pages/trade-program-signup">
+          <label class="skip" for="foot-email">Email</label>
+          <input id="foot-email" name="email" type="email" placeholder="email" autocomplete="email" required>
+          <button type="submit">Sign up</button>
+        </form>
+      </div>
+
+    </div>
+
+    <div class="foot-legal">
+      <span>&copy; 2025 Modern House Numbers</span>
+      <span>Proudly Made in USA</span>
+      <a href="https://www.modernhousenumbers.com/policies/refund-policy">Policies</a>
+      <a href="https://www.modernhousenumbers.com/policies/privacy-policy">Privacy</a>
+      <a href="https://www.modernhousenumbers.com/pages/accessibility">Accessibility</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

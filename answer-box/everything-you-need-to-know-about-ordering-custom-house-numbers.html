@@ -1,0 +1,1180 @@
+<!DOCTYPE html>
+<!--
+  REVIEW DRAFT on a copy of the Modern House Numbers blog post
+  Static replica of https://www.modernhousenumbers.com/blogs/news/everything-you-need-to-know-about-ordering-custom-house-numbers
+  Article copy, author box and related posts: live post, copied 2027-01-01, unchanged. Added: the answer box under the H1.
+  Change the text in mhn-font-picker/build/answer_boxes.py and run build_answer_boxes.py.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Everything About Ordering Custom House Numbers</title>
+<meta name="description" content="Compare materials and mounts for custom address numbers. Pick a size you can read from the street, then check the design proof and lead time before ordering.">
+<link rel="canonical" href="https://www.modernhousenumbers.com/blogs/news/everything-you-need-to-know-about-ordering-custom-house-numbers">
+<meta name="robots" content="noindex,nofollow">
+<!-- Preview deployment: noindex so this copy never competes with the live post it replicates. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Muli:400,600,700%7CBarlow:200,300,400,500,600,700%7CLibre+Baskerville">
+<style>
+:root{
+  --ink:#393838;--orange:#f36a10;--orange-dk:#d65c0c;--line-soft:#e9e9eb;--maxw:1180px;
+  --head:Barlow,Helvetica,Arial,sans-serif;--body:Muli,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--body);font-size:16px;line-height:1.5;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+a{color:var(--ink);text-decoration:none}
+img{max-width:100%;display:block}
+.container{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+
+/* ---- header ---- */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.96);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line-soft)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:74px}
+.nav .logo img{height:38px;width:auto}
+.nav-links{display:flex;gap:1.6rem;align-items:center}
+.nav-links a{font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--ink)}
+.nav-links a:hover{color:var(--orange)}
+.nav-links a[aria-current]{color:var(--orange)}
+@media(max-width:900px){.nav-links{display:none}}
+
+
+/* ---- footer: dark, three link columns + signup, as on the live site ---- */
+.site-footer{background:#2b2b2b;color:#d9d7d4;padding:44px 0 28px;font-size:.8rem}
+.foot-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+@media(min-width:900px){.foot-grid{grid-template-columns:repeat(3,1fr) 1.4fr;gap:36px}}
+@media(max-width:620px){.foot-grid{grid-template-columns:repeat(2,1fr)}}
+.foot-col h3{font-family:var(--body);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;
+  font-weight:700;color:#fff;margin:0 0 .8rem}
+.foot-col ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.4rem}
+.foot-col a{color:#d9d7d4;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.foot-col a:hover{color:var(--orange)}
+.foot-signup p{font-size:.74rem;color:#b5b2ae;margin:0 0 .7rem}
+.foot-signup input{width:100%;padding:.5rem .6rem;border:1px solid #4a4a4a;background:#232323;
+  color:#fff;font-family:var(--body);font-size:.8rem;border-radius:0}
+.foot-signup button{margin-top:.6rem;width:100%;padding:.55rem 1rem;border:0;background:var(--orange);
+  color:#fff;font-family:var(--body);font-size:.72rem;font-weight:700;letter-spacing:.14em;
+  text-transform:uppercase;cursor:pointer}
+.foot-signup button:hover{background:var(--orange-dk)}
+.foot-social{display:flex;gap:.9rem;margin-bottom:1rem}
+.foot-social a{color:#d9d7d4}.foot-social svg{width:17px;height:17px;fill:currentColor}
+.foot-social a:hover{color:var(--orange)}
+.foot-legal{display:flex;flex-wrap:wrap;gap:1.2rem;margin-top:32px;padding-top:18px;
+  border-top:1px solid #3d3d3d;font-size:.72rem;color:#b5b2ae}
+.foot-legal a{color:#b5b2ae}.foot-legal a:hover{color:var(--orange)}
+
+
+/* ---- blog post, measured from the live post at 1280 and 375 px ---- */
+.post{font-family:var(--body);font-size:16px;line-height:1.5;color:var(--ink)}
+.post h1,.post h2,.post h3,.post p,.post ul,.post ol{margin:0;padding:0}
+.post img{display:block;max-width:100%;height:auto}
+.post-wrap{max-width:768px;margin:0 auto;padding:12px 8px 24px}
+@media(min-width:768px){.post-wrap{padding-left:48px;padding-right:48px}}
+.post-meta{color:rgba(183,182,182,.75);text-align:left}
+.post-return{color:var(--orange);margin-bottom:24px}
+.post-return a{color:var(--orange)}
+.post-date{font-size:12px;line-height:18px}
+.post-rule{width:96px;height:9px;border-bottom:1px solid rgba(183,182,182,.75)}
+.post-h1{margin:16px 0;font-family:"Libre Baskerville","Palatino Linotype",Palatino,Baskerville,Georgia,serif;
+  font-size:28.8px;font-weight:300;line-height:1.2;text-align:left;color:var(--ink)}
+@media(min-width:768px){.post-h1{font-size:35.2px}}
+.post .shopifycontent{margin-bottom:48px;font-size:18px;line-height:27px;text-align:left}
+.post .shopifycontent p{margin:0 0 16px;line-height:1.5}
+.post .shopifycontent h2{margin:24px 0 12px;font-family:var(--body);font-size:24px;font-weight:500;line-height:24px}
+.post .shopifycontent h3{margin:24px 0 48px;font-family:var(--head);font-size:24px;font-weight:700;line-height:36px;text-transform:uppercase}
+.post .shopifycontent ul{list-style:disc;margin:0 0 2em 20px}
+.post .shopifycontent ol{list-style:none}
+.post .shopifycontent img{margin-bottom:1em}
+.post .shopifycontent a,.post p a{font-weight:600;text-decoration:underline;color:var(--ink)}
+.post .shopifycontent a:hover,.post p a:hover{color:var(--orange)}
+.post-back{display:inline-block;margin-top:16px;padding:4px 16px;background:#f0f0f0;color:#000;
+  font-size:12px;line-height:18px;letter-spacing:.3px}
+.post-back:hover{background:var(--ink);color:#fff}
+
+/* ---- the theme utilities the author box and related posts use ---- */
+.post .flex{display:flex}.post .flex-wrap{flex-wrap:wrap}.post .justify-center{justify-content:center}
+.post .w-full{width:100%}.post .mx-auto{margin-left:auto;margin-right:auto}
+.post .text-left{text-align:left}.post .text-center{text-align:center}
+.post .p-6{padding:1.5rem}.post .pl-6{padding-left:1.5rem}.post .py-4{padding-top:1rem;padding-bottom:1rem}
+.post .py-1{padding-top:.25rem;padding-bottom:.25rem}.post .px-4{padding-left:1rem;padding-right:1rem}.post .pb-4{padding-bottom:1rem}
+.post .my-1{margin-top:.25rem;margin-bottom:.25rem}.post .my-4{margin-top:1rem;margin-bottom:1rem}
+.post .mt-4{margin-top:1rem}.post .mb-4{margin-bottom:1rem}.post .mt-6{margin-top:1.5rem}.post .mb-2{margin-bottom:.5rem}
+.post .mb-12{margin-bottom:3rem}.post .mb-24{margin-bottom:6rem}
+.post .text-xs{font-size:.75rem}.post .text-sm{font-size:.875rem}.post .text-base{font-size:1rem}.post .text-xl{font-size:1.25rem}
+.post .leading-7{line-height:1.75rem}.post .leading-tight{line-height:1.25}
+.post .font-light{font-weight:300}.post .font-semibold{font-weight:600}
+.post .uppercase{text-transform:uppercase}.post .normal-case{text-transform:none}.post .tracking-wide{letter-spacing:.025em}
+.post .inline-block{display:inline-block}.post .rounded-full{border-radius:9999px}.post .object-contain{object-fit:contain}
+.post .text-barlow{font-family:Barlow,Helvetica,Arial,sans-serif}
+.post .text-blogserif{font-family:"Libre Baskerville","Palatino Linotype",Palatino,Baskerville,Georgia,serif}
+.post .text-grayMediumLight{color:rgba(183,182,182,.75)}.post .text-black{color:#000}
+.post .bg-grayLight{background:#f0f0f0}
+.post .hover\:text-white:hover{color:#fff}.post .hover\:bg-gray:hover{background:var(--ink)}
+.post h3.text-blogserif a{color:var(--ink)}
+@media(min-width:640px){.post .sm\:w-1\/2{width:50%}}
+@media(min-width:768px){
+  .post .md\:flex{display:flex}.post .md\:p-0{padding:0}.post .md\:px-2{padding-left:.5rem;padding-right:.5rem}
+  .post .md\:pb-8{padding-bottom:2rem}.post .md\:w-1\/4{width:25%}.post .md\:w-3\/4{width:75%}.post .md\:w-1\/3{width:33.333333%}
+  .post .md\:text-left{text-align:left}
+}
+
+
+/* ---- phones ---- */
+.nav-mobile{display:none;position:relative}
+@media(max-width:900px){
+  .nav-mobile{display:block;flex:0 0 auto}
+  .nav-mobile summary{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 2px 0 8px;list-style:none;cursor:pointer;
+    font-size:.82rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+  .nav-mobile summary::-webkit-details-marker{display:none}
+  .nav-burger{position:relative;display:block;width:18px;height:2px;background:var(--ink)}
+  .nav-burger::before,.nav-burger::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink)}
+  .nav-burger::before{top:-6px}.nav-burger::after{top:6px}
+  .nav-mobile nav{position:absolute;right:0;top:calc(100% + 16px);z-index:70;min-width:210px;padding:6px 0;background:#fff;
+    border:1px solid var(--line-soft);box-shadow:0 10px 28px rgba(57,56,56,.14)}
+  .nav-mobile nav a{display:block;padding:13px 20px;font-size:.85rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+  .nav-mobile nav a:hover{color:var(--orange)}
+  /* The wide logo (1156 x 112) keeps its proportions and shrinks to fit beside the menu. */
+  .nav .logo{flex:1 1 auto;min-width:0;display:flex;align-items:center;min-height:44px}
+  .nav .logo img{width:auto;height:auto;max-width:100%;max-height:38px}
+}
+/* Bigger tap areas, same look. */
+.post-return a{display:inline-block;padding:12px 0;margin:-12px 0}
+.post a.bg-grayLight,.post .post-back{position:relative}
+.post a.bg-grayLight::after,.post .post-back::after{content:"";position:absolute;left:0;right:0;top:-9px;bottom:-9px}
+/* The live theme draws the author photo in a 3:2 box (312 x 208 on a phone, 168 x 112 on desktop). */
+.post .md\:flex.mb-24 img{width:100%;aspect-ratio:3/2;object-fit:contain}
+@media(max-width:620px){
+  .foot-col h3{font-size:.8rem}
+  .foot-col ul{gap:0}
+  .foot-col a{display:inline-block;padding:12px 0;font-size:.8rem}
+  /* Full-size social tap targets need the whole row, so the signup block spans both columns. */
+  .foot-signup{grid-column:1/-1}
+  .foot-signup p{font-size:.85rem}
+  .foot-signup input{min-height:44px;font-size:16px}
+  .foot-signup button{min-height:44px;font-size:.8rem}
+  .foot-social{gap:2px;margin-left:-13px}
+  .foot-social a{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px}
+  .foot-legal{gap:0 18px;font-size:.8rem}
+  .foot-legal a{display:inline-block;padding:12px 0}
+}
+
+
+/* ---- article + sticky font picker: the picker stays beside the article and stops where the article ends ---- */
+.post-wrap.has-side{max-width:1156px}
+.post-cols{display:grid;grid-template-columns:minmax(0,1fr)}
+.post-cols .mhnfp{margin:0 0 28px}
+.post-cols .shopifycontent{margin-bottom:0}
+.post .post-h1{margin:16px 0}
+.post-tail{max-width:672px;margin-top:48px}
+.post .shopifycontent h2 img{margin-top:12px}
+@media(min-width:1000px){
+  .post-cols{grid-template-columns:minmax(0,672px) 356px;column-gap:32px}
+  .post-cols .post-head{grid-column:1;grid-row:1}
+  .post-cols .shopifycontent{grid-column:1;grid-row:2}
+  .post-cols .mhnfp{grid-column:2;grid-row:1 / span 2;margin:0}
+}
+@media(min-width:1000px) and (max-width:1099px){.post-cols{column-gap:28px;grid-template-columns:minmax(0,1fr) 330px}.post-wrap.has-side{padding-left:24px;padding-right:24px}}
+.post-cols.is-top{display:block}
+.post-cols.is-top .mhnfp{margin:0 0 28px}
+
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;z-index:200;background:#fff;padding:.7rem 1rem;border:2px solid var(--orange)}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="https://www.modernhousenumbers.com" aria-label="Modern House Numbers home">
+      <img src="https://www.modernhousenumbers.com/cdn/shop/t/16/assets/logo_wide.png"
+           alt="Modern House Numbers" width="180" height="38">
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="https://www.modernhousenumbers.com/collections/all">Shop</a>
+      <a href="https://www.modernhousenumbers.com/pages/gallery">Gallery</a>
+      <a href="https://www.modernhousenumbers.com/pages/resources">Resources</a>
+      <a href="/trade">Trade</a>
+      <a href="https://www.modernhousenumbers.com/pages/our-story">About</a>
+    </nav>
+    <details class="nav-mobile">
+      <summary><span class="nav-burger" aria-hidden="true"></span>Menu</summary>
+      <nav aria-label="Mobile"><a href="https://www.modernhousenumbers.com/collections/all">Shop</a><a href="https://www.modernhousenumbers.com/pages/gallery">Gallery</a><a href="https://www.modernhousenumbers.com/pages/resources">Resources</a><a href="/trade">Trade</a><a href="https://www.modernhousenumbers.com/pages/our-story">About</a></nav>
+    </details>
+  </div>
+</header>
+
+<main id="main" class="post">
+<div class="post-wrap">
+  <article itemscope itemtype="https://schema.org/BlogPosting">
+    <div class="post-cols is-top">
+    <div class="post-head">
+      <div class="post-meta">
+        <div class="post-return">&laquo; <a href="https://www.modernhousenumbers.com/blogs/news">Return to Blog</a></div>
+        <div class="post-date">09.16.25</div>
+        <div class="post-rule"></div>
+      </div>
+      <h1 class="post-h1" itemprop="name">Everything About Ordering Custom House Numbers</h1>
+    </div>
+    <div class="shopifycontent blog" itemprop="articleBody">
+<div style="background: #7C832D; color: #ffffff; text-align: center; padding: 44px 9%; margin: 0 0 2em;">
+<p style="margin: 0; line-height: 1.8; color: #ffffff;">To order custom house numbers, pick the format (individual numbers or a plaque), enter the digits and specs in a configurator, confirm any proof if required, and check out.</p>
+<ul style="margin: 1em auto 0; padding-left: 1.4em; max-width: 560px; text-align: left; line-height: 1.8; list-style: disc;">
+<li>Individual numbers: from $24.50</li>
+<li>Plaques: from $64.50</li>
+<li>QuickShip numbers: from $28.50</li>
+<li>Size: 4 inches or more, and larger for long setbacks</li>
+<li>Before paying: check the digits, font, finish, and local code</li>
+</ul>
+</div>
+<!--div class="text-grayMediumLight mb-2">by rick mclain</div-->
+
+                
+                <h1></h1>
+<div style="text-align: left;"><img src="https://cdn.shopify.com/s/files/1/0326/2541/files/custom-house-numbers-and-personalized-address-signage.jpg?v=1795688411" alt="Modern home featuring oversized white house numbers 2531 and matching private residence lettering on wood and dark panels." style="margin-bottom: 16px; float: none;"></div>
+<p><span style="font-weight: 400;">Ordering custom house numbers is the process of selecting a style, material, size, and mounting method for personalized address signage, then working through a company's design and production timeline to get a finished, code-compliant display installed on your home. Getting this right requires more than picking a font you like; it means balancing curb appeal against durability, visibility rules, and your home's specific architecture.</span></p>
+<p><span style="font-weight: 400;">This guide covers style and design selection, material and finish choices, visibility and safety standards, mounting and installation, the custom ordering process itself, pricing, design best practices, long-term maintenance, and specialized options for multi-unit or commercial properties.</span></p>
+<p><span style="font-weight: 400;">Style and design decisions center on matching a font, size, and finish to your home's architecture, whether that's mid-century geometric sans-serif, traditional serif with brass accents, or clean modern minimalism. Coordinating numbers, letters, and plaques into one cohesive typeface and finish family separates an intentional address display from a mismatched one.</span></p>
+<p><span style="font-weight: 400;">Material and finish selection determines how numbers hold up outdoors and how visible they remain over time. Aluminum, stainless steel, brass, and acrylic each offer different durability profiles and price points, and pairing the right finish, matte, brushed, or powder-coated, with high-contrast colors keeps numbers legible against your specific exterior.</span></p>
+<p><span style="font-weight: 400;">Visibility, safety, and installation cover the practical requirements behind a working address display. Size, placement, and contrast rules affect how quickly emergency responders and visitors can spot your home, while mounting method (wall-mounted, standoff, or plaque) and surface type (stucco, brick, wood, metal) dictate the tools and techniques needed for a secure install.</span></p>
+<p><span style="font-weight: 400;">The ordering process, pricing, and long-term value round out the decision. Custom orders typically move through design specification, proof approval, and production before shipping, with costs shaped by size, material, and whether you choose individual numbers or a full plaque. Maintenance needs and warranty coverage vary by material, and multi-unit or commercial projects carry additional coordination and code requirements worth planning for upfront.</span></p>
+<h2><strong>How Can You Choose the Best Style and Design for Your Custom House Numbers?</strong></h2>
+<p><span style="font-weight: 400;">The best style and design for custom house numbers comes from balancing aesthetics, size, and legibility with your home's architecture. This section covers popular design styles, style comparisons, font selection, sizing, architectural matching, and coordinating numbers, letters, and plaques.</span></p>
+<h3><strong>What design styles and aesthetics are most popular for custom house numbers?</strong></h3>
+<p><span style="font-weight: 400;">The most popular design styles and aesthetics for custom house numbers are modern minimalist, mid-century, and traditional designs. Geometric, sans-serif numbers with fine lines and generous negative space complement mid-century linear façades, according to a 2024 HGTV guide on house numbers. Modern minimalist styles favor clean geometric forms, while traditional designs pair serif or script lettering with matte brass or dark bronze finishes. Brandy and Rick McLain, founders of Modern House Numbers, note that "adding mid-century modern flair to your home with subtle details like Modern House Numbers gives your home instant curb appeal." This blend of subtlety and architectural intent defines the styles homeowners gravitate toward most.</span></p>
+<h3><strong>How do modern, traditional, and mid-century house number styles differ?</strong></h3>
+<p><span style="font-weight: 400;">Modern, traditional, and mid-century house number styles differ in typography, materials, and historical influence, as shown below.</span></p>
+<table>
+<tbody>
+<tr>
+<td>
+<p><strong>Style</strong></p>
+</td>
+<td>
+<p><strong>Typography</strong></p>
+</td>
+<td>
+<p><strong>Common Materials</strong></p>
+</td>
+<td>
+<p><strong>Best For</strong></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">Modern</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Minimalist sans-serif</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Aluminum, floating mounts</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Contemporary homes</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">Traditional</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Serif or script</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Brass, bronze, wrought iron</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Colonial, craftsman homes</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">Mid-century</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Geometric sans-serif</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Aluminum, brushed metal</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Ranch, mid-century modern homes</span></p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><span style="font-weight: 400;">House numbering itself has deep roots: one of the first recorded numbered streets was Prescot Street in London's Goodman's Fields in 1708, according to The Postal Museum, with numbering becoming standardized by the end of that century.</span></p>
+<h3><strong>How should you choose fonts and typefaces for your house numbers?</strong></h3>
+<p><span style="font-weight: 400;">Choosing fonts and typefaces for house numbers means matching letterforms to your home's architectural style while keeping numbers legible from the street. Sans-serif fonts suit modern and mid-century homes with their clean, geometric lines. Serif or script fonts complement traditional, colonial, or craftsman-style properties. Bold, evenly spaced characters improve visibility for mail carriers, guests, and emergency responders alike. Design professionals generally recommend using a single typeface family across numbers, letters, and plaques, since mixing fonts often makes an address display look disjointed rather than intentional.</span></p>
+<h3><strong>What height and size should your custom house numbers be?</strong></h3>
+<p><span style="font-weight: 400;">The height and size of your custom house numbers should scale with your home's setback and overall architecture. Homes close to the street typically work well with smaller numbers, while homes set farther back need noticeably larger numbers to remain legible from the curb. Numbers placed higher on a wall, such as near a garage or second story, should also be sized up for visibility at a distance. Keeping numbers proportionate to any nearby letters or plaques helps the entire address display feel balanced rather than mismatched.</span></p>
+<h3><strong>How do you match your house numbers to your home's architecture and curb appeal?</strong></h3>
+<p><span style="font-weight: 400;">Matching your house numbers to your home's architecture and curb appeal starts with selecting a style, material, and finish that echo existing design elements, such as trim color, door hardware, and exterior siding. Common pairings include:</span></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Mid-century modern homes: sans-serif, floating aluminum numbers</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Craftsman or farmhouse homes: matte black or dark bronze numbers with simple serif fonts</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Contemporary homes: oversized, minimalist numbers in brushed or powder-coated finishes</span></li>
+</ul>
+<p><span style="font-weight: 400;">Choosing a number style that contrasts intentionally with the exterior, rather than blending in, tends to boost curb appeal more effectively than a purely matching approach.</span></p>
+<h3><strong>How can you coordinate numbers, letters, and plaques for a cohesive look?</strong></h3>
+<div style="text-align: left;"><img src="https://cdn.shopify.com/s/files/1/0326/2541/files/coordinating-custom-house-numbers-letters-and-plaques.jpg?v=1795688411" alt="Coordinated house numbers, unit letters, and address plaques with matching geometric typography on a modern residential property." style="margin-bottom: 16px; float: none;"></div>
+<p><span style="font-weight: 400;">Coordinating numbers, letters, and plaques for a cohesive look means keeping the typeface, material, and finish consistent across every piece of address signage. Best practices include:</span></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Using the same font family for numbers, letters, and any accompanying plaque text</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Matching metal finishes, such as pairing brushed aluminum numbers with a brushed aluminum plaque</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Aligning spacing and mounting height so all elements read as one unified display</span></li>
+</ul>
+<p><span style="font-weight: 400;">Consistency across these elements signals intentional design rather than a mismatched, piecemeal address. With style and layout decided, material and finish selection come next.</span></p>
+<h2><strong>What Materials, Finishes, and Colors Are Best for Custom House Numbers?</strong></h2>
+<p><span style="font-weight: 400;">The best materials for custom house numbers are aluminum, stainless steel, brass, and acrylic, each paired with a finish and color chosen for contrast and climate performance. The sections below cover material comparisons, aluminum's advantages, finish types, and climate-driven selection.</span></p>
+<h3><strong>What are the most common materials for custom house numbers and how do they compare?</strong></h3>
+<p><span style="font-weight: 400;">The most common materials for custom house numbers are aluminum, stainless steel, brass, acrylic, and PVC, and they compare differently across durability, appearance, and cost. Each material suits a distinct look and outdoor environment, so comparing them side by side helps narrow down the right fit before ordering.</span></p>
+<table>
+<tbody>
+<tr>
+<td>
+<p><strong>Material</strong></p>
+</td>
+<td>
+<p><strong>Weather Resistance</strong></p>
+</td>
+<td>
+<p><strong>Signature Look</strong></p>
+</td>
+<td>
+<p><strong>Best Climate</strong></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">Aluminum</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Naturally corrosion resistant</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Lightweight, modern</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Humid, coastal</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">Stainless Steel</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Resists rust and pitting</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Sleek, industrial</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Coastal, salt spray</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">Brass</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Corrosion resistant, ages into patina</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Warm, classic</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Moderate, dry</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">Acrylic</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">UV-stabilized options resist yellowing</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Glossy, clean</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Sunny, dry</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">PVC</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Moderate outdoor durability</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Budget-friendly</span></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Inland, short-term</span></p>
+</td>
+</tr>
+</tbody>
+</table>
+<h3><strong>Why are aluminum house numbers a popular choice for durability and sustainability?</strong></h3>
+<p><span style="font-weight: 400;">Aluminum house numbers are popular because the metal resists rust naturally while remaining lightweight and easy to mount on most exterior surfaces. It also holds up well without regular polishing, unlike softer metals that tarnish or require upkeep. Aluminum is highly recyclable, so manufacturers can produce durable numbers from reclaimed material rather than virgin metal, reducing the environmental footprint of production. This combination of low maintenance and recyclability explains why aluminum remains a go-to option across architectural styles, from mid-century homes to contemporary builds.</span></p>
+<p><span style="font-weight: 400;">In practice, aluminum's balance of affordability, strength, and eco-friendly sourcing makes it the most practical long-term choice for most homeowners, regardless of regional climate.</span></p>
+<h3><strong>Which finishes and colors work best for visibility and style?</strong></h3>
+<p><span style="font-weight: 400;">The finishes and colors that work best for visibility and style are high-contrast pairings between the numbers and the exterior wall behind them. Strong contrast keeps numbers legible from the street while reinforcing a home's design aesthetic. Effective combinations include:</span></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Matte black numbers on white or cream stucco for stark, modern contrast.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Brushed aluminum or nickel on brick or stone facades for subtle shine without glare.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Warm dark bronze tones on tan or earth-toned exteriors for a classic, cohesive look.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">White or light-finished numbers on dark siding to stay visible after dark.</span></li>
+</ul>
+<h3><strong>How do matte, brushed, and powder-coated finishes differ in appearance and maintenance?</strong></h3>
+<p><span style="font-weight: 400;">Matte, brushed, and powder-coated finishes differ mainly in surface texture, light reflection, and how much upkeep they demand over time.</span></p>
+<ul>
+<li style="font-weight: 400;">
+<strong>Matte finishes</strong><span style="font-weight: 400;"> absorb light for a soft, understated look and hide fingerprints well, though they can dull slightly with prolonged sun exposure.</span>
+</li>
+<li style="font-weight: 400;">
+<strong>Brushed finishes</strong><span style="font-weight: 400;"> carry a fine linear texture that reflects light gently, wipe clean easily, but may show water spots after rain.</span>
+</li>
+<li style="font-weight: 400;">
+<strong>Powder-coated finishes</strong><span style="font-weight: 400;"> bake on a durable, color-rich layer that resists chipping and fading, needing only occasional rinsing to keep its shine.</span>
+</li>
+</ul>
+<h3><strong>How should climate and weather conditions influence your material choice?</strong></h3>
+<p><span style="font-weight: 400;">Climate and weather conditions should influence material choice by matching each option's resistance profile to local humidity, salt exposure, and sun intensity. High-grade outdoor-rated acrylic offers a clean, glossy appearance, and UV-stabilized versions resist yellowing and cracking from sun exposure, making it well suited to sunny, high-UV climates such as the Southwest.</span></p>
+<p><span style="font-weight: 400;">Coastal and humid regions generally favor naturally corrosion-resistant metals that won't degrade from salt air or moisture. Drier, sun-heavy climates suit UV-stabilized acrylic or powder-coated metal, while colder regions benefit from low-maintenance finishes that shrug off freeze-thaw cycles without cracking or peeling.</span></p>
+<p><span style="font-weight: 400;">With material and finish chosen, focus shifts next to placement and readability for safety.</span></p>
+<h2><strong>How Do Visibility, Readability, and Safety Affect Your House Number Design?</strong></h2>
+<p><span style="font-weight: 400;">Visibility, readability, and safety determine how quickly your address can be identified by visitors, delivery drivers, and emergency responders. Well-designed house numbers balance size, contrast, code compliance, and lighting to remain legible day and night, covering placement rules, color contrast, emergency visibility standards, and illumination options below.</span></p>
+<h3><strong>What size and placement rules help ensure your house numbers can be seen from the street?</strong></h3>
+<div style="text-align: left;"><img src="https://cdn.shopify.com/s/files/1/0326/2541/files/house-number-size-and-placement-for-street-visibility.jpg?v=1795688411" alt="Oversized dark house numbers 621 mounted vertically on a light stone column beside a bright yellow front door." style="margin-bottom: 16px; float: none;"></div>
+<p><span style="font-weight: 400;">Size and placement rules for house numbers require characters large enough to read from the street, positioned where they won't be blocked by landscaping, vehicles, or shadows. Most homes benefit from numbers mounted near the front door, garage, or mailbox at eye level, angled toward the road rather than flush against a recessed wall. Larger lots or homes set back from the curb need proportionally bigger numbers to remain legible from a passing car. Placement should also avoid glare-prone surfaces and areas shaded by porches or trees, since inconsistent lighting reduces legibility even when the numbers themselves are properly sized. Choosing a location with a clear sightline from the street is the single most effective way to guarantee visibility for guests and first responders alike.</span></p>
+<h3><strong>How do contrast and color choices impact readability day and night?</strong></h3>
+<p><span style="font-weight: 400;">Contrast and color choices impact readability day and night by determining how sharply the numbers stand apart from their background under changing light. Dark numbers on a light background, or light numbers on a dark background, create the strongest contrast and remain legible in direct sun, shade, and dusk. Muted or matching tones, such as brushed aluminum numbers on a light gray wall, may look elegant but can disappear at twilight or in overcast conditions. At night, contrast becomes even more critical since porch lighting, streetlights, or headlights are often the only illumination source. Homeowners in wooded or dimly lit neighborhoods should prioritize high-contrast finishes over subtle, monochromatic pairings to keep their address readable after dark.</span></p>
+<h3><strong>What guidelines or best practices exist for emergency responder visibility?</strong></h3>
+<p><span style="font-weight: 400;">Guidelines for emergency responder visibility include specific code requirements for character height, contrast, and stroke width. According to the International Code Council's 2021 International Fire Code, address identification characters must meet the following requirements:</span></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Contrast clearly with their background surface.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Use Arabic numbers instead of spelled-out words.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Measure at least 4 inches (102 mm) tall.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Maintain a minimum stroke width of 1/2 inch (12.7 mm).</span></li>
+</ul>
+<p><span style="font-weight: 400;">These standards keep addresses readable to firefighters and paramedics approaching at speed. Secure mounting matters too: for floating installations, spacers should attach directly over wall studs and get sealed with waterproof adhesive alongside screws, preventing numbers from loosening or misaligning over time.</span></p>
+<h3><strong>Should you choose illuminated or reflective house numbers for better visibility?</strong></h3>
+<p><span style="font-weight: 400;">You should choose illuminated or reflective house numbers when your home sits on a dark street, long driveway, or area with limited streetlight coverage. Illuminated numbers use built-in LED lighting to stay visible after sunset, while reflective numbers use light-catching coatings that bounce back headlights or flashlights without needing power. Reflective finishes suit most suburban homes as a low-maintenance option, while illuminated numbers work best for properties set far back from the road or in unlit rural areas. For a clean daytime look with reliable nighttime visibility, reflective finishes with strong contrast usually offer the best balance. The mounting method determines how well that visibility holds up over time.</span></p>
+<h2><strong>What Should You Consider About Mounting, Placement, and Installation?</strong></h2>
+<p><span style="font-weight: 400;">Mounting, placement, and installation determine whether custom house numbers stay secure, remain visible, and look their best. The following sections cover ideal placement locations, mounting style comparisons, required tools, surface-specific techniques, and when to call a professional.</span></p>
+<h3><strong>Where is the best place to install custom house numbers on your home or property?</strong></h3>
+<p><span style="font-weight: 400;">The best place to install custom house numbers is a well-lit, unobstructed spot near the front entry, clearly visible from the street or driveway. Common locations include beside the front door, above the garage, on a porch column, or mounted to a freestanding post near the curb for homes set back from the road. Landscaping, porch overhangs, and shadows can block visibility, so numbers should avoid tree lines and roof eaves. Material choice matters at this stage too. Solid brass, for example, develops a rich patina over time that many homeowners love for its classic, lived-in look, and it resists corrosion and moisture well in exposed entryway locations. Choosing a durable material for the most visible mounting spot pays off long term.</span></p>
+<h3><strong>How do wall-mounted, standoff, and plaque-mounted numbers compare?</strong></h3>
+<p><span style="font-weight: 400;">Wall-mounted, standoff, and plaque-mounted numbers differ mainly in depth, hardware, and visual effect. Wall-mounted numbers sit flush against the surface for a clean, understated look, while standoff-mounted numbers use spacers to hold each character slightly off the wall, creating shadow lines and a modern, dimensional appearance. Plaque-mounted numbers group all characters onto a single backing panel, which simplifies alignment and installation but reduces the dimensional effect.</span></p>
+<ul>
+<li style="font-weight: 400;">
+<strong>Wall-mounted:</strong><span style="font-weight: 400;"> Flush surface contact; simplest installation; subtle shadowing.</span>
+</li>
+<li style="font-weight: 400;">
+<strong>Standoff-mounted:</strong><span style="font-weight: 400;"> Raised spacers create a floating look with dynamic shadows.</span>
+</li>
+<li style="font-weight: 400;">
+<strong>Plaque-mounted:</strong><span style="font-weight: 400;"> Single panel with pre-set spacing; easiest for uneven surfaces.</span>
+</li>
+</ul>
+<p><span style="font-weight: 400;">Each style suits different architectural preferences, so the choice often comes down to desired depth and surface condition.</span></p>
+<h3><strong>What tools and hardware do you need to install house numbers yourself?</strong></h3>
+<p><span style="font-weight: 400;">The tools needed to install house numbers yourself typically include a drill, level, pencil or template, masonry or wood drill bits depending on surface type, and a screwdriver or drill driver for fasteners. Hardware requirements vary by mounting style.</span></p>
+<ul>
+<li style="font-weight: 400;">
+<strong>Drill and appropriate bits:</strong><span style="font-weight: 400;"> Matched to the mounting surface (masonry, wood, or metal).</span>
+</li>
+<li style="font-weight: 400;">
+<strong>Level:</strong><span style="font-weight: 400;"> Ensures numbers are straight before drilling.</span>
+</li>
+<li style="font-weight: 400;">
+<strong>Mounting template:</strong><span style="font-weight: 400;"> Marks accurate hole placement.</span>
+</li>
+<li style="font-weight: 400;">
+<strong>Screws or standoff spacers:</strong><span style="font-weight: 400;"> Secure the numbers to the surface.</span>
+</li>
+<li style="font-weight: 400;">
+<strong>Waterproof adhesive:</strong><span style="font-weight: 400;"> Adds extra hold and seals spacers against moisture.</span>
+</li>
+</ul>
+<p><span style="font-weight: 400;">For floating installations, spacers should attach directly over wall studs behind the numbers, and a clear, quick-drying adhesive can be applied to the back of the spacers to create a seal and reinforce the screws. Having the right hardware on hand before starting prevents mid-project delays.</span></p>
+<h3><strong>How do you install house numbers on stucco, brick, wood, or metal surfaces?</strong></h3>
+<div style="text-align: left;"><img src="https://cdn.shopify.com/s/files/1/0326/2541/files/installing-custom-house-numbers-on-brick-surfaces.jpg?v=1795688411" alt="Black floating house numbers 6429 installed vertically on a red brick exterior wall with landscape lighting." style="margin-bottom: 16px; float: none;"></div>
+<p><span style="font-weight: 400;">Installing house numbers on stucco, brick, wood, or metal surfaces requires matching the drill bit and anchor type to the material's density and composition. Stucco and brick require masonry bits and plastic anchors to prevent cracking, while wood surfaces accept standard screws directly or with light anchors. Metal surfaces often need self-tapping screws or pre-drilled pilot holes to avoid warping thin panels.</span></p>
+<ul>
+<li style="font-weight: 400;">
+<strong>Stucco:</strong><span style="font-weight: 400;"> Use a masonry bit, insert plastic anchors, then screw in fasteners slowly to avoid surface cracking.</span>
+</li>
+<li style="font-weight: 400;">
+<strong>Brick:</strong><span style="font-weight: 400;"> Drill into the mortar joint when possible rather than the brick itself for easier repairs later.</span>
+</li>
+<li style="font-weight: 400;">
+<strong>Wood:</strong><span style="font-weight: 400;"> Pre-drill pilot holes to prevent splitting, then secure with standard screws.</span>
+</li>
+<li style="font-weight: 400;">
+<strong>Metal:</strong><span style="font-weight: 400;"> Use self-tapping screws or drill pilot holes before fastening to avoid bending the panel.</span>
+</li>
+</ul>
+<p><span style="font-weight: 400;">Matching technique to surface protects both the numbers and the home's exterior finish.</span></p>
+<h3><strong>When is it better to hire a professional for installation?</strong></h3>
+<p><span style="font-weight: 400;">It is better to hire a professional for installation when the surface is difficult to drill (such as stone, thick masonry, or stucco over concrete), when electrical wiring is involved for illuminated numbers, or when precise alignment across a large plaque or multi-character set is critical. Homeowners without masonry tools or experience working at height on multi-story entries also benefit from professional help. For most standard wood, vinyl siding, or stucco installations, a confident DIYer with the right template and hardware can typically complete the job in under an hour, since concealed hardware and pre-measured drilling templates remove most of the guesswork professionals otherwise handle. With mounting and installation covered, understanding the ordering process itself is the next step.</span></p>
+<h2><strong>How Does the Custom Ordering Process for House Numbers Typically Work?</strong></h2>
+<p><span style="font-weight: 400;">The custom ordering process for house numbers typically works in five stages: gathering address details, selecting design specifications online, reviewing proofs, waiting for production and shipping, and confirming final questions with the company. Understanding each stage helps ensure accurate, timely delivery.</span></p>
+<h3><strong>What information do you need before placing a custom house number order?</strong></h3>
+<p><span style="font-weight: 400;">The information you need before placing a custom house number order includes several key details that help the manufacturer create an accurate design. Before ordering, gather the following:</span></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Your exact address digits or letters, including any suite or unit designations.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">The mounting surface material, such as stucco, brick, wood, or metal siding.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Your preferred size, font style, and finish or color.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Exterior photos of the installation area to help with proportion and placement.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Any HOA or municipal restrictions on number size, spacing, or color.</span></li>
+</ul>
+<p><span style="font-weight: 400;">Having these details ready speeds up the design and proofing stages that follow.</span></p>
+<h3><strong>How do you select numbers, letters, sizes, and finishes when ordering online?</strong></h3>
+<p><span style="font-weight: 400;">You select numbers, letters, sizes, and finishes when ordering online by working through a step-by-step product configurator that most custom house number companies provide. Shoppers first choose a font style, then pick individual numbers or letters, and finally select a material finish such as brushed aluminum, matte black, or a powder-coated color. Sizing options usually range from small accent numbers to oversized statement pieces, and the configurator updates pricing and visuals in real time as selections change. Reviewing the digital layout before checkout confirms spacing, alignment, and character count match the property's address. Many platforms also let customers save a design or request adjustments before finalizing payment, reducing the chance of errors reaching production.</span></p>
+<h3><strong>What proofs, mockups, or design previews should you expect before production?</strong></h3>
+<p><span style="font-weight: 400;">The proofs, mockups, or design previews you should expect before production typically include a digital rendering that shows the exact layout, spacing, and finish of your custom house numbers before manufacturing begins. Reputable companies email this preview for approval, allowing customers to check character alignment, size proportions, and font accuracy against their address. Some previews also show the numbers overlaid on a photo of the home's exterior, which helps confirm scale and placement. Customers should request revisions at this stage, since changes after production starts often incur additional costs or delays. Approving the proof in writing typically triggers the manufacturing timeline, so reviewing it carefully protects against costly errors.</span></p>
+<h3><strong>How long does it usually take to make and ship custom house numbers?</strong></h3>
+<p><span style="font-weight: 400;">Custom house numbers usually take longer to make and ship than off-the-shelf options, since each piece is manufactured only after the order is placed rather than pulled from existing stock. Production time depends on the complexity of the design, the material chosen, and current order volume, while shipping adds extra days depending on the destination. Many companies offer a faster, in-stock alternative for customers who need numbers quickly without waiting for a fully custom build. Ordering during peak home-improvement seasons, such as spring and summer, can extend both production and shipping timelines, so planning ahead helps avoid delays for time-sensitive projects like new construction or real estate closings.</span></p>
+<h3><strong>What questions should you ask a house number company before you order?</strong></h3>
+<p><span style="font-weight: 400;">The questions you should ask a house number company before you order include the following:</span></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Does the price include mounting hardware, drilling templates, and installation instructions?</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">What is the estimated production and shipping timeline for my specific order?</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Can I see a digital proof before the numbers go into production?</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">What warranty or guarantee covers fading, corrosion, or manufacturing defects?</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Is the material suited to my climate, such as coastal humidity or intense sun?</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">What is the return or exchange policy if the numbers don't fit my space?</span></li>
+</ul>
+<p><span style="font-weight: 400;">Clear answers to these questions make comparing prices and providers much easier.</span></p>
+<h2><strong>How Much Do Custom House Numbers Cost and What Affects the Price?</strong></h2>
+<p><span style="font-weight: 400;">Custom house numbers typically range from under $25 for a single small number to several hundred dollars for a large plaque in premium metal. Price depends on size, material, finish, and order type. The following sections break down what drives that range and how to compare providers.</span></p>
+<h3><strong>What is the typical price range for custom house numbers in the United States?</strong></h3>
+<p><span style="font-weight: 400;">The typical price range for custom house numbers in the United States spans from about $25 for a single small number to several hundred dollars for an oversized plaque in premium metal. Individual numbers and letters sit at the lower end, while complete address plaques and multi-piece sets land higher due to added material and labor. At Modern House Numbers, individual numbers and letters start at $24.50, plaques start at $64.50, and QuickShip options start at $28.50. Because pricing scales with size, material, and customization, quotes vary widely between simple aluminum numbers and elaborate brass or stainless-steel installations.</span></p>
+<h3><strong>How do size, material, and finish impact the cost of house numbers?</strong></h3>
+<p><span style="font-weight: 400;">Size, material, and finish impact the cost of house numbers by determining how much raw material and labor each piece requires. Larger numbers demand more metal and cutting time, which raises price per character. Material choice matters most: thin aluminum costs the least, while thicker brass, copper, aluminum and stainless steel command premium pricing because of higher material costs and more intensive fabrication. Finishing adds another layer of cost. A basic mill or matte finish is typically the most affordable, while polished, brushed, powder-coated, or illuminated finishes require extra processing and raise the final price. Combining a large size, premium metal, and specialty finish, such as a floating illuminated number in stainless steel, creates the highest cost tier.</span></p>
+<h3><strong>How does ordering a full set or plaque compare in price to individual numbers?</strong></h3>
+<p><span style="font-weight: 400;">Ordering a full set or plaque compares to individual numbers in price by typically costing more upfront but often less per character than buying pieces separately. A complete plaque combines the number, backing material, and design work into one unit, so the price reflects the entire address rather than a single digit. Buying individual numbers and letters allows homeowners to build an address piecemeal, paying only for the characters needed, which can be more economical for short addresses. However, full sets and plaques usually deliver a more cohesive, finished look and simplify installation since everything ships as one matched piece. For a five-digit address, a plaque can cost less overall than five separately priced individual numbers.</span></p>
+<h3><strong>Are there budget-friendly ways to get a high-end look with custom numbers?</strong></h3>
+<p><span style="font-weight: 400;">Yes, there are budget-friendly ways to get a high-end look with custom numbers. Cost-saving strategies include:</span></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Choosing aluminum instead of brass or stainless steel for a lower material cost.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Selecting a mid-size format instead of an oversized statement piece.</span></li>
+</ul>
+<p><span style="font-weight: 400;">Modern House Numbers' QuickShip line starts at $28.50 and still delivers the same architect-designed, handcrafted aluminum quality as custom orders, just with a faster turnaround.</span></p>
+<h3><strong>How should you compare quotes from different custom house number providers?</strong></h3>
+<p><span style="font-weight: 400;">You should compare quotes from different custom house number providers by checking what each price actually includes, not just the total cost. Confirm whether the quote covers material thickness, hardware, drilling templates, and shipping, since providers often charge these separately. Compare warranty terms and expected lifespan, as thinner aluminum may need replacing sooner than a thicker option. Ask for exact dimensions, finish, and font, since similar-sounding orders can vary in specification. Modern House Numbers includes a personalized drilling template and installation instructions with every order, removing a common hidden cost. The lowest quote rarely reflects the best value once hardware, shipping, and lifespan are factored in.</span></p>
+<p><span style="font-weight: 400;">With pricing settled, design choices shape a standout final look.</span></p>
+<h2><strong>What Design Tips and Best Practices Help You Create Standout House Numbers?</strong></h2>
+<p><span style="font-weight: 400;">Standout house numbers depend on smart layout, complementary accents, and avoiding a handful of common mistakes. The sections below cover spacing and alignment, adding letters or plaques, design mistakes to avoid, virtual testing methods, and how numbers tie into broader curb appeal upgrades.</span></p>
+<h3><strong>How can you use layout and spacing to improve the look of your numbers?</strong></h3>
+<p><span style="font-weight: 400;">Layout and spacing improve the look of house numbers by creating visual balance, consistent alignment, and enough breathing room between each character. Numbers work best when spaced evenly, with gaps proportional to the height of the digits rather than crammed edge to edge. Centering the full set on the mounting surface, whether a wall, column, or mailbox post, keeps the display looking intentional instead of accidental. Horizontal layouts suit wide surfaces like garages, while vertical stacking fits narrow columns or porch posts. Leaving generous negative space around the numbers, rather than filling the entire panel, draws the eye and reinforces a clean, architectural presentation.</span></p>
+<h3><strong>Should you add letters, street names, or plaques to enhance your address display?</strong></h3>
+<div style="text-align: left;"><img src="https://cdn.shopify.com/s/files/1/0326/2541/files/custom-address-plaque-with-house-number-and-street-name.jpg?v=1795688411" alt="Brushed metal address plaque featuring house number 5207 and street name mounted beneath an exterior lantern on a brick wall." style="margin-bottom: 16px; float: none;"></div>
+<p><span style="font-weight: 400;">Yes, you can add letters, street names, or plaques to enhance your address display, and many homeowners do so for a more finished look. Common additions include:</span></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">A single letter or monogram mounted above or beside the numbers.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">A street name plaque paired with the house number for multi-line displays.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">A matching address plaque that combines numbers, letters, and decorative borders in one piece.</span></li>
+</ul>
+<p><span style="font-weight: 400;">Coordinating font, finish, and mounting style across every element keeps the overall display cohesive rather than mismatched. Pairing pieces from the same product family typically achieves this consistency most easily.</span></p>
+<h3><strong>What are some common design mistakes to avoid when ordering house numbers?</strong></h3>
+<p><span style="font-weight: 400;">Common design mistakes to avoid when ordering house numbers include poor contrast, mismatched finishes, incorrect sizing, and placement that gets blocked by landscaping or fixtures. Typical errors are:</span></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Choosing a number color too close to the background wall color, which hurts visibility.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Ordering numbers that look proportionate online but appear too small once mounted.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Mixing metal finishes or fonts across numbers, letters, and plaques.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Installing numbers behind bushes, trellises, or porch posts that obstruct the view from the street.</span></li>
+</ul>
+<p><span style="font-weight: 400;">Many homeowners underestimate how much wall texture and lighting affect the final look, so it pays to double check contrast and placement before drilling.</span></p>
+<h3><strong>How can you test your design virtually before committing to an order?</strong></h3>
+<p><span style="font-weight: 400;">You can test your design virtually before committing to an order by using an online visualizer, uploading a photo of your home's facade, and layering different fonts, sizes, and finishes over the image. This preview method lets you compare spacing and proportion against your actual door, siding, or mailbox before any drilling happens. Some tools also let you swap number styles side by side, which makes it easier to spot contrast or sizing issues early. Reviewing a digital mockup first reduces the chance of ordering a size or finish that looks wrong once installed.</span></p>
+<h3><strong>How can custom numbers support broader curb appeal and exterior upgrades?</strong></h3>
+<p><span style="font-weight: 400;">Custom numbers support broader curb appeal and exterior upgrades by acting as a finishing detail that ties together paint color, lighting fixtures, and hardware finishes. Matching a number's metal tone to door handles, light sconces, or mailbox posts creates a unified exterior palette instead of a collection of unrelated parts. Many homeowners time a numbers upgrade to coincide with a fresh coat of paint or new landscaping, since a worn or mismatched address display can undercut an otherwise updated exterior. Treating numbers as a design element, not an afterthought, extends the impact of any renovation.</span></p>
+<p><span style="font-weight: 400;">With the design finalized, maintenance and longevity become the next priority.</span></p>
+<h2><strong>How Do Maintenance, Longevity, and Warranties Factor Into Your Decision?</strong></h2>
+<p><span style="font-weight: 400;">Maintenance needs, expected lifespan, and warranty coverage vary significantly by material, directly impacting long-term value. Quality custom house numbers can last anywhere from a few years to multiple decades depending on construction. The sections below cover expected lifespan, cleaning requirements, warranty coverage, protective measures, and replacement timing.</span></p>
+<h3><strong>How long should quality custom house numbers last in outdoor conditions?</strong></h3>
+<p><span style="font-weight: 400;">Quality custom house numbers last 10+ years or longer when made from durable, weather-resistant materials. According to SF Bay Signs, aluminum signs typically last 10+ years and resist corrosion even in coastal or high-humidity climates without rusting. Lower-grade materials fall short of this benchmark; PVC board, often sold as Sintra, lasts 5 to 10 years outdoors depending on thickness and sun exposure. Homeowners investing in solid aluminum numbers, like those Modern House Numbers handcrafts from 3/8-inch recycled aluminum, can expect decades of reliable curb appeal rather than a short-term fix. This makes material investment more important than upfront price for most homeowners seeking lasting curb appeal.</span></p>
+<h3><strong>What maintenance or cleaning do different materials and finishes require?</strong></h3>
+<p><span style="font-weight: 400;">Maintenance for custom house numbers ranges from occasional rinsing to periodic polishing, depending on material and finish. Most options require only light, routine care:</span></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Aluminum needs a simple wash with mild soap and water to remove dust or grime.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Brushed and powder-coated finishes benefit from a soft cloth wipe to prevent buildup without scratching the surface.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Brass numbers may need occasional polishing for a bright shine, though many owners let a natural patina develop instead.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Acrylic and vinyl surfaces should avoid abrasive cleaners, which can scratch or cloud the material.</span></li>
+</ul>
+<p><span style="font-weight: 400;">Routine cleaning twice a year keeps most finishes performing and looking their best.</span></p>
+<p> </p>
+<h3><strong>How can you protect your house numbers from fading, corrosion, or damage?</strong></h3>
+<p><span style="font-weight: 400;">House numbers can be protected from fading, corrosion, or damage by choosing UV-stable materials, sealing mounting points, and positioning them away from constant direct water exposure. Effective protective measures include:</span></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Selecting solid aluminum, stainless steel, or brass instead of thin plastics prone to cracking.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Choosing UV-stabilized finishes that resist yellowing and sun damage over time.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Sealing mounting points to prevent moisture infiltration behind the numbers.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Rinsing numbers periodically to remove salt, pollen, or debris buildup in harsh climates.</span></li>
+</ul>
+<p><span style="font-weight: 400;">Choosing the right material upfront prevents most fading and corrosion issues before they start.</span></p>
+<h3><strong>When and how should you replace or update your existing house numbers?</strong></h3>
+<p><span style="font-weight: 400;">House numbers should be replaced when finishes visibly fade, materials corrode or crack, or characters no longer meet current visibility standards. Signs pointing to replacement include chalky or discolored surfaces, loose or rusted mounting hardware, and numbers that have become difficult to read from the street. Updating house numbers during a renovation, repaint, or curb appeal refresh is also a natural opportunity to switch styles or materials. Replacement itself is straightforward: remove old hardware, patch any holes, and use a drilling template to install new numbers in the same or adjusted position. Choosing a longer-lasting material the second time, such as solid aluminum, reduces the need for future replacement. With replacement handled, the right provider also shapes overall value and long-term satisfaction.</span></p>
+<h2><strong>What Special Options Exist for Multi-Unit, Commercial, and Design-Driven Projects?</strong></h2>
+<p><span style="font-weight: 400;">Multi-unit properties, commercial buildings, and design-driven projects need custom address signage that meets stricter visibility codes, coordinates across units, and integrates with architectural plans. The following sections cover multi-unit numbering, commercial requirements, professional integration, ADA rules, and bulk ordering.</span></p>
+<h3><strong>How should you approach numbering for duplexes, apartments, and multi-unit properties?</strong></h3>
+<div style="text-align: left;"><img src="https://cdn.shopify.com/s/files/1/0326/2541/files/custom-house-numbering-for-multi-unit-properties.jpg?v=1795688411" alt="Contemporary multi-unit townhomes with coordinated vertical house numbers mounted beside individual residential entrances." style="margin-bottom: 16px; float: none;"></div>
+<p><span style="font-weight: 400;">Numbering for duplexes, apartments, and multi-unit properties requires a consistent, sequential system that clearly distinguishes each unit while remaining legible from the street. Each unit should display its individual number alongside the building's primary address, typically using a matching font and finish across all units for visual cohesion.</span></p>
+<p><span style="font-weight: 400;">There are several approaches property owners use, such as:</span></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Sequential numbering (101, 102, 103) for buildings with a shared entrance</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Letter-based unit distinctions (A, B, C) for duplexes and small multi-family homes</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Floor-and-unit combinations (2A, 2B) for larger apartment complexes</span></li>
+</ul>
+<p><span style="font-weight: 400;">Consistency across all units strengthens wayfinding and reinforces a cohesive property identity for renters, visitors, and delivery services alike.</span></p>
+<h3><strong>What do commercial properties and offices need from custom address signage?</strong></h3>
+<p><span style="font-weight: 400;">Commercial properties and offices need address signage that is highly visible, code-compliant, and reflective of the brand's identity. According to the International Code Council's 2021 International Fire Code, address characters must contrast with their background, use Arabic numbers (not spelled out), and measure at least 4 inches high with a minimum stroke width of 1/2 inch.</span></p>
+<p><span style="font-weight: 400;">Beyond emergency visibility, commercial signage often needs to accommodate suite numbers, directional signage, and building identification for multi-tenant complexes. Offices benefit from durable materials that withstand heavy foot traffic and frequent exposure, since commercial exteriors face more wear than residential entries. Matching the signage material and finish to the building's overall architecture also reinforces professionalism and brand consistency for visiting clients.</span></p>
+<h3><strong>How can architects, builders, and designers integrate custom numbers into projects?</strong></h3>
+<p><span style="font-weight: 400;">Architects, builders, and designers integrate custom numbers into projects by specifying address signage early in the design phase, alongside finishes, hardware, and exterior materials. This early planning ensures the numbers complement façade materials, lighting, and landscaping rather than being added as an afterthought.</span></p>
+<p><span style="font-weight: 400;">Design professionals typically work from architectural drawings to determine optimal placement, sizing, and font pairing that align with a building's overall aesthetic. Coordinating numbers with other exterior elements, such as railings, light fixtures, and mailbox design, creates a unified visual language across the property. This is one of the most overlooked steps in exterior design; treating address numbers as a genuine design element, rather than a functional afterthought, consistently elevates a project's finished appearance. Trade programs that support bulk ordering and specification consistency make this integration easier for professionals managing multiple properties or units.</span></p>
+<h3><strong>Are there ADA or accessibility considerations for commercial address numbers?</strong></h3>
+<p><span style="font-weight: 400;">Yes, there are ADA accessibility considerations for commercial address numbers. According to the U.S. Access Board's ADA Accessibility Standards, visual and tactile requirements apply to signs labeling permanent rooms and spaces, both interior and exterior.</span></p>
+<p><span style="font-weight: 400;">However, exterior signs not located at the door to the space they serve only need to meet visual requirements and are not required to be tactile. This distinction matters for commercial property owners: a building's primary street-facing address number typically qualifies as a visual-only sign, while interior room and suite signage identifying permanent spaces may require tactile characters and Braille to meet full ADA compliance.</span></p>
+<h3><strong>How do bulk orders, matching sets, and project specs influence your choices?</strong></h3>
+<p><span style="font-weight: 400;">Bulk orders, matching sets, and project specifications influence choices by requiring consistency in font, finish, size, and material across every unit or building in a project. Builders and designers managing multiple properties benefit from ordering matching sets that maintain a unified look throughout a development, rather than sourcing signage piecemeal.</span></p>
+<p><span style="font-weight: 400;">Project specs often dictate exact sizing and placement to satisfy both design intent and code requirements, such as the International Fire Code's minimum character height. Trade-focused ordering options simplify this process for professionals handling large-scale or multi-unit projects, allowing consistent specifications to be applied across every address sign in a build. With numbering, commercial needs, and accessibility addressed, choosing the right provider becomes the next step.</span></p>
+<h2><strong>How Should You Approach Ordering Custom House Numbers With Modern House Numbers?</strong></h2>
+<div style="text-align: left;"><img src="https://cdn.shopify.com/s/files/1/0326/2541/files/modern-house-numbers-custom-architectural-address-design.jpg?v=1795688411" alt="Modern House Numbers featuring black geometric numerals 9560 arranged vertically on a white entryway wall beside a natural wood door." style="margin-bottom: 16px; float: none;"></div>
+<p><span style="font-weight: 400;">Ordering custom house numbers with Modern House Numbers means choosing handcrafted aluminum numbers, letters, plaques, or decals suited to your home's style, then confirming key details before checkout. This section explains how the product line supports custom address design and closes with the essential takeaways from this guide.</span></p>
+<h3><strong>How can Modern House Numbers' handcrafted aluminum numbers, letters, plaques, and decals help you create a custom address?</strong></h3>
+<p><span style="font-weight: 400;">Modern House Numbers' handcrafted aluminum numbers, letters, plaques, and decals help you create a custom address by pairing architect-designed styling with durable, made-to-order craftsmanship. Each piece is precision-cut from solid, recycled 3/8-inch aluminum, a material chosen for its resistance to rust and long-term durability. The Numbers + Letters collection starts at $24.50, while custom Plaques start at $64.50, giving homeowners options for standalone numbers or a unified address display. According to the International Code Council's 2021 International Fire Code, address characters must contrast with their background and measure at least 4 inches tall with a 1/2-inch stroke width, standards Modern House Numbers' sizing options are designed to meet. Decals and curb stencils offer flexible, budget-friendly alternatives.</span></p>
+<h3><strong>What are the key takeaways about everything you should know before ordering custom house numbers?</strong></h3>
+<p><span style="font-weight: 400;">The key takeaways about ordering custom house numbers are that style, material, visibility, and installation must align for a lasting, code-compliant display, as summarized below:</span></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Match your number style, such as geometric sans serif or classic serif, to your home's architecture.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Choose a weather-resistant material, such as aluminum, stainless steel, or brass, for your climate.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Confirm your numbers meet local visibility codes for height, contrast, and emergency responder safety.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Decide between wall-mounted, floating, or plaque-style installation for your desired look.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Compare pricing across materials and finishes, since costs vary by size and metal type.</span></li>
+</ul>
+<p><span style="font-weight: 400;">Modern House Numbers combines architectural design expertise with durable, handcrafted materials for a distinctive address.</span></p>
+    </div>
+    </div>
+    <div class="post-tail">
+<div class="md:flex mb-24">
+                <div class="w-full text-center md:w-1/4 p-6 md:p-0">
+                    <img loading="lazy" decoding="async" src="https://cms.modernhousenumbers.com/wp-content/uploads/2022/08/about_rick.png"
+                         alt="Picture of the Author"
+                         class="mx-auto object-contain rounded-full"/>
+                </div>
+                <div class="w-full text-left md:w-3/4 pl-6">
+                    
+                    <span class="text-xl mb-2 text-barlow" itemprop="author" itemscope itemtype="https://schema.org/Person">rick mclain, author</span>
+                    <p class="text-base font-light leading-tight">
+                        Rick is a licensed architect at Repp McLain Design & Construction. He holds a Bachelor of Architecture from the University of Arizona and an MS from the Department of Architecture at the Massachusetts Institute of Technology (MIT). When he’s not designing and fabricating he enjoys spending time with Brandy, Jack, Avery & Taylor and restoring his grandfather’s Ford pickup truck. 
+                    </p>
+                    <p class="mt-6">
+                        You can learn more about Rick on the <a itemprop="url"  href="https://reppmclain.com/people/" title="Repp McLain team page" target="_blank">Repp McLain Website</a>, on <a href="https://www.linkedin.com/in/rickmclain" title="Rick's LinkedIn Profile" target="_blank">LinkedIn</a>, or on <a href="https://www.facebook.com/reppmclain" title="The Repp McLain Facebook Page" target="_blank">Facebook</a>.
+                    </p>
+                
+                </div>
+            </div>
+<div class="my-4 text-center">
+    <div class="text-sm font-semibold uppercase">You may also be interested in:</div>
+
+    <div class="flex flex-wrap justify-center">
+
+        
+    
+        
+            
+            
+
+                <div class="sm:w-1/2 md:w-1/3 md:px-2 py-4 md:pb-8">
+    <a href="https://www.modernhousenumbers.com/blogs/news/install-large-mailbox-numbers-rural-mailboxes"><img loading="lazy" decoding="async" src="https://www.modernhousenumbers.com/cdn/shop/articles/installing-mailbox-address-numbers.jpg?crop=center&height=600&v=1797844066&width=600"
+                                     class="object-contain animated pb-4 scroll-fade"
+                                     alt="How to Install Large Mailbox Numbers on Rural Mailboxes"/></a>
+    <div class="text-grayMediumLight uppercase">
+        <div class="text-xs">12.21.26</div>
+        <!--div class="w-1/2 border-b border-grayMediumLight h-1 py-1">&nbsp;</div -->
+        <div class="my-1 text-xs text-grayMediumLight tagwrapper">
+            
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+        </div>
+    </div>
+    <h3 class="text-blogserif text-xl leading-7 font-semibold mt-4 mb-4 normal-case"><a
+                href="https://www.modernhousenumbers.com/blogs/news/install-large-mailbox-numbers-rural-mailboxes">How to Install Large Mailbox Numbers on Rural Mailboxes</a></h3>
+    <div class="text-sm">
+
+        <!--div class="text-grayMediumLight mb-2">by rick mclain</div-->
+
+        
+            <p>Installing large mailbox numbers on rural mailboxes means selecting compliant, high-visibility numbers, preparing the surface correctly, and securing them with materials rated for outdoor conditions. This guide covers USPS compliance and visibility standards, tools and materials, surface preparation, step-by-step installation, long-term maintenance, and how architect-designed numbers improve both durability and curb appeal. USPS regulations set a 1-inch minimum number height...</p>
+        
+
+        <br/><a href="https://www.modernhousenumbers.com/blogs/news/install-large-mailbox-numbers-rural-mailboxes"
+                class="text-black inline-block mt-4 bg-grayLight py-1 text-xs tracking-wide px-4 hover:text-white hover:bg-gray"
+                title="read more!">READ MORE</a>
+    </div>
+</div>
+
+                <!--1-->
+            
+        
+    
+        
+            
+            
+
+                <div class="sm:w-1/2 md:w-1/3 md:px-2 py-4 md:pb-8">
+    <a href="https://www.modernhousenumbers.com/blogs/news/best-materials-for-outdoor-mailbox-numbers"><img loading="lazy" decoding="async" src="https://www.modernhousenumbers.com/cdn/shop/articles/best-outdoor-mailbox-number-materials.jpg?crop=center&height=600&v=1797447193&width=600"
+                                     class="object-contain animated pb-4 scroll-fade"
+                                     alt="Best Materials for Outdoor Mailbox Numbers: Comparison Guide"/></a>
+    <div class="text-grayMediumLight uppercase">
+        <div class="text-xs">12.16.26</div>
+        <!--div class="w-1/2 border-b border-grayMediumLight h-1 py-1">&nbsp;</div -->
+        <div class="my-1 text-xs text-grayMediumLight tagwrapper">
+            
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+        </div>
+    </div>
+    <h3 class="text-blogserif text-xl leading-7 font-semibold mt-4 mb-4 normal-case"><a
+                href="https://www.modernhousenumbers.com/blogs/news/best-materials-for-outdoor-mailbox-numbers">Best Materials for Outdoor Mailbox Numbers: Comparison Guide</a></h3>
+    <div class="text-sm">
+
+        <!--div class="text-grayMediumLight mb-2">by rick mclain</div-->
+
+        
+            <p>Outdoor mailbox numbers are a functional exterior detail that must withstand sun, rain, temperature swings, and in some climates, salt air, while remaining legible and visually intentional. The material you choose determines how long numbers last, how much upkeep they require, and how well they complement your home's exterior. This guide covers why material selection matters, how the most common...</p>
+        
+
+        <br/><a href="https://www.modernhousenumbers.com/blogs/news/best-materials-for-outdoor-mailbox-numbers"
+                class="text-black inline-block mt-4 bg-grayLight py-1 text-xs tracking-wide px-4 hover:text-white hover:bg-gray"
+                title="read more!">READ MORE</a>
+    </div>
+</div>
+
+                <!--2-->
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+
+
+    </div>
+
+</div>
+    <div class="text-center md:text-left mb-12"><a class="post-back" href="https://www.modernhousenumbers.com/blogs/news">&laquo; BACK</a></div>
+    </div>
+  </article>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+
+      <nav class="foot-col" aria-label="Shop">
+        <h3>Shop</h3>
+        <ul>
+          <li><a href="https://www.modernhousenumbers.com/products/house-numbers-letters">Numbers + Letters</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/quick-ship">QuickShip</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/plaque">Plaques</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/restroom-signs">Restroom Signs</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/mailbox-numbers-letters">Decals</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/custom">Custom</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/gift-card">Gift Cards</a></li>
+          <li><a href="/">Trade</a></li>
+        </ul>
+      </nav>
+
+      <nav class="foot-col" aria-label="Help">
+        <h3>Help</h3>
+        <ul>
+          <li><a href="https://www.modernhousenumbers.com/pages/contact">Contact Us</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/installation">Installation</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/faqs">FAQs</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/resources">Resources</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/resources#design-guides">Design Guides</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/resources#specifications">Specifications</a></li>
+          <li><a href="https://app.modernhousenumbers.com/">Trade Portal</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/trade-program-signup">Trade Program Signup</a></li>
+        </ul>
+      </nav>
+
+      <nav class="foot-col" aria-label="About">
+        <h3>About</h3>
+        <ul>
+          <li><a href="https://www.modernhousenumbers.com/pages/our-story">Our Story</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/gallery">Gallery</a></li>
+          <li><a href="https://www.modernhousenumbers.com/blogs/news">Blog</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/sustainability">Sustainability</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/recycle-it">Recycle It</a></li>
+          <li><a href="https://cms.modernhousenumbers.com/partner/">Collaborate</a></li>
+        </ul>
+      </nav>
+
+      <div class="foot-col foot-signup">
+        <div class="foot-social">
+        <a href="https://www.instagram.com/modernhousenumbers/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.05 1.8.25 2.2.42.6.2 1 .46 1.4.9.44.43.7.83.9 1.4.17.4.37 1 .42 2.2.06 1.3.07 1.7.07 4.9s0 3.6-.07 4.9c-.05 1.2-.25 1.8-.42 2.2-.2.6-.46 1-.9 1.4-.43.44-.83.7-1.4.9-.4.17-1 .37-2.2.42-1.3.06-1.7.07-4.9.07s-3.6 0-4.9-.07c-1.2-.05-1.8-.25-2.2-.42-.6-.2-1-.46-1.4-.9-.44-.43-.7-.83-.9-1.4-.17-.4-.37-1-.42-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.9c.05-1.2.25-1.8.42-2.2.2-.6.46-1 .9-1.4.43-.44.83-.7 1.4-.9.4-.17 1-.37 2.2-.42C8.4 2.2 8.8 2.2 12 2.2zm0 5.4a4.4 4.4 0 1 0 0 8.8 4.4 4.4 0 0 0 0-8.8zm0 7.2a2.8 2.8 0 1 1 0-5.6 2.8 2.8 0 0 1 0 5.6zm5.6-7.4a1 1 0 1 1-2 0 1 1 0 0 1 2 0z"/></svg></a>
+        <a href="https://www.facebook.com/modernhousenumbers" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.25-1.5 1.55-1.5h1.65V3.6c-.29-.04-1.27-.13-2.41-.13-2.38 0-4.01 1.45-4.01 4.12V9.9H7.6V13h2.68v8h3.22z"/></svg></a>
+        <a href="https://www.pinterest.com/modernhousenumbers/" target="_blank" rel="noopener" aria-label="Pinterest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.65 19.3c-.09-.78-.17-1.98.03-2.83.18-.78 1.19-4.98 1.19-4.98s-.3-.6-.3-1.5c0-1.4.82-2.45 1.83-2.45.86 0 1.28.65 1.28 1.43 0 .87-.56 2.17-.84 3.38-.24 1.01.5 1.83 1.5 1.83 1.8 0 3.19-1.9 3.19-4.65 0-2.43-1.75-4.13-4.24-4.13-2.89 0-4.59 2.17-4.59 4.4 0 .88.34 1.81.76 2.32.08.1.1.19.07.29l-.28 1.15c-.05.18-.15.22-.34.13-1.26-.59-2.05-2.43-2.05-3.92 0-3.19 2.32-6.12 6.68-6.12 3.51 0 6.24 2.5 6.24 5.84 0 3.49-2.2 6.29-5.25 6.29-1.03 0-1.99-.53-2.32-1.17l-.63 2.4c-.23.88-.85 1.99-1.26 2.66A10 10 0 1 0 12 2z"/></svg></a>
+        <a href="https://www.houzz.com/professionals/building-supplies/modern-house-numbers-pfvwus-pf~1988483036" target="_blank" rel="noopener" aria-label="Houzz"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2h4.4v5.3L20 10.6V22h-6.9v-5.2h-2.2V22H4V2z"/></svg></a>
+        <a href="https://www.youtube.com/@modernhousenumbers" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2s-.2-1.4-.8-2c-.75-.8-1.6-.8-2-.85C16 4.2 12 4.2 12 4.2h-.01s-4 0-6.8.2c-.4.05-1.24.05-2 .85-.6.6-.79 2-.79 2S2.2 8.8 2.2 10.5v1.6c0 1.65.2 3.3.2 3.3s.19 1.4.79 2c.76.8 1.76.78 2.21.86 1.6.15 6.6.2 6.6.2s4 0 6.8-.21c.4-.05 1.25-.05 2-.85.6-.6.8-2 .8-2s.2-1.65.2-3.3v-1.6c0-1.65-.2-3.3-.2-3.3zM10 14.6V8.9l5.2 2.86L10 14.6z"/></svg></a>
+        </div>
+        <h3>Sign me up</h3>
+        <p>Get exclusive access to new products and deals. Unsubscribe at any time.</p>
+        <form method="get" action="https://www.modernhousenumbers.com/pages/trade-program-signup">
+          <label class="skip" for="foot-email">Email</label>
+          <input id="foot-email" name="email" type="email" placeholder="email" autocomplete="email" required>
+          <button type="submit">Sign up</button>
+        </form>
+      </div>
+
+    </div>
+
+    <div class="foot-legal">
+      <span>&copy; 2025 Modern House Numbers</span>
+      <span>Proudly Made in USA</span>
+      <a href="https://www.modernhousenumbers.com/policies/refund-policy">Policies</a>
+      <a href="https://www.modernhousenumbers.com/policies/privacy-policy">Privacy</a>
+      <a href="https://www.modernhousenumbers.com/pages/accessibility">Accessibility</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

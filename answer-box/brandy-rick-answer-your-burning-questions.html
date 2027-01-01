@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<!--
+  REVIEW DRAFT on a copy of the Modern House Numbers blog post
+  Static replica of https://www.modernhousenumbers.com/blogs/news/brandy-rick-answer-your-burning-questions
+  Article copy, author box and related posts: live post, copied 2027-01-01, unchanged. Added: the answer box under the H1.
+  Change the text in mhn-font-picker/build/answer_boxes.py and run build_answer_boxes.py.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brandy &amp; Rick Answer Your House Number Questions</title>
+<meta name="description" content="Do you have questions about our products, new house numbers, installation, or Modern House Numbers? Get the answers from Brandy Rick. We&#39;re here to help!">
+<link rel="canonical" href="https://www.modernhousenumbers.com/blogs/news/brandy-rick-answer-your-burning-questions">
+<meta name="robots" content="noindex,nofollow">
+<!-- Preview deployment: noindex so this copy never competes with the live post it replicates. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Muli:400,600,700%7CBarlow:200,300,400,500,600,700%7CLibre+Baskerville">
+<style>
+:root{
+  --ink:#393838;--orange:#f36a10;--orange-dk:#d65c0c;--line-soft:#e9e9eb;--maxw:1180px;
+  --head:Barlow,Helvetica,Arial,sans-serif;--body:Muli,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--body);font-size:16px;line-height:1.5;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+a{color:var(--ink);text-decoration:none}
+img{max-width:100%;display:block}
+.container{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+
+/* ---- header ---- */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.96);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line-soft)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:74px}
+.nav .logo img{height:38px;width:auto}
+.nav-links{display:flex;gap:1.6rem;align-items:center}
+.nav-links a{font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--ink)}
+.nav-links a:hover{color:var(--orange)}
+.nav-links a[aria-current]{color:var(--orange)}
+@media(max-width:900px){.nav-links{display:none}}
+
+
+/* ---- footer: dark, three link columns + signup, as on the live site ---- */
+.site-footer{background:#2b2b2b;color:#d9d7d4;padding:44px 0 28px;font-size:.8rem}
+.foot-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+@media(min-width:900px){.foot-grid{grid-template-columns:repeat(3,1fr) 1.4fr;gap:36px}}
+@media(max-width:620px){.foot-grid{grid-template-columns:repeat(2,1fr)}}
+.foot-col h3{font-family:var(--body);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;
+  font-weight:700;color:#fff;margin:0 0 .8rem}
+.foot-col ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.4rem}
+.foot-col a{color:#d9d7d4;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.foot-col a:hover{color:var(--orange)}
+.foot-signup p{font-size:.74rem;color:#b5b2ae;margin:0 0 .7rem}
+.foot-signup input{width:100%;padding:.5rem .6rem;border:1px solid #4a4a4a;background:#232323;
+  color:#fff;font-family:var(--body);font-size:.8rem;border-radius:0}
+.foot-signup button{margin-top:.6rem;width:100%;padding:.55rem 1rem;border:0;background:var(--orange);
+  color:#fff;font-family:var(--body);font-size:.72rem;font-weight:700;letter-spacing:.14em;
+  text-transform:uppercase;cursor:pointer}
+.foot-signup button:hover{background:var(--orange-dk)}
+.foot-social{display:flex;gap:.9rem;margin-bottom:1rem}
+.foot-social a{color:#d9d7d4}.foot-social svg{width:17px;height:17px;fill:currentColor}
+.foot-social a:hover{color:var(--orange)}
+.foot-legal{display:flex;flex-wrap:wrap;gap:1.2rem;margin-top:32px;padding-top:18px;
+  border-top:1px solid #3d3d3d;font-size:.72rem;color:#b5b2ae}
+.foot-legal a{color:#b5b2ae}.foot-legal a:hover{color:var(--orange)}
+
+
+/* ---- blog post, measured from the live post at 1280 and 375 px ---- */
+.post{font-family:var(--body);font-size:16px;line-height:1.5;color:var(--ink)}
+.post h1,.post h2,.post h3,.post p,.post ul,.post ol{margin:0;padding:0}
+.post img{display:block;max-width:100%;height:auto}
+.post-wrap{max-width:768px;margin:0 auto;padding:12px 8px 24px}
+@media(min-width:768px){.post-wrap{padding-left:48px;padding-right:48px}}
+.post-meta{color:rgba(183,182,182,.75);text-align:left}
+.post-return{color:var(--orange);margin-bottom:24px}
+.post-return a{color:var(--orange)}
+.post-date{font-size:12px;line-height:18px}
+.post-rule{width:96px;height:9px;border-bottom:1px solid rgba(183,182,182,.75)}
+.post-h1{margin:16px 0;font-family:"Libre Baskerville","Palatino Linotype",Palatino,Baskerville,Georgia,serif;
+  font-size:28.8px;font-weight:300;line-height:1.2;text-align:left;color:var(--ink)}
+@media(min-width:768px){.post-h1{font-size:35.2px}}
+.post .shopifycontent{margin-bottom:48px;font-size:18px;line-height:27px;text-align:left}
+.post .shopifycontent p{margin:0 0 16px;line-height:1.5}
+.post .shopifycontent h2{margin:24px 0 12px;font-family:var(--body);font-size:24px;font-weight:500;line-height:24px}
+.post .shopifycontent h3{margin:24px 0 48px;font-family:var(--head);font-size:24px;font-weight:700;line-height:36px;text-transform:uppercase}
+.post .shopifycontent ul{list-style:disc;margin:0 0 2em 20px}
+.post .shopifycontent ol{list-style:none}
+.post .shopifycontent img{margin-bottom:1em}
+.post .shopifycontent a,.post p a{font-weight:600;text-decoration:underline;color:var(--ink)}
+.post .shopifycontent a:hover,.post p a:hover{color:var(--orange)}
+.post-back{display:inline-block;margin-top:16px;padding:4px 16px;background:#f0f0f0;color:#000;
+  font-size:12px;line-height:18px;letter-spacing:.3px}
+.post-back:hover{background:var(--ink);color:#fff}
+
+/* ---- the theme utilities the author box and related posts use ---- */
+.post .flex{display:flex}.post .flex-wrap{flex-wrap:wrap}.post .justify-center{justify-content:center}
+.post .w-full{width:100%}.post .mx-auto{margin-left:auto;margin-right:auto}
+.post .text-left{text-align:left}.post .text-center{text-align:center}
+.post .p-6{padding:1.5rem}.post .pl-6{padding-left:1.5rem}.post .py-4{padding-top:1rem;padding-bottom:1rem}
+.post .py-1{padding-top:.25rem;padding-bottom:.25rem}.post .px-4{padding-left:1rem;padding-right:1rem}.post .pb-4{padding-bottom:1rem}
+.post .my-1{margin-top:.25rem;margin-bottom:.25rem}.post .my-4{margin-top:1rem;margin-bottom:1rem}
+.post .mt-4{margin-top:1rem}.post .mb-4{margin-bottom:1rem}.post .mt-6{margin-top:1.5rem}.post .mb-2{margin-bottom:.5rem}
+.post .mb-12{margin-bottom:3rem}.post .mb-24{margin-bottom:6rem}
+.post .text-xs{font-size:.75rem}.post .text-sm{font-size:.875rem}.post .text-base{font-size:1rem}.post .text-xl{font-size:1.25rem}
+.post .leading-7{line-height:1.75rem}.post .leading-tight{line-height:1.25}
+.post .font-light{font-weight:300}.post .font-semibold{font-weight:600}
+.post .uppercase{text-transform:uppercase}.post .normal-case{text-transform:none}.post .tracking-wide{letter-spacing:.025em}
+.post .inline-block{display:inline-block}.post .rounded-full{border-radius:9999px}.post .object-contain{object-fit:contain}
+.post .text-barlow{font-family:Barlow,Helvetica,Arial,sans-serif}
+.post .text-blogserif{font-family:"Libre Baskerville","Palatino Linotype",Palatino,Baskerville,Georgia,serif}
+.post .text-grayMediumLight{color:rgba(183,182,182,.75)}.post .text-black{color:#000}
+.post .bg-grayLight{background:#f0f0f0}
+.post .hover\:text-white:hover{color:#fff}.post .hover\:bg-gray:hover{background:var(--ink)}
+.post h3.text-blogserif a{color:var(--ink)}
+@media(min-width:640px){.post .sm\:w-1\/2{width:50%}}
+@media(min-width:768px){
+  .post .md\:flex{display:flex}.post .md\:p-0{padding:0}.post .md\:px-2{padding-left:.5rem;padding-right:.5rem}
+  .post .md\:pb-8{padding-bottom:2rem}.post .md\:w-1\/4{width:25%}.post .md\:w-3\/4{width:75%}.post .md\:w-1\/3{width:33.333333%}
+  .post .md\:text-left{text-align:left}
+}
+
+
+/* ---- phones ---- */
+.nav-mobile{display:none;position:relative}
+@media(max-width:900px){
+  .nav-mobile{display:block;flex:0 0 auto}
+  .nav-mobile summary{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 2px 0 8px;list-style:none;cursor:pointer;
+    font-size:.82rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+  .nav-mobile summary::-webkit-details-marker{display:none}
+  .nav-burger{position:relative;display:block;width:18px;height:2px;background:var(--ink)}
+  .nav-burger::before,.nav-burger::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink)}
+  .nav-burger::before{top:-6px}.nav-burger::after{top:6px}
+  .nav-mobile nav{position:absolute;right:0;top:calc(100% + 16px);z-index:70;min-width:210px;padding:6px 0;background:#fff;
+    border:1px solid var(--line-soft);box-shadow:0 10px 28px rgba(57,56,56,.14)}
+  .nav-mobile nav a{display:block;padding:13px 20px;font-size:.85rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+  .nav-mobile nav a:hover{color:var(--orange)}
+  /* The wide logo (1156 x 112) keeps its proportions and shrinks to fit beside the menu. */
+  .nav .logo{flex:1 1 auto;min-width:0;display:flex;align-items:center;min-height:44px}
+  .nav .logo img{width:auto;height:auto;max-width:100%;max-height:38px}
+}
+/* Bigger tap areas, same look. */
+.post-return a{display:inline-block;padding:12px 0;margin:-12px 0}
+.post a.bg-grayLight,.post .post-back{position:relative}
+.post a.bg-grayLight::after,.post .post-back::after{content:"";position:absolute;left:0;right:0;top:-9px;bottom:-9px}
+/* The live theme draws the author photo in a 3:2 box (312 x 208 on a phone, 168 x 112 on desktop). */
+.post .md\:flex.mb-24 img{width:100%;aspect-ratio:3/2;object-fit:contain}
+@media(max-width:620px){
+  .foot-col h3{font-size:.8rem}
+  .foot-col ul{gap:0}
+  .foot-col a{display:inline-block;padding:12px 0;font-size:.8rem}
+  /* Full-size social tap targets need the whole row, so the signup block spans both columns. */
+  .foot-signup{grid-column:1/-1}
+  .foot-signup p{font-size:.85rem}
+  .foot-signup input{min-height:44px;font-size:16px}
+  .foot-signup button{min-height:44px;font-size:.8rem}
+  .foot-social{gap:2px;margin-left:-13px}
+  .foot-social a{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px}
+  .foot-legal{gap:0 18px;font-size:.8rem}
+  .foot-legal a{display:inline-block;padding:12px 0}
+}
+
+
+/* ---- article + sticky font picker: the picker stays beside the article and stops where the article ends ---- */
+.post-wrap.has-side{max-width:1156px}
+.post-cols{display:grid;grid-template-columns:minmax(0,1fr)}
+.post-cols .mhnfp{margin:0 0 28px}
+.post-cols .shopifycontent{margin-bottom:0}
+.post .post-h1{margin:16px 0}
+.post-tail{max-width:672px;margin-top:48px}
+.post .shopifycontent h2 img{margin-top:12px}
+@media(min-width:1000px){
+  .post-cols{grid-template-columns:minmax(0,672px) 356px;column-gap:32px}
+  .post-cols .post-head{grid-column:1;grid-row:1}
+  .post-cols .shopifycontent{grid-column:1;grid-row:2}
+  .post-cols .mhnfp{grid-column:2;grid-row:1 / span 2;margin:0}
+}
+@media(min-width:1000px) and (max-width:1099px){.post-cols{column-gap:28px;grid-template-columns:minmax(0,1fr) 330px}.post-wrap.has-side{padding-left:24px;padding-right:24px}}
+.post-cols.is-top{display:block}
+.post-cols.is-top .mhnfp{margin:0 0 28px}
+
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;z-index:200;background:#fff;padding:.7rem 1rem;border:2px solid var(--orange)}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="https://www.modernhousenumbers.com" aria-label="Modern House Numbers home">
+      <img src="https://www.modernhousenumbers.com/cdn/shop/t/16/assets/logo_wide.png"
+           alt="Modern House Numbers" width="180" height="38">
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="https://www.modernhousenumbers.com/collections/all">Shop</a>
+      <a href="https://www.modernhousenumbers.com/pages/gallery">Gallery</a>
+      <a href="https://www.modernhousenumbers.com/pages/resources">Resources</a>
+      <a href="/trade">Trade</a>
+      <a href="https://www.modernhousenumbers.com/pages/our-story">About</a>
+    </nav>
+    <details class="nav-mobile">
+      <summary><span class="nav-burger" aria-hidden="true"></span>Menu</summary>
+      <nav aria-label="Mobile"><a href="https://www.modernhousenumbers.com/collections/all">Shop</a><a href="https://www.modernhousenumbers.com/pages/gallery">Gallery</a><a href="https://www.modernhousenumbers.com/pages/resources">Resources</a><a href="/trade">Trade</a><a href="https://www.modernhousenumbers.com/pages/our-story">About</a></nav>
+    </details>
+  </div>
+</header>
+
+<main id="main" class="post">
+<div class="post-wrap">
+  <article itemscope itemtype="https://schema.org/BlogPosting">
+    <div class="post-cols is-top">
+    <div class="post-head">
+      <div class="post-meta">
+        <div class="post-return">&laquo; <a href="https://www.modernhousenumbers.com/blogs/news">Return to Blog</a></div>
+        <div class="post-date">07.21.23</div>
+        <div class="post-rule"></div>
+      </div>
+      <h1 class="post-h1" itemprop="name">Brandy & Rick Answer Your House Number Questions</h1>
+    </div>
+    <div class="shopifycontent blog" itemprop="articleBody">
+<div style="background: #7C832D; color: #ffffff; text-align: center; padding: 44px 9%; margin: 0 0 2em;">
+<p style="margin: 0; line-height: 1.8; color: #ffffff;">Most local codes ask for house numbers at least 4 inches tall, high-contrast, and clearly visible from the street. The quick answers below cover the questions Modern House Numbers customers ask most.</p>
+<ul style="margin: 1em auto 0; padding-left: 1.4em; max-width: 560px; text-align: left; line-height: 1.8; list-style: disc;">
+<li>Do modern numbers suit older homes? Yes, a clean font works with most styles</li>
+<li>What are the numbers made of? Solid recycled aluminum, 3/8 inch thick</li>
+<li>How much space goes between numbers? About 1/2 to 2 1/2 inches, based on size</li>
+<li>Which glue works best? Clear, fast-drying, exterior-grade epoxy</li>
+<li>Is a drilling template included? Yes, a paper template comes with each order</li>
+</ul>
+</div>
+<!--div class="text-grayMediumLight mb-2">by brandy mclain</div-->
+
+                
+                <p>Have a question about our products, about the new house numbers you've picked out, about installation, or about <a title="Learn more about Modern House Numbers" href="https://www.modernhousenumbers.com/" target="_blank">Modern House Numbers</a>? We're always happy to answer your questions! We have assembled the most frequently asked from the MHN mailbag, and share our answers here. </p>
+<p><img style="display: block; margin-left: auto; margin-right: auto;" alt="Frequently asked questions about numbers, letters, plaques and decals from Modern House Numbers" src="https://cdn.shopify.com/s/files/1/0326/2541/files/qs_INHOUSE_480x480.jpg?v=1689965021"></p>
+<p>You might just find the answer you're looking for here, so read on! If you don't see your question here, visit the FAQs on our website, or email us anytime.</p>
+<h2 style="text-align: center;">Here are the most asked questions from our customers:</h2>
+<blockquote>
+<p><strong>1. </strong><strong>I don't have a modern home. Can I still use address numbers in a modern font?</strong></p>
+</blockquote>
+<p>The short answer is, yes! We're big fans of adding <a title="Mixing Styles is A-OK!" href="https://www.modernhousenumbers.com/blogs/news/mixing-it-up-is-a-ok" target="_blank">modern flair to <span style="text-decoration: underline;">any</span> home</a>. If <a title="Adding Modern Flair To A Traditional Home" href="https://www.modernhousenumbers.com/blogs/news/126882247-house-number-before-and-after-in-halifax" target="_blank">your house is traditional</a>, historic, rustic, Mediterranean, arts and crafts, or any other style, we have a complimentary font option. Mixing styles is always okay! Our first recommendation is to choose numbers in a font that reflects <em>your</em> style. You want to pick a font that will make you smile every time you come home. Our second suggestion is to look through our vast gallery of customer installations. It's often helpful to see examples of how other people add modern details to their entries and exteriors. Then you can visualize how the address numbers you like might look on your home.</p>
+<table width="100%">
+<tbody>
+<tr>
+<td style="width: 51.0981%;">
+<div style="text-align: left;"><img style="float: none;" alt="Palm Springs numbers from Modern House Numbers installed on a Mediterranean home" src="https://cdn.shopify.com/s/files/1/0326/2541/files/BLOG_modern_font_on_traditional_home_480x480.png?v=1689878620"></div>
+</td>
+<td style="width: 44.9019%;"><img alt="Palm Springs address plaque from Modern House Numbers installed on a shaker, arts and crafts, home" src="https://cdn.shopify.com/s/files/1/0326/2541/files/mhn_BLOG_SoCAL_on_a_traditional_home_3_480x480.jpg?v=1689879832"></td>
+</tr>
+</tbody>
+</table>
+<h6>4in Palm Springs numbers, Dark Bronze |  Palm Springs plaque, Brushed Aluminum</h6>
+<p>You'll be surprised how good a modern font can look in <a title="Numbers: Style and Class" href="https://www.modernhousenumbers.com/blogs/news/numbers-style-and-class">any architectural style</a>!  Lastly, use the preview feature on our website to see how your digits will look in each of our font options. We always like to see how your specific address will look in each style. For example, the number '9' in our Palm Springs font style looks different than the number '9' in our South Beach font. The preview feature on both our Numbers &amp; Letters page, <a title="Personalized address plaques from Modern House Numbers" href="https://www.modernhousenumbers.com/products/plaque" target="_blank">and our Plaques page</a>, can help you narrow down the best choice for your specific address numbers.</p>
+<p><img style="display: block; margin-left: auto; margin-right: auto;" alt="Helpful preview box from Modern House Numbers allows you to preview your numbers in modern font styles" src="https://cdn.shopify.com/s/files/1/0326/2541/files/MHN_BLOG_Modern_House_Numbers_preview_box_480x480.jpg?v=1689880301"></p>
+<h6><strong>Font preview feature on modernhousenumbers.com</strong></h6>
+<blockquote>
+<p><strong></strong><strong>2. </strong><strong>How do I know if the house numbers I've chosen will fit in the spot where I want to install them?</strong></p>
+</blockquote>
+<p>This is a good question and an important one. You don't want to invest in new house numbers if you're not sure they're going to <a href="https://www.modernhousenumbers.com/pages/custom" title="Custom Sizes + Spacing">fit and look good</a>. In a few simple steps, you can figure out if the area you've picked will work for the font and size you like best. </p>
+<p><img style="display: block; margin-left: auto; margin-right: auto;" alt="Measure your installation area before you order your numbers from Modern House Numbers" src="https://cdn.shopify.com/s/files/1/0326/2541/files/mhn_BLOG_BTS_install_video_4_92211453-4d5e-444e-90d8-e2257f5b1d39_480x480.jpg?v=1689881488"></p>
+<p>The first step is to measure the area - width, and height - of your installation location. Next, find the width of each of your numbers in the font you like in our <a title="Modern House Numbers Technical Specifications and number width by font and size" href="https://www.modernhousenumbers.com/pages/resources#specifications" target="_blank">Technical Specifications</a> (found on the 'Learn' tab on our website). Write down the width of each number. Add that up to get a total width for all your numbers. Next, you want to account for the spaces between each number. If you forget this important step, you might end up with address numbers that look too crowded. The amount of space between each digit will vary by the size and shape of the numbers in your address. You can refer to our helpful <a title="Number and letter spacing guide from Modern House Numbers helps get your address numbers spaced just right" href="https://cms.modernhousenumbers.com/wp-content/uploads/2023/05/2023-MHN-nl-spacing.pdf" target="_blank">Spacing Guide</a> - also on the 'Learn' tab of our website - for both <a href="https://www.modernhousenumbers.com/pages/installation" target="_blank">horizontal and vertical installations</a>. Spacing will vary from 1/2" to 2-1/2" depending on the size of house numbers you choose.  For more information, visit our YouTube channel (@modernhousenumbers) and check out <a href="https://youtu.be/5cl7rujtDa8" title="Michele from Modern House Numbers helps you determine if your new address numbers will fit the installation location" target="_blank">this helpful video</a> where we walk you through this process, step-by-step.</p>
+<p><a href="https://youtu.be/5cl7rujtDa8" title="Michele from Modern House Numbers walks you through step by step how to figure out if the house numbers you like will fit in the installation area" target="_blank"><img alt="Michele from Modern House Numbers helps you determine if your new house numbers will fit in the installation area" src="https://cdn.shopify.com/s/files/1/0326/2541/files/MHN_BLOG_will_my_new_modern_house_numbers_fit_480x480.jpg?v=1691170838" style="display: block; margin-left: auto; margin-right: auto;"></a></p>
+<h6>YouTube Video: How much room do I need for my new numbers?</h6>
+<blockquote>
+<p> <strong>3. Are your numbers any different from the numbers at the hardware store?</strong></p>
+</blockquote>
+<p>Yes! First, all of our <a title="Learn more about handcrafted numbers and letters at Modern House Numbers" href="https://www.modernhousenumbers.com/products/house-numbers-letters" target="_blank">house numbers </a>and personalized plaques are handcrafted, <em>just for you</em>, by our team in Tucson. We don't mass produce our products. We craft every number, letter, and plaque from solid, 3/8" thick, recycled aluminum for style and durability. We selected aluminum for its consistent quality and for its recycled content. The aluminum is cut using a waterjet for architectural-quality cuts, edges, and finish. </p>
+<p><img style="display: block; margin-left: auto; margin-right: auto;" alt="Comparison of solid number from Modern House Numbers to home improvement store, hollow number" src="https://cdn.shopify.com/s/files/1/0326/2541/files/2016_mhn_BLOG_mhn_difference_ours_vs_theirs-2_480x480.jpg?v=1689882058"></p>
+<h6>Example of solid, hefty address number '0' from Modern House Numbers</h6>
+<p>In this photo, you can <a href="https://www.modernhousenumbers.com/blogs/news/mhn-vs-the-big-box-store" title="MHN vs. The Big Box Store" target="_blank">see a comparison</a> between a hollow number from the home improvement store, and our number made from solid, recycled aluminum. The difference is very obvious, especially when you hold them in your hand. Solid aluminum is more durable and heftier than other options at the home improvement store. In addition to providing a superior product, we also use sustainable principles in our manufacturing. We use a CAD system to minimize waste during manufacturing and recycle the byproducts to be made into new aluminum sheets. <a href="https://www.modernhousenumbers.com/blogs/news/video" title="Worth The 'Weight" target="_blank">Our precision-crafted aluminum products</a> are made in the USA to withstand the harsh elements, and to last for years to come.</p>
+<blockquote>
+<p><strong>4. How do I install your address numbers?</strong></p>
+</blockquote>
+<p>Good question. We want you to love your new house numbers, and the installation process is so important. Installing your new house numbers or plaque is straightforward when you use the correct tools, the included drilling template, and our step-by-step instructions. The secret to success is the paper-drilling template that our designers create<em> just for you. </em>We'll determine the perfect spacing for your number set. No guessing or worrying about the spacing! We also include concealed hardware - studs and spacers - for a subtle, floating effect. You'll insert the hardware into the back side of the numbers and secure them with exterior-grade epoxy for a strong bond. For a proper installation, you'll provide a few supplies like a drill, rubber mallet, tape, a level, and the adhesive.</p>
+<p><img style="display: block; margin-left: auto; margin-right: auto;" alt="Address numbers and drilling template from Modern House Numbers, along with other supplies for a successful installation" src="https://cdn.shopify.com/s/files/1/0326/2541/files/BLOG_install_slide_3_6c6898de-a20e-4d6d-8200-bea27c35a00d_480x480.jpg?v=1689882636"></p>
+<p>Check out <a title="Visit Modern House Numbers on YouTube for helpful videos, tips, and installation instructions" href="https://www.youtube.com/@modernhousenumbers" target="_blank">our YouTube channel</a> (@modernhousenumbers) for a helpful video where <a href="https://youtu.be/uBit_uy7Eug" title="Terry of Modern House Numbers shows you all the steps, tips and tricks for a beautiful installation" target="_blank">Terry walks you through the installation process, step-by-step</a>. We suggest looking at our installation instructions online to get a closer look at the supplies you'll need each step of the way. <a href="https://www.modernhousenumbers.com/blogs/news/video-four-easy-steps-for-installing-mailbox-decals" title="Installing Your Mailbox Decals" target="_blank">Some installations</a>, especially those that require drilling into hard materials like brick, masonry, stone, and concrete, require a hammer drill for a smooth installation. </p>
+<blockquote> <strong>5. Are Modern House Numbers easy to maintain?</strong>
+</blockquote>
+<p>Yes! <a href="https://www.modernhousenumbers.com/blogs/contributors/do-house-numbers-require-care-and-maintenance" title="Keeping your house numbers clean and well-maintained should be a priority" target="_blank">Keeping your house numbers clean</a> and well-maintained should be a priority. Our products are very easy to maintain. With a proper installation - make sure those studs are fully protected from the elements! - regular cleaning with a mild detergent and lint-free cloth are all it takes to keep your numbers, letters and plaques looking like new. You'll find cleaning suggestions on your installation instructions, and on our website.</p>
+<p> </p>
+<blockquote>
+<p><strong>6. Which kind of adhesive should I use when installing my new numbers?</strong></p>
+</blockquote>
+<p>This is one of our most asked questions, and it's a good one. Selecting the right adhesive is easier than you may think! Follow these guidelines, and you'll be installing your new numbers in no time. Choose an adhesive that is 1) exterior grade, 2) clear drying, 3) fast drying, 4) epoxy. </p>
+<p><img style="display: block; margin-left: auto; margin-right: auto;" alt="Helpful suggestions for selecting the right adhesive for your Modern House Numbers installation" src="https://cdn.shopify.com/s/files/1/0326/2541/files/MHN_BLOG_install_epoxy_2_86d76519-34c5-4abd-8d31-247444cd9430_480x480.jpg?v=1689965981"></p>
+<p>A clear, exterior-grade epoxy will get great results, no matter which brand you choose. Check out our YouTube channel (@modernhousenumbers) where we visit the local home improvement store to show you how to select the best adhesive for your installation.</p>
+<p> </p>
+<blockquote>
+<p><strong>7. Can Modern House Numbers be installed on a commercial building?</strong></p>
+</blockquote>
+<p>Yes! <a href="https://www.modernhousenumbers.com/blogs/news/113128263-big-things-in-california" title="Big Time Curb Appeal" target="_blank">Our 12-inch</a> and especially our 15-inch numbers are popular for commercial and industrial buildings. These larger sizes make them very easy to read from the roadway, <a href="https://www.modernhousenumbers.com/blogs/news/how-to-attract-customers-with-signs-and-decals" title="How to Attract Customers with Signs and Decals" target="_blank">making your address easy to spot</a> and read for guests and passersby.</p>
+<p><img style="display: block; margin-left: auto; margin-right: auto;" alt="15 inch address numbers from Modern House Numbers are popular on commercial and industrial properties" src="https://cdn.shopify.com/s/files/1/0326/2541/files/ps_760_15in_alum_480x480.jpg?v=1690140360"></p>
+<h6>15 in Palm Springs numbers</h6>
+<p>Also helpful for commercial buildings are our <a href="https://www.modernhousenumbers.com/products/plaque" title="Modern address plaques and wayfinding signs from Modern House Numbers" target="_blank">plaques and signs</a>. They are very are popular for wayfinding, room names, parking lots, elevators, stairs and lobbies.  Our decals are popular for signs and addresses applied to glass and metal. We are happy to work with boutique hotels, apartment buildings, condominium projects, property managers, developers, architects, designers, and contractors to find the best numbers and signage for their project.</p>
+<p> </p>
+<blockquote>
+<p><strong>8. How does the hardware work? Do the numbers 'float'?</strong></p>
+</blockquote>
+<p>Our products are designed to <a href="https://www.modernhousenumbers.com/blogs/news/how-to-install-exterior-floating-house-numbers" title="How to Install Exterior Floating House Numbers" target="_blank">use hardware that cannot be seen</a> from the front of the number or plaque. There are two parts to the assembly: 2-inch long steel studs, and 1/2 long aluminum spacers. The stud is inserted with a small amount of epoxy on the end, into the back of the number. </p>
+<table width="100%">
+<tbody>
+<tr>
+<td style="width: 51.8575%;"><img alt="How the hardware from Modern House Numbers works for a subtle floating number effect" src="https://cdn.shopify.com/s/files/1/0326/2541/files/MHN_BLOG_plaque_install_epoxy_480x480.jpg?v=1689967678"></td>
+<td style="width: 45.3388%;"><img alt="How the hardware from Modern House Numbers works for a subtle floating effect" src="https://cdn.shopify.com/s/files/1/0326/2541/files/MHN_BLOG_epoxy_how_does_the_hardware_work_480x480.jpg?v=1689967617"></td>
+</tr>
+</tbody>
+</table>
+<h6>Hardware includes steel studs and aluminum spacers</h6>
+<p> </p>
+<blockquote>
+<p><strong>9. What is powder coat and why do you use it?</strong></p>
+</blockquote>
+<p>Powder coating is an electrostatic process that creates a chemical bond of a colored powder to a metal surface. In this case, we apply the <a href="https://www.modernhousenumbers.com/blogs/news/warm-it-up-with-matte-brass" title="Matte Brass is a low-VOC powder coat finish" target="_blank">powder coat finish</a> to the surface of our aluminum numbers, letters, symbols, and plaques. The nature of the powder coat process results in a finish that is<span> much tougher than conventional paint. Unlike paint, our powder </span><span>coat finishes won’t chip, peel or flake. Our powder coat finishes are matte or low gloss, for a more sophisticated and high-end look.</span></p>
+<p><span><img style="display: block; margin-left: auto; margin-right: auto;" alt="Matte Black powdercoat finish from Modern House Numbers. Powder coat finish is durable and withstands harsh conditions" src="https://cdn.shopify.com/s/files/1/0326/2541/files/MHN_BLOG_plaque_finish_black_276_PS_1e360a0a-3280-4bdd-89d1-64097a919121_480x480.jpg?v=1690140607"></span></p>
+<h6> 8 x 8 address plaque, Matte Black</h6>
+<p><span>We have selected our powder coat finishes for their gorgeous finish quality, and our ability to achieve a consistent, uniform finish that meets our standards for style and longevity. Powder coat finishes are far more resistant to chipping, scratching, chemicals, and fading, and hold up better to general wear and tear than other painted finishes. We want your products to last for years to come! Powder-coated finishes look fantastic and hold up to the harshest conditions and weather. They're highly recommended for coastal and industrial areas for this reason. Our powder coat finishes include Matte Black, White, Matte Brass, and Dark Bronze.</span></p>
+<blockquote>
+<p><strong>10. What is the paper drilling template for? Why is it important?</strong></p>
+</blockquote>
+<p>We know that drilling into your home is a big deal! We want you to be 100% certain before you begin to drill. To make the installation process as worry-free as possible, our design team takes several steps to make sure that your products will look great after installing them. The <a href="https://www.modernhousenumbers.com/blogs/news/installing-house-numbers-on-brick-or-mortar-drilling-tips" title="Decide on the Location and Mark the Drill Holes" target="_blank">most important and helpful</a> is the paper drilling template! It may look like a basic piece of paper, but it makes all the difference for a professional-quality installation!</p>
+<p><span><img alt="Paper drilling template for a worry-free installation from Modern House Numbers" src="https://cdn.shopify.com/s/files/1/0326/2541/files/MHN_BLOG_paper_drilling_template_480x480.jpg?v=1689971336"></span></p>
+<h6>Example of a paper drilling template</h6>
+<p><span>After you order, our designers use a CAD program to draft your plaque or number set. They take care to get everything nice and straight, with perfect spacing. They include the hole locations that mirror the exact placement of the pre-drilled holes on the back of your numbers. Once the layout is just right, they print a full scale paper template unique to your order. It has your numbers printed out, all together with drilling locations clearly indicated, on a single sheet of paper. Take extra care with your template. You can use it to visualize where you want to install your numbers before you drill. When you're ready, you'll use tape and a level to tape it to your installation surface. This template makes the drilling process less intimidating.</span></p>
+<p><span> </span></p>
+<p><span>We appreciate all your questions! You can find more answers to frequently asked questions on our website - the link is on the footer - as well as on every product page. If you have more questions, please email us at hello@modernhousenumbers.com.</span></p>
+    </div>
+    </div>
+    <div class="post-tail">
+<div class="md:flex mb-24">
+                <div class="w-full text-center md:w-1/4 p-6 md:p-0">
+                    <img loading="lazy" decoding="async" src="https://cms.modernhousenumbers.com/wp-content/uploads/2022/08/about_brandy.png"
+                         alt="Picture of the Author"
+                         class="mx-auto object-contain rounded-full"/>
+                </div>
+                <div class="w-full text-left md:w-3/4 pl-6">
+                    
+                    <span class="text-xl mb-2 text-barlow" itemprop="author" itemscope itemtype="https://schema.org/Person">brandy mclain, author</span>
+                    <p class="text-base font-light leading-tight">
+                        Brandy is an urban planner and site designer with experience at private & non-profit organizations and has been responsible for land development and regional visioning projects. She holds a Bachelor of Architecture and Master in Urban Planning from the University of Arizona. Brandy is passionate about community involvement, anything handmade and holds fond memories of learning to sew at age five. 
+                    </p>
+                    <p class="mt-6">
+                        You can learn more about Brandy on <a itemprop="url"  href="https://www.linkedin.com/in/brandymclain" title="Brandy's Linked In Profile" target="_blank">LinkedIn</a>, at <a href="https://shoutoutsocal.com/meet-rick-brandy-mclain-architect-designer-craftsman/" title="An interview with Brandy at the ShoutOut SoCal website" target="_blank">ShoutOut SoCal</a>, or at the <a href="https://sdvoyager.com/interview/exploring-life-business-with-brandy-rick-mclain-of-modern-house-numbers-modernhousenumbers-com/" title="An interview with Brandy at the San Diego Voyager website" target="_blank">San Diego Voyager</a>.
+                    </p>
+                
+                </div>
+            </div>
+<div class="my-4 text-center">
+    <div class="text-sm font-semibold uppercase">You may also be interested in:</div>
+
+    <div class="flex flex-wrap justify-center">
+
+        
+    
+        
+            
+            
+
+                <div class="sm:w-1/2 md:w-1/3 md:px-2 py-4 md:pb-8">
+    <a href="https://www.modernhousenumbers.com/blogs/news/install-large-mailbox-numbers-rural-mailboxes"><img loading="lazy" decoding="async" src="https://www.modernhousenumbers.com/cdn/shop/articles/installing-mailbox-address-numbers.jpg?crop=center&height=600&v=1797844066&width=600"
+                                     class="object-contain animated pb-4 scroll-fade"
+                                     alt="How to Install Large Mailbox Numbers on Rural Mailboxes"/></a>
+    <div class="text-grayMediumLight uppercase">
+        <div class="text-xs">12.21.26</div>
+        <!--div class="w-1/2 border-b border-grayMediumLight h-1 py-1">&nbsp;</div -->
+        <div class="my-1 text-xs text-grayMediumLight tagwrapper">
+            
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+        </div>
+    </div>
+    <h3 class="text-blogserif text-xl leading-7 font-semibold mt-4 mb-4 normal-case"><a
+                href="https://www.modernhousenumbers.com/blogs/news/install-large-mailbox-numbers-rural-mailboxes">How to Install Large Mailbox Numbers on Rural Mailboxes</a></h3>
+    <div class="text-sm">
+
+        <!--div class="text-grayMediumLight mb-2">by rick mclain</div-->
+
+        
+            <p>Installing large mailbox numbers on rural mailboxes means selecting compliant, high-visibility numbers, preparing the surface correctly, and securing them with materials rated for outdoor conditions. This guide covers USPS compliance and visibility standards, tools and materials, surface preparation, step-by-step installation, long-term maintenance, and how architect-designed numbers improve both durability and curb appeal. USPS regulations set a 1-inch minimum number height...</p>
+        
+
+        <br/><a href="https://www.modernhousenumbers.com/blogs/news/install-large-mailbox-numbers-rural-mailboxes"
+                class="text-black inline-block mt-4 bg-grayLight py-1 text-xs tracking-wide px-4 hover:text-white hover:bg-gray"
+                title="read more!">READ MORE</a>
+    </div>
+</div>
+
+                <!--1-->
+            
+        
+    
+        
+            
+            
+
+                <div class="sm:w-1/2 md:w-1/3 md:px-2 py-4 md:pb-8">
+    <a href="https://www.modernhousenumbers.com/blogs/news/best-materials-for-outdoor-mailbox-numbers"><img loading="lazy" decoding="async" src="https://www.modernhousenumbers.com/cdn/shop/articles/best-outdoor-mailbox-number-materials.jpg?crop=center&height=600&v=1797447193&width=600"
+                                     class="object-contain animated pb-4 scroll-fade"
+                                     alt="Best Materials for Outdoor Mailbox Numbers: Comparison Guide"/></a>
+    <div class="text-grayMediumLight uppercase">
+        <div class="text-xs">12.16.26</div>
+        <!--div class="w-1/2 border-b border-grayMediumLight h-1 py-1">&nbsp;</div -->
+        <div class="my-1 text-xs text-grayMediumLight tagwrapper">
+            
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+        </div>
+    </div>
+    <h3 class="text-blogserif text-xl leading-7 font-semibold mt-4 mb-4 normal-case"><a
+                href="https://www.modernhousenumbers.com/blogs/news/best-materials-for-outdoor-mailbox-numbers">Best Materials for Outdoor Mailbox Numbers: Comparison Guide</a></h3>
+    <div class="text-sm">
+
+        <!--div class="text-grayMediumLight mb-2">by rick mclain</div-->
+
+        
+            <p>Outdoor mailbox numbers are a functional exterior detail that must withstand sun, rain, temperature swings, and in some climates, salt air, while remaining legible and visually intentional. The material you choose determines how long numbers last, how much upkeep they require, and how well they complement your home's exterior. This guide covers why material selection matters, how the most common...</p>
+        
+
+        <br/><a href="https://www.modernhousenumbers.com/blogs/news/best-materials-for-outdoor-mailbox-numbers"
+                class="text-black inline-block mt-4 bg-grayLight py-1 text-xs tracking-wide px-4 hover:text-white hover:bg-gray"
+                title="read more!">READ MORE</a>
+    </div>
+</div>
+
+                <!--2-->
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+
+
+    </div>
+
+</div>
+    <div class="text-center md:text-left mb-12"><a class="post-back" href="https://www.modernhousenumbers.com/blogs/news">&laquo; BACK</a></div>
+    </div>
+  </article>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+
+      <nav class="foot-col" aria-label="Shop">
+        <h3>Shop</h3>
+        <ul>
+          <li><a href="https://www.modernhousenumbers.com/products/house-numbers-letters">Numbers + Letters</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/quick-ship">QuickShip</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/plaque">Plaques</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/restroom-signs">Restroom Signs</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/mailbox-numbers-letters">Decals</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/custom">Custom</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/gift-card">Gift Cards</a></li>
+          <li><a href="/">Trade</a></li>
+        </ul>
+      </nav>
+
+      <nav class="foot-col" aria-label="Help">
+        <h3>Help</h3>
+        <ul>
+          <li><a href="https://www.modernhousenumbers.com/pages/contact">Contact Us</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/installation">Installation</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/faqs">FAQs</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/resources">Resources</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/resources#design-guides">Design Guides</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/resources#specifications">Specifications</a></li>
+          <li><a href="https://app.modernhousenumbers.com/">Trade Portal</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/trade-program-signup">Trade Program Signup</a></li>
+        </ul>
+      </nav>
+
+      <nav class="foot-col" aria-label="About">
+        <h3>About</h3>
+        <ul>
+          <li><a href="https://www.modernhousenumbers.com/pages/our-story">Our Story</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/gallery">Gallery</a></li>
+          <li><a href="https://www.modernhousenumbers.com/blogs/news">Blog</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/sustainability">Sustainability</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/recycle-it">Recycle It</a></li>
+          <li><a href="https://cms.modernhousenumbers.com/partner/">Collaborate</a></li>
+        </ul>
+      </nav>
+
+      <div class="foot-col foot-signup">
+        <div class="foot-social">
+        <a href="https://www.instagram.com/modernhousenumbers/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.05 1.8.25 2.2.42.6.2 1 .46 1.4.9.44.43.7.83.9 1.4.17.4.37 1 .42 2.2.06 1.3.07 1.7.07 4.9s0 3.6-.07 4.9c-.05 1.2-.25 1.8-.42 2.2-.2.6-.46 1-.9 1.4-.43.44-.83.7-1.4.9-.4.17-1 .37-2.2.42-1.3.06-1.7.07-4.9.07s-3.6 0-4.9-.07c-1.2-.05-1.8-.25-2.2-.42-.6-.2-1-.46-1.4-.9-.44-.43-.7-.83-.9-1.4-.17-.4-.37-1-.42-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.9c.05-1.2.25-1.8.42-2.2.2-.6.46-1 .9-1.4.43-.44.83-.7 1.4-.9.4-.17 1-.37 2.2-.42C8.4 2.2 8.8 2.2 12 2.2zm0 5.4a4.4 4.4 0 1 0 0 8.8 4.4 4.4 0 0 0 0-8.8zm0 7.2a2.8 2.8 0 1 1 0-5.6 2.8 2.8 0 0 1 0 5.6zm5.6-7.4a1 1 0 1 1-2 0 1 1 0 0 1 2 0z"/></svg></a>
+        <a href="https://www.facebook.com/modernhousenumbers" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.25-1.5 1.55-1.5h1.65V3.6c-.29-.04-1.27-.13-2.41-.13-2.38 0-4.01 1.45-4.01 4.12V9.9H7.6V13h2.68v8h3.22z"/></svg></a>
+        <a href="https://www.pinterest.com/modernhousenumbers/" target="_blank" rel="noopener" aria-label="Pinterest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.65 19.3c-.09-.78-.17-1.98.03-2.83.18-.78 1.19-4.98 1.19-4.98s-.3-.6-.3-1.5c0-1.4.82-2.45 1.83-2.45.86 0 1.28.65 1.28 1.43 0 .87-.56 2.17-.84 3.38-.24 1.01.5 1.83 1.5 1.83 1.8 0 3.19-1.9 3.19-4.65 0-2.43-1.75-4.13-4.24-4.13-2.89 0-4.59 2.17-4.59 4.4 0 .88.34 1.81.76 2.32.08.1.1.19.07.29l-.28 1.15c-.05.18-.15.22-.34.13-1.26-.59-2.05-2.43-2.05-3.92 0-3.19 2.32-6.12 6.68-6.12 3.51 0 6.24 2.5 6.24 5.84 0 3.49-2.2 6.29-5.25 6.29-1.03 0-1.99-.53-2.32-1.17l-.63 2.4c-.23.88-.85 1.99-1.26 2.66A10 10 0 1 0 12 2z"/></svg></a>
+        <a href="https://www.houzz.com/professionals/building-supplies/modern-house-numbers-pfvwus-pf~1988483036" target="_blank" rel="noopener" aria-label="Houzz"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2h4.4v5.3L20 10.6V22h-6.9v-5.2h-2.2V22H4V2z"/></svg></a>
+        <a href="https://www.youtube.com/@modernhousenumbers" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2s-.2-1.4-.8-2c-.75-.8-1.6-.8-2-.85C16 4.2 12 4.2 12 4.2h-.01s-4 0-6.8.2c-.4.05-1.24.05-2 .85-.6.6-.79 2-.79 2S2.2 8.8 2.2 10.5v1.6c0 1.65.2 3.3.2 3.3s.19 1.4.79 2c.76.8 1.76.78 2.21.86 1.6.15 6.6.2 6.6.2s4 0 6.8-.21c.4-.05 1.25-.05 2-.85.6-.6.8-2 .8-2s.2-1.65.2-3.3v-1.6c0-1.65-.2-3.3-.2-3.3zM10 14.6V8.9l5.2 2.86L10 14.6z"/></svg></a>
+        </div>
+        <h3>Sign me up</h3>
+        <p>Get exclusive access to new products and deals. Unsubscribe at any time.</p>
+        <form method="get" action="https://www.modernhousenumbers.com/pages/trade-program-signup">
+          <label class="skip" for="foot-email">Email</label>
+          <input id="foot-email" name="email" type="email" placeholder="email" autocomplete="email" required>
+          <button type="submit">Sign up</button>
+        </form>
+      </div>
+
+    </div>
+
+    <div class="foot-legal">
+      <span>&copy; 2025 Modern House Numbers</span>
+      <span>Proudly Made in USA</span>
+      <a href="https://www.modernhousenumbers.com/policies/refund-policy">Policies</a>
+      <a href="https://www.modernhousenumbers.com/policies/privacy-policy">Privacy</a>
+      <a href="https://www.modernhousenumbers.com/pages/accessibility">Accessibility</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

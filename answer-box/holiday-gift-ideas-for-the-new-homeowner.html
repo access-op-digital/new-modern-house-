@@ -1,0 +1,1070 @@
+<!DOCTYPE html>
+<!--
+  REVIEW DRAFT on a copy of the Modern House Numbers blog post
+  Static replica of https://www.modernhousenumbers.com/blogs/news/holiday-gift-ideas-for-the-new-homeowner
+  Article copy, author box and related posts: live post, copied 2027-01-01, unchanged. Added: the answer box under the H1.
+  Change the text in mhn-font-picker/build/answer_boxes.py and run build_answer_boxes.py.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Holiday Gift Ideas for the New Homeowner</title>
+<meta name="description" content="Discover holiday gifts for new homeowners, from personalized house numbers and address signs to cozy decor, smart tech and practical essentials. Explore ideas.">
+<link rel="canonical" href="https://www.modernhousenumbers.com/blogs/news/holiday-gift-ideas-for-the-new-homeowner">
+<meta name="robots" content="noindex,nofollow">
+<!-- Preview deployment: noindex so this copy never competes with the live post it replicates. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Muli:400,600,700%7CBarlow:200,300,400,500,600,700%7CLibre+Baskerville">
+<style>
+:root{
+  --ink:#393838;--orange:#f36a10;--orange-dk:#d65c0c;--line-soft:#e9e9eb;--maxw:1180px;
+  --head:Barlow,Helvetica,Arial,sans-serif;--body:Muli,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--body);font-size:16px;line-height:1.5;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+a{color:var(--ink);text-decoration:none}
+img{max-width:100%;display:block}
+.container{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+
+/* ---- header ---- */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.96);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line-soft)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:74px}
+.nav .logo img{height:38px;width:auto}
+.nav-links{display:flex;gap:1.6rem;align-items:center}
+.nav-links a{font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--ink)}
+.nav-links a:hover{color:var(--orange)}
+.nav-links a[aria-current]{color:var(--orange)}
+@media(max-width:900px){.nav-links{display:none}}
+
+
+/* ---- footer: dark, three link columns + signup, as on the live site ---- */
+.site-footer{background:#2b2b2b;color:#d9d7d4;padding:44px 0 28px;font-size:.8rem}
+.foot-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+@media(min-width:900px){.foot-grid{grid-template-columns:repeat(3,1fr) 1.4fr;gap:36px}}
+@media(max-width:620px){.foot-grid{grid-template-columns:repeat(2,1fr)}}
+.foot-col h3{font-family:var(--body);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;
+  font-weight:700;color:#fff;margin:0 0 .8rem}
+.foot-col ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.4rem}
+.foot-col a{color:#d9d7d4;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.foot-col a:hover{color:var(--orange)}
+.foot-signup p{font-size:.74rem;color:#b5b2ae;margin:0 0 .7rem}
+.foot-signup input{width:100%;padding:.5rem .6rem;border:1px solid #4a4a4a;background:#232323;
+  color:#fff;font-family:var(--body);font-size:.8rem;border-radius:0}
+.foot-signup button{margin-top:.6rem;width:100%;padding:.55rem 1rem;border:0;background:var(--orange);
+  color:#fff;font-family:var(--body);font-size:.72rem;font-weight:700;letter-spacing:.14em;
+  text-transform:uppercase;cursor:pointer}
+.foot-signup button:hover{background:var(--orange-dk)}
+.foot-social{display:flex;gap:.9rem;margin-bottom:1rem}
+.foot-social a{color:#d9d7d4}.foot-social svg{width:17px;height:17px;fill:currentColor}
+.foot-social a:hover{color:var(--orange)}
+.foot-legal{display:flex;flex-wrap:wrap;gap:1.2rem;margin-top:32px;padding-top:18px;
+  border-top:1px solid #3d3d3d;font-size:.72rem;color:#b5b2ae}
+.foot-legal a{color:#b5b2ae}.foot-legal a:hover{color:var(--orange)}
+
+
+/* ---- blog post, measured from the live post at 1280 and 375 px ---- */
+.post{font-family:var(--body);font-size:16px;line-height:1.5;color:var(--ink)}
+.post h1,.post h2,.post h3,.post p,.post ul,.post ol{margin:0;padding:0}
+.post img{display:block;max-width:100%;height:auto}
+.post-wrap{max-width:768px;margin:0 auto;padding:12px 8px 24px}
+@media(min-width:768px){.post-wrap{padding-left:48px;padding-right:48px}}
+.post-meta{color:rgba(183,182,182,.75);text-align:left}
+.post-return{color:var(--orange);margin-bottom:24px}
+.post-return a{color:var(--orange)}
+.post-date{font-size:12px;line-height:18px}
+.post-rule{width:96px;height:9px;border-bottom:1px solid rgba(183,182,182,.75)}
+.post-h1{margin:16px 0;font-family:"Libre Baskerville","Palatino Linotype",Palatino,Baskerville,Georgia,serif;
+  font-size:28.8px;font-weight:300;line-height:1.2;text-align:left;color:var(--ink)}
+@media(min-width:768px){.post-h1{font-size:35.2px}}
+.post .shopifycontent{margin-bottom:48px;font-size:18px;line-height:27px;text-align:left}
+.post .shopifycontent p{margin:0 0 16px;line-height:1.5}
+.post .shopifycontent h2{margin:24px 0 12px;font-family:var(--body);font-size:24px;font-weight:500;line-height:24px}
+.post .shopifycontent h3{margin:24px 0 48px;font-family:var(--head);font-size:24px;font-weight:700;line-height:36px;text-transform:uppercase}
+.post .shopifycontent ul{list-style:disc;margin:0 0 2em 20px}
+.post .shopifycontent ol{list-style:none}
+.post .shopifycontent img{margin-bottom:1em}
+.post .shopifycontent a,.post p a{font-weight:600;text-decoration:underline;color:var(--ink)}
+.post .shopifycontent a:hover,.post p a:hover{color:var(--orange)}
+.post-back{display:inline-block;margin-top:16px;padding:4px 16px;background:#f0f0f0;color:#000;
+  font-size:12px;line-height:18px;letter-spacing:.3px}
+.post-back:hover{background:var(--ink);color:#fff}
+
+/* ---- the theme utilities the author box and related posts use ---- */
+.post .flex{display:flex}.post .flex-wrap{flex-wrap:wrap}.post .justify-center{justify-content:center}
+.post .w-full{width:100%}.post .mx-auto{margin-left:auto;margin-right:auto}
+.post .text-left{text-align:left}.post .text-center{text-align:center}
+.post .p-6{padding:1.5rem}.post .pl-6{padding-left:1.5rem}.post .py-4{padding-top:1rem;padding-bottom:1rem}
+.post .py-1{padding-top:.25rem;padding-bottom:.25rem}.post .px-4{padding-left:1rem;padding-right:1rem}.post .pb-4{padding-bottom:1rem}
+.post .my-1{margin-top:.25rem;margin-bottom:.25rem}.post .my-4{margin-top:1rem;margin-bottom:1rem}
+.post .mt-4{margin-top:1rem}.post .mb-4{margin-bottom:1rem}.post .mt-6{margin-top:1.5rem}.post .mb-2{margin-bottom:.5rem}
+.post .mb-12{margin-bottom:3rem}.post .mb-24{margin-bottom:6rem}
+.post .text-xs{font-size:.75rem}.post .text-sm{font-size:.875rem}.post .text-base{font-size:1rem}.post .text-xl{font-size:1.25rem}
+.post .leading-7{line-height:1.75rem}.post .leading-tight{line-height:1.25}
+.post .font-light{font-weight:300}.post .font-semibold{font-weight:600}
+.post .uppercase{text-transform:uppercase}.post .normal-case{text-transform:none}.post .tracking-wide{letter-spacing:.025em}
+.post .inline-block{display:inline-block}.post .rounded-full{border-radius:9999px}.post .object-contain{object-fit:contain}
+.post .text-barlow{font-family:Barlow,Helvetica,Arial,sans-serif}
+.post .text-blogserif{font-family:"Libre Baskerville","Palatino Linotype",Palatino,Baskerville,Georgia,serif}
+.post .text-grayMediumLight{color:rgba(183,182,182,.75)}.post .text-black{color:#000}
+.post .bg-grayLight{background:#f0f0f0}
+.post .hover\:text-white:hover{color:#fff}.post .hover\:bg-gray:hover{background:var(--ink)}
+.post h3.text-blogserif a{color:var(--ink)}
+@media(min-width:640px){.post .sm\:w-1\/2{width:50%}}
+@media(min-width:768px){
+  .post .md\:flex{display:flex}.post .md\:p-0{padding:0}.post .md\:px-2{padding-left:.5rem;padding-right:.5rem}
+  .post .md\:pb-8{padding-bottom:2rem}.post .md\:w-1\/4{width:25%}.post .md\:w-3\/4{width:75%}.post .md\:w-1\/3{width:33.333333%}
+  .post .md\:text-left{text-align:left}
+}
+
+
+/* ---- phones ---- */
+.nav-mobile{display:none;position:relative}
+@media(max-width:900px){
+  .nav-mobile{display:block;flex:0 0 auto}
+  .nav-mobile summary{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 2px 0 8px;list-style:none;cursor:pointer;
+    font-size:.82rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+  .nav-mobile summary::-webkit-details-marker{display:none}
+  .nav-burger{position:relative;display:block;width:18px;height:2px;background:var(--ink)}
+  .nav-burger::before,.nav-burger::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink)}
+  .nav-burger::before{top:-6px}.nav-burger::after{top:6px}
+  .nav-mobile nav{position:absolute;right:0;top:calc(100% + 16px);z-index:70;min-width:210px;padding:6px 0;background:#fff;
+    border:1px solid var(--line-soft);box-shadow:0 10px 28px rgba(57,56,56,.14)}
+  .nav-mobile nav a{display:block;padding:13px 20px;font-size:.85rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+  .nav-mobile nav a:hover{color:var(--orange)}
+  /* The wide logo (1156 x 112) keeps its proportions and shrinks to fit beside the menu. */
+  .nav .logo{flex:1 1 auto;min-width:0;display:flex;align-items:center;min-height:44px}
+  .nav .logo img{width:auto;height:auto;max-width:100%;max-height:38px}
+}
+/* Bigger tap areas, same look. */
+.post-return a{display:inline-block;padding:12px 0;margin:-12px 0}
+.post a.bg-grayLight,.post .post-back{position:relative}
+.post a.bg-grayLight::after,.post .post-back::after{content:"";position:absolute;left:0;right:0;top:-9px;bottom:-9px}
+/* The live theme draws the author photo in a 3:2 box (312 x 208 on a phone, 168 x 112 on desktop). */
+.post .md\:flex.mb-24 img{width:100%;aspect-ratio:3/2;object-fit:contain}
+@media(max-width:620px){
+  .foot-col h3{font-size:.8rem}
+  .foot-col ul{gap:0}
+  .foot-col a{display:inline-block;padding:12px 0;font-size:.8rem}
+  /* Full-size social tap targets need the whole row, so the signup block spans both columns. */
+  .foot-signup{grid-column:1/-1}
+  .foot-signup p{font-size:.85rem}
+  .foot-signup input{min-height:44px;font-size:16px}
+  .foot-signup button{min-height:44px;font-size:.8rem}
+  .foot-social{gap:2px;margin-left:-13px}
+  .foot-social a{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px}
+  .foot-legal{gap:0 18px;font-size:.8rem}
+  .foot-legal a{display:inline-block;padding:12px 0}
+}
+
+
+/* ---- article + sticky font picker: the picker stays beside the article and stops where the article ends ---- */
+.post-wrap.has-side{max-width:1156px}
+.post-cols{display:grid;grid-template-columns:minmax(0,1fr)}
+.post-cols .mhnfp{margin:0 0 28px}
+.post-cols .shopifycontent{margin-bottom:0}
+.post .post-h1{margin:16px 0}
+.post-tail{max-width:672px;margin-top:48px}
+.post .shopifycontent h2 img{margin-top:12px}
+@media(min-width:1000px){
+  .post-cols{grid-template-columns:minmax(0,672px) 356px;column-gap:32px}
+  .post-cols .post-head{grid-column:1;grid-row:1}
+  .post-cols .shopifycontent{grid-column:1;grid-row:2}
+  .post-cols .mhnfp{grid-column:2;grid-row:1 / span 2;margin:0}
+}
+@media(min-width:1000px) and (max-width:1099px){.post-cols{column-gap:28px;grid-template-columns:minmax(0,1fr) 330px}.post-wrap.has-side{padding-left:24px;padding-right:24px}}
+.post-cols.is-top{display:block}
+.post-cols.is-top .mhnfp{margin:0 0 28px}
+
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;z-index:200;background:#fff;padding:.7rem 1rem;border:2px solid var(--orange)}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="https://www.modernhousenumbers.com" aria-label="Modern House Numbers home">
+      <img src="https://www.modernhousenumbers.com/cdn/shop/t/16/assets/logo_wide.png"
+           alt="Modern House Numbers" width="180" height="38">
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="https://www.modernhousenumbers.com/collections/all">Shop</a>
+      <a href="https://www.modernhousenumbers.com/pages/gallery">Gallery</a>
+      <a href="https://www.modernhousenumbers.com/pages/resources">Resources</a>
+      <a href="/trade">Trade</a>
+      <a href="https://www.modernhousenumbers.com/pages/our-story">About</a>
+    </nav>
+    <details class="nav-mobile">
+      <summary><span class="nav-burger" aria-hidden="true"></span>Menu</summary>
+      <nav aria-label="Mobile"><a href="https://www.modernhousenumbers.com/collections/all">Shop</a><a href="https://www.modernhousenumbers.com/pages/gallery">Gallery</a><a href="https://www.modernhousenumbers.com/pages/resources">Resources</a><a href="/trade">Trade</a><a href="https://www.modernhousenumbers.com/pages/our-story">About</a></nav>
+    </details>
+  </div>
+</header>
+
+<main id="main" class="post">
+<div class="post-wrap">
+  <article itemscope itemtype="https://schema.org/BlogPosting">
+    <div class="post-cols is-top">
+    <div class="post-head">
+      <div class="post-meta">
+        <div class="post-return">&laquo; <a href="https://www.modernhousenumbers.com/blogs/news">Return to Blog</a></div>
+        <div class="post-date">11.25.23</div>
+        <div class="post-rule"></div>
+      </div>
+      <h1 class="post-h1" itemprop="name">Holiday Gift Ideas for the New Homeowner</h1>
+    </div>
+    <div class="shopifycontent blog" itemprop="articleBody">
+<div style="background: #7C832D; color: #ffffff; text-align: center; padding: 44px 9%; margin: 0 0 2em;">
+<p style="margin: 0; line-height: 1.8; color: #ffffff;">The best gifts for new homeowners balance day-one practicality (safety gear, kitchen staples) with something personal for the house (smart home hubs, cozy hosting pieces).</p>
+<ul style="margin: 1em auto 0; padding-left: 1.4em; max-width: 560px; text-align: left; line-height: 1.8; list-style: disc;">
+<li>Everyday help: tools, storage, and cleaning kits</li>
+<li>Cozy touches: blankets, candles, and soft lighting</li>
+<li>Custom gift: an address plaque or new house numbers</li>
+<li>Gift set: group small items around one theme</li>
+<li>Before buying: check the home style and colors</li>
+</ul>
+</div>
+<!--div class="text-grayMediumLight mb-2">by brandy mclain</div-->
+
+                
+                <div style="text-align: left;"><img src="https://cdn.shopify.com/s/files/1/0326/2541/files/holiday-gift-ideas-for-new-homeowners.jpg?v=1795195886" alt="Modern white house numbers and metal address signage displayed with succulents and colorful wrapping paper as holiday gifts for new homeowners." style="margin-bottom: 16px; float: none;"></div>
+<p><span style="font-weight: 400;">The best holiday gift ideas for a new homeowner are ones that solve real move-in gaps while adding lasting style, such as custom address signage, cozy textiles, and functional entryway upgrades, rather than disposable seasonal decor. New homeowners face a unique gifting window: nearly every room, tool, and exterior detail still needs attention, and the right present can bridge that gap while making the house feel like home.</span></p>
+<p><span style="font-weight: 400;">This guide covers how to read a new homeowner's taste and budget, which housewarming and personalized gifts feel meaningful, how curb appeal and address signage upgrade a home's first impression, and how organizational, tech, and cozy décor gifts round out the season, plus how relationship, presentation, and delivery shape the final choice.</span></p>
+<p><span style="font-weight: 400;">Understanding a new homeowner's needs starts with recognizing their transition period: empty toolboxes, blank walls, and evolving style. Reading cues from their home's architecture and setting a realistic budget tier makes every gift choice that follows far easier.</span></p>
+<p><span style="font-weight: 400;">Housewarming and personalized gifts work best when they blend practicality with meaning. Everyday essentials, cozy comfort items, and themed gift bundles cover the housewarming side, while custom monograms, engraved items, and address-specific keepsakes turn a generic present into something that could only belong to this homeowner and this house.</span></p>
+<p><span style="font-weight: 400;">Curb appeal and address signage form a natural centerpiece for gifting, since exterior upgrades get seen daily and hold value long after the season ends. Matching house numbers, plaques, or entryway lighting to a home's architecture, whether mid-century modern, craftsman, or contemporary, turns a simple sign into a standout gift with real curb-appeal impact.</span></p>
+<p><span style="font-weight: 400;">Organization, smart tech, and cozy décor round out the practical side of gifting. Entryway storage, labeled systems, security-focused smart devices, and warm textiles in neutral tones all solve real move-in friction without feeling like an assignment disguised as a present.</span></p>
+<p><span style="font-weight: 400;">Relationship, presentation, and professional gifting close out the picture. Price ranges and personalization shift depending on whether the recipient is family, a friend, or a client, and thoughtful packaging, sincere notes, and smart delivery choices ensure even a modest gift lands with intention. Real estate agents, designers, and builders can lean on the same principles to reinforce their brand through client gifts that feel premium rather than promotional.</span></p>
+<h2><strong>How Can You Understand What New Homeowners Really Want in Holiday Gifts?</strong></h2>
+<p><span style="font-weight: 400;">Understanding what new homeowners want starts with recognizing their unique transition period, unfurnished spaces, and evolving style. This section covers why their needs differ, how to read their taste, and which budgets fit best.</span></p>
+<h3><strong>Why do new homeowners have different needs than long-time homeowners?</strong></h3>
+<p><span style="font-weight: 400;">New homeowners have different needs than long-time homeowners because nearly every room, tool, and outdoor detail still requires attention. Established households already own basic tools, seasonal decor, and finished landscaping, while first-year owners often start from an empty toolbox and blank walls. This makes foundational gifts more valuable than purely decorative ones. Common early-stage gaps include:</span></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Basic tools and hardware for quick repairs</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Address numbers, mailbox upgrades, or entryway lighting</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Kitchen essentials not yet replaced from a rental</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Seasonal items such as snow shovels or storage bins</span></li>
+</ul>
+<p><span style="font-weight: 400;">Because these gaps are nearly universal, gift-givers can choose functional gifts confidently, even without knowing the recipient's personal style.</span></p>
+<h3><strong>How can you find out a new homeowner's style before choosing a gift?</strong></h3>
+<p><span style="font-weight: 400;">You can find out a new homeowner's style before choosing a gift by observing cues they've already shared and asking a few low-pressure questions. There are several reliable ways to gauge taste without spoiling a surprise, such as checking social media for home tours, noting the architecture of the house itself, and asking mutual friends about their design preferences. A mid-century modern build, for example, usually signals a preference for clean lines over ornate accents. In our experience, a home's exterior architecture is often the most reliable style guide, since exterior choices rarely contradict interior taste. Registries or a direct conversation about the move can further confirm color and material preferences.</span></p>
+<h3><strong>Which gift budgets make the most sense for new homeowners?</strong></h3>
+<p><span style="font-weight: 400;">The gift budgets that make the most sense for new homeowners depend on the giver's relationship, ranging from small tokens under $25 for casual acquaintances to more substantial gifts of $75 to $150 for close family or clients. There are three practical budget tiers, such as a light gesture for coworkers, a mid-range gift for friends, and a generous gift for immediate family or top clients. Staying within a defined tier prevents overspending while still matching the significance of a first home. Pooling funds with other guests is also a common way to afford a higher-impact gift, such as a full house numbers set or an outdoor lighting upgrade, without exceeding an individual budget. With style and budget clarified, specific gift categories become much easier to choose.</span></p>
+<h2><strong>What Thoughtful Housewarming Gifts Work Well as Holiday Presents?</strong></h2>
+<div style="text-align: left;"><img src="https://cdn.shopify.com/s/files/1/0326/2541/files/thoughtful-housewarming-gifts-for-new-homeowners.jpg?v=1795195885" alt="Modern home entrance with wooden double doors, holiday wreaths, evergreen garlands, and vertical house numbers beside the doorway." style="margin-bottom: 16px; float: none;"></div>
+<p><span style="font-weight: 400;">Thoughtful housewarming gifts work well as holiday presents when they blend practicality with warmth. The strongest options fall into three groups: everyday essentials, cozy comfort items, and curated gift bundles that make small tokens feel substantial.</span></p>
+<h3><strong>Which practical everyday items make the most appreciated gifts?</strong></h3>
+<p><span style="font-weight: 400;">The practical everyday items that make the most appreciated gifts are those covering gaps left by moving costs, such as high-quality kitchen tools, basic tool kits, and cleaning essentials. New homeowners often skip small purchases while covering closing costs and moving expenses, making functional gifts land as thoughtful rather than boring.</span></p>
+<p><span style="font-weight: 400;">Popular practical gift categories include:</span></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Kitchen essentials such as a quality knife set, cutting boards, or a stand mixer</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Basic tool kits with a hammer, screwdriver set, and stud finder</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Cleaning supplies bundled with a caddy or organizer</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Smoke and carbon monoxide detectors, which many new homeowners overlook</span></li>
+</ul>
+<p><span style="font-weight: 400;">Practical gifts succeed because they solve a real need immediately, rather than sitting unused in a closet.</span></p>
+<h3><strong>What cozy comfort gifts help a new house feel like home?</strong></h3>
+<p><span style="font-weight: 400;">Cozy comfort gifts that help a new house feel like home are soft textiles and sensory touches that add warmth to unfamiliar rooms, such as a chunky knit throw, a set of scented candles, and plush bath towels. These items require no assembly or configuration, so they deliver comfort the moment they're unwrapped.</span></p>
+<p><span style="font-weight: 400;">Strong comfort gift options include:</span></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">A weighted or knit throw blanket for the living room</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Scented candles in warm, neutral fragrances</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Matching bath towels or a robe for the primary bathroom</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">A cozy doormat paired with an indoor bath mat</span></li>
+</ul>
+<p><span style="font-weight: 400;">These gifts work well because new homeowners are still assembling their comfort layer, and small textile upgrades make a house feel finished faster than furniture does.</span></p>
+<h3><strong>How can you bundle small items into a memorable gift set?</strong></h3>
+<p><span style="font-weight: 400;">You can bundle small items into a memorable gift set by grouping them around a theme, such as a "first night in" basket, a kitchen starter crate, or an outdoor entertaining set. Presentation elevates ordinary items into something that feels curated and intentional.</span></p>
+<p><span style="font-weight: 400;">Effective bundling strategies include:</span></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Choosing one theme, like coffee morning, cozy movie night, or backyard barbecue</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Using a reusable crate, basket, or tray as the container</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Adding one splurge item, such as a nice mug or a small plant, to anchor the set</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Including a handwritten note explaining the theme</span></li>
+</ul>
+<p><span style="font-weight: 400;">A well-themed bundle often feels more generous than a single expensive item, because it signals extra thought and effort. Personalized address signage can round out a themed welcome-home set.</span></p>
+<h2><strong>How Can You Choose Personalized and Custom Holiday Gifts for New Homeowners?</strong></h2>
+<p><span style="font-weight: 400;">Personalized and custom holiday gifts work best when they reflect the recipient's actual home rather than generic taste. The sections below cover meaningful personalization types, how far to take customization, and what details you need before ordering.</span></p>
+<h3><strong>What types of personalized home gifts feel meaningful rather than generic?</strong></h3>
+<p><span style="font-weight: 400;">Meaningful personalized home gifts are items tied directly to the new homeowner's specific address, initials, or living space, such as monogrammed linens, custom wall art featuring their street name, or engraved kitchen items. Generic gifts, by contrast, could belong to anyone; personalized ones could only belong to this homeowner.</span></p>
+<p><span style="font-weight: 400;">The personalized home decor market reflects this shift toward individualized gifting. Valued at USD 165.4 billion in 2025, the market is projected to reach USD 177.3 billion by the end of 2026 and grow to USD 355.4 billion by 2036, a 7.2% compound annual growth rate, according to Future Market Insights. Within that market, wall decor holds the largest share at 45%, while residential use accounts for 70% of demand, confirming that homeowners overwhelmingly want personalization inside their living spaces rather than for commercial settings.</span></p>
+<p><span style="font-weight: 400;">This growth trend signals that recipients increasingly expect gifts to feel custom-made rather than store-bought, making personalization less of a luxury add-on and more of a baseline expectation.</span></p>
+<h3><strong>How far should you go with name, monogram, or address customization?</strong></h3>
+<p><span style="font-weight: 400;">Name, monogram, or address customization should go as far as matching the specific detail to the gift's purpose, using full names for keepsakes, initials for everyday items, and full addresses for exterior or entryway pieces. Overdoing customization on small or disposable items can feel excessive, while underdoing it on statement pieces can feel impersonal.</span></p>
+<p><span style="font-weight: 400;">Home values support investing in address-specific gifts: national median single-family existing-home prices grew 1.2% year over year to $414,900 in the fourth quarter of 2025, with prices rising across 73% of metro markets, according to the National Association of REALTORS®. As home values climb, homeowners have more incentive to protect and personalize that investment through lasting, address-specific details.</span></p>
+<p><span style="font-weight: 400;">In professional contexts, this same principle pays off. Structured, personalized gifting programs produce 23% higher customer retention and 18% faster revenue growth. Well-targeted customization simply performs better than generic gifting, whether the relationship is personal or professional.</span></p>
+<h3><strong>What information do you need from the homeowner to personalize a gift?</strong></h3>
+<p><span style="font-weight: 400;">The information you need to personalize a gift includes the homeowner's full name or preferred monogram, exact street address, house number font or color preferences, and any relevant move-in date or milestone. Gathering these details upfront prevents costly reorders and ensures the gift arrives ready to use.</span></p>
+<p><span style="font-weight: 400;">For address-based gifts specifically, confirm the numeral format, mounting surface, and desired finish before ordering, since these details determine both accuracy and installation ease. This upfront research pays off, underscoring how much value accurate, well-targeted gifts generate relative to their cost.</span></p>
+<p><span style="font-weight: 400;">In practice, a quick, casual conversation about their new address or a peek at their moving paperwork is usually enough to gather everything needed for a flawless personalized gift.</span></p>
+<h2><strong>What Stylish Curb Appeal Gifts Are Perfect for the New Homeowner?</strong></h2>
+<div style="text-align: left;"><img src="https://cdn.shopify.com/s/files/1/0326/2541/files/stylish-curb-appeal-gifts-for-new-homeowners.jpg?v=1795195885" alt="Contemporary two-story white house with black-framed windows, warm exterior lighting, and modern vertical house numbers near the front entrance." style="margin-bottom: 16px; float: none;"></div>
+<p><span style="font-weight: 400;">Stylish curb appeal gifts include upgraded house numbers, coordinated address signage, and entryway lighting that elevate a new home's first impression. This section covers why curb appeal makes a smart holiday gift, which exterior details matter most, and how to match gifts to a home's architecture.</span></p>
+<h3><strong>Why are curb appeal upgrades such a smart holiday gift?</strong></h3>
+<p><span style="font-weight: 400;">Curb appeal upgrades are a smart holiday gift because they combine everyday style with lasting value, fitting neatly into typical gift budgets. According to Gallup, Americans expect to spend an average of $1,007 on holiday gifts this year, nearly matching 2024 estimates. Exterior upgrades such as new house numbers, address plaques, and entryway lighting sit comfortably within that budget while offering a gift the homeowner sees daily, not just during the season. Unlike consumable presents, curb appeal gifts keep delivering value long after the holidays, reinforcing pride in a new home. This durability makes exterior gifts among the most practical choices for family, friends, or clients.</span></p>
+<h3><strong>Which exterior details make the biggest first impression for new homeowners?</strong></h3>
+<p><span style="font-weight: 400;">The exterior details that make the biggest first impression for new homeowners are the front door, house numbers, walkway lighting, and landscaping edges, since these are the first elements a visitor's eye sees. Each detail signals care and personal style before a guest ever steps inside.</span></p>
+<p><span style="font-weight: 400;">Key first-impression details include:</span></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Clearly visible, well-styled house numbers that anchor the home's address</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">A freshly painted or upgraded front door</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Pathway or porch lighting that guides visitors safely after dark</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Trimmed landscaping that frames the entrance without hiding it</span></li>
+</ul>
+<p><span style="font-weight: 400;">Because new homeowners rarely tackle every exterior detail right away, a gift upgrading even one focal point, especially house numbers or lighting, delivers noticeable impact without major renovation.</span></p>
+<h3><strong>How can you coordinate curb appeal gifts with the home’s architecture?</strong></h3>
+<p><span style="font-weight: 400;">Curb appeal gifts can be coordinated with a home's architecture by matching materials, finishes, and font style to its design, whether mid-century modern, craftsman, or contemporary. A sleek aluminum number in a clean sans-serif font suits a modern build, while a dark bronze plaque with classic lettering suits a traditional facade. This alignment matters because strong curb appeal can raise a home's perceived value by as much as 7%, according to The Journal of Real Estate Finance and Economics. Echoing a home's architectural language, rather than choosing a generic design, makes the gift feel intentional rather than mismatched. Matched to a home's style, well-chosen address signage becomes a standout modern gift.</span></p>
+<h2><strong>How Do Modern House Numbers and Address Signs Make Great Holiday Gifts?</strong></h2>
+<p><span style="font-weight: 400;">Modern house numbers and address signs make great holiday gifts because they blend personalization, curb appeal, and everyday function into one lasting keepsake. This section covers why address numbers work so well as gifts, how to choose size, finish, and font, and how to gather address details without spoiling the surprise.</span></p>
+<h3><strong>Why are modern address numbers such a useful and stylish gift?</strong></h3>
+<p><span style="font-weight: 400;">Modern address numbers are such a useful and stylish gift because they merge daily function with real design impact. Unlike typical stocking stuffers, house numbers are seen every day, so they rarely sit forgotten in a drawer. Modern House Numbers crafts each set from solid, recycled 3/8-inch aluminum, built to last for years rather than fade after one season. Because every order is made-to-order, givers can match a font and finish to the recipient's home style, from mid-century modern to contemporary. For uncertain tastes, a Modern House Numbers gift card lets the new homeowner choose their own design. This flexibility makes the gift feel personal while doubling as an instant curb-appeal upgrade the moment it goes up.</span></p>
+<h3><strong>What should you consider when choosing size, finish, and font for house numbers?</strong></h3>
+<div style="text-align: left;"><img src="https://cdn.shopify.com/s/files/1/0326/2541/files/choosing-house-number-size-finish-and-font.png?v=1795195886" alt="Modern gray barn-style home with metallic No. 355 address numbers above black garage doors, demonstrating house number placement and finish." style="margin-bottom: 16px; float: none;"></div>
+<p><span style="font-weight: 400;">When choosing size, finish, and font for house numbers, you should consider visibility, architectural style, and the home's existing exterior finishes. There are three main factors to weigh:</span></p>
+<ul>
+<li style="font-weight: 400;">
+<strong>Size</strong><span style="font-weight: 400;">: Numbers need to be large enough to read clearly from the street or driveway, especially for homes with long approaches.</span>
+</li>
+<li style="font-weight: 400;">
+<strong>Finish</strong><span style="font-weight: 400;">: Modern House Numbers offers finishes such as brushed aluminum and powder-coated colors, which should complement existing fixtures like door hardware or exterior lighting.</span>
+</li>
+<li style="font-weight: 400;">
+<strong>Font</strong><span style="font-weight: 400;">: Modern House Numbers provides multiple font styles, including Palm Springs, SoCal, Austin, SoHo, Backbay, South Beach, and Santa Barbara, each suited to a different architectural look.</span>
+</li>
+</ul>
+<p><span style="font-weight: 400;">Matching these three elements to the recipient's actual home, rather than personal taste alone, results in a gift that looks intentional rather than mismatched. Experienced gift-givers know that skipping this step is the most common reason a beautiful sign ends up looking out of place.</span></p>
+<h3><strong>How can you discreetly gather the correct address and mounting surface details?</strong></h3>
+<p><span style="font-weight: 400;">You can discreetly gather the correct address and mounting surface details by asking a close friend, family member, or the recipient's real estate agent to confirm the exact address and snap a quick photo of the entryway. That photo reveals whether the numbers will mount to brick, stucco, wood, or siding, which determines the hardware needed. Checking a listing photo or casually asking about the home's exterior material also works without tipping off the recipient. Modern House Numbers includes a personalized drilling template with every order, so confirming the surface type matters more than taking exact measurements. With the address and surface confirmed, selecting the right size and finish becomes simple.</span></p>
+<h2><strong>Which Holiday Gifts Help New Homeowners Stay Organized and Clutter-Free?</strong></h2>
+<p><span style="font-weight: 400;">Organizational gifts help new homeowners tame move-in clutter and build lasting habits from day one. The best options address entryway chaos, closet and pantry storage, and clear labeling, all without feeling like a chore assignment disguised as a present.</span></p>
+<h3><strong>What entryway and mudroom gifts help reduce daily chaos?</strong></h3>
+<p><span style="font-weight: 400;">Entryway and mudroom gifts are items that catch keys, shoes, coats, and mail before they scatter through the house. A new homeowner often lacks built-in storage near the front door, so freestanding solutions fill that gap immediately.</span></p>
+<p><span style="font-weight: 400;">Useful options include the following:</span></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">A wall-mounted key and mail organizer with hooks and slots for outgoing letters.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">A boot tray or shoe rack that protects flooring from snow, mud, and rain.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">A slim entry bench with under-seat storage for bags and seasonal gear.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">A coat rack with adjustable hooks for jackets, umbrellas, and dog leashes.</span></li>
+</ul>
+<p><span style="font-weight: 400;">These pieces solve a real daily friction point. Homeowners notice entryway clutter faster than almost any other mess, which makes this category one of the highest-impact gift choices available.</span></p>
+<h3><strong>Which storage and labeling ideas work well as gifts?</strong></h3>
+<p><span style="font-weight: 400;">Storage and labeling gifts are tools that organize kitchen, closet, and pantry contents into clear, visible systems. A labeled home reduces daily searching and helps new owners settle into unfamiliar cabinets and shelves.</span></p>
+<p><span style="font-weight: 400;">Strong choices include:</span></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Stackable clear bins for pantry staples like flour, cereal, and snacks.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">A label maker or pre-printed label set for jars, drawers, and bins.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Drawer dividers for utensils, junk drawers, or bathroom vanities.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Closet organizers such as hanging shelves or shoe cubbies.</span></li>
+</ul>
+<p><span style="font-weight: 400;">Clear containers paired with consistent labels create a visual system the whole household can follow instantly. In our experience, gifting a labeled starter set (rather than empty bins alone) removes the setup burden and gets used far more often.</span></p>
+<h3><strong>How can you give organizational gifts without seeming too practical or critical?</strong></h3>
+<p><span style="font-weight: 400;">Organizational gifts can feel personal rather than critical when they are framed as design upgrades, not corrections. Presentation and product quality determine whether the gift reads as thoughtful or judgmental.</span></p>
+<p><span style="font-weight: 400;">Consider these approaches:</span></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Choose stylish materials, such as woven baskets, brass hooks, or matte-finish bins, so the item doubles as décor.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Pair a practical item with something purely enjoyable, like scented candles or a cozy throw.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Frame the gift verbally around ease, saying "this makes mornings faster" rather than "your entryway is a mess."</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Skip items tied to specific flaws you have noticed in their current setup.</span></li>
+</ul>
+<p><span style="font-weight: 400;">A well-designed organizational piece, much like a modern address plaque near the front door, signals care and taste rather than criticism. Choosing durable, attractive materials keeps the gift feeling elevated instead of corrective, setting the stage for equally polished tech and smart home gifts.</span></p>
+<h2><strong>What Tech and Smart Home Gifts Suit New Homeowners Best?</strong></h2>
+<p><span style="font-weight: 400;">The best tech and smart home gifts for new homeowners solve a problem the household actually has, such as security, lighting, or climate control, and work with equipment already installed. The sections below cover move-in essentials, compatibility, and whether subscription-based gifts make sense.</span></p>
+<h3><strong>Which smart home devices are most helpful right after move-in?</strong></h3>
+<p><span style="font-weight: 400;">The most helpful smart home devices right after move-in are security-focused gifts, since a new address means unfamiliar surroundings and unknown neighbors. There are several categories that consistently deliver value, such as video doorbells, smart locks, and indoor security cameras.</span></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Video doorbells let new owners see and speak with visitors before opening the door, which matters most in the first few unfamiliar weeks.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Smart locks remove the worry of unreturned keys from contractors, real estate agents, or previous owners.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Smart plugs and light switches allow homeowners to automate lighting before they've learned every room's quirks.</span></li>
+</ul>
+<p><span style="font-weight: 400;">These devices earn their place because they address safety concerns immediately, rather than waiting for the homeowner to identify a need. Security gifts tend to feel more thoughtful than generic gadgets because they show the giver considered the recipient's peace of mind, not just novelty.</span></p>
+<h3><strong>How do you choose compatible tech gifts for different home setups?</strong></h3>
+<p><span style="font-weight: 400;">Compatible tech gifts are chosen by identifying which smart home ecosystem, such as Apple HomeKit, Amazon Alexa, or Google Home, the homeowner already uses before buying anything. Mixing ecosystems often creates frustration rather than convenience.</span></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Ask directly, or check for an existing smart speaker or hub visible during a visit.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Favor gifts with broad compatibility, such as Matter-certified devices, which work across multiple platforms.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Avoid brand-specific accessories, such as proprietary chargers or single-app gadgets, unless the ecosystem is confirmed.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Consider Wi-Fi coverage; a device requiring a strong signal may underperform in a new home's dead zones.</span></li>
+</ul>
+<p><span style="font-weight: 400;">In practice, a universally compatible gift beats a flashier but incompatible one. Gift-givers who skip this compatibility check often end up giving a device that sits unused in a drawer, which defeats the purpose of a thoughtful gift.</span></p>
+<h3><strong>Are subscription-based or app-dependent gifts a good idea for homeowners?</strong></h3>
+<p><span style="font-weight: 400;">Subscription-based and app-dependent gifts are a reasonable idea for new homeowners, but only when the giver also covers or clearly communicates the ongoing cost. Many smart cameras, locks, and monitoring systems require a monthly fee to unlock full functionality, and gifting the hardware alone can create an unexpected expense for someone already managing new mortgage and moving costs.</span></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Prepay the first year of subscription when possible, so the recipient experiences the full feature set without surprise charges.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Choose devices with strong free-tier functionality, so the gift still works well without a paid plan.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Mention the subscription requirement in the gift note, so expectations are clear from the start.</span></li>
+</ul>
+<p><span style="font-weight: 400;">App-dependent gifts work best when paired with simple setup instructions, since new homeowners already face a learning curve with an unfamiliar house. A gift that adds another confusing app rarely feels generous, so simplicity should guide the final decision. From here, cozy décor and seasonal touches offer a lower-tech way to warm up a new space.</span></p>
+<h2><strong>What Cozy Décor and Seasonal Touches Make Great Holiday Gifts?</strong></h2>
+<p><span style="font-weight: 400;">Cozy décor and seasonal touches that make great holiday gifts include soft textiles, neutral-toned accessories, and versatile seasonal accents. The sections below cover warming textiles, safe color and material choices, and gifts that stay useful after the holidays end.</span></p>
+<h3><strong>Which textiles and décor pieces instantly warm up a new space?</strong></h3>
+<p><span style="font-weight: 400;">Textiles and décor pieces that instantly warm up a new space include chunky knit throws, sheepskin or faux-fur accent pillows, and layered area rugs. These items add texture and softness to rooms that new homeowners often haven't finished furnishing.</span></p>
+<p><span style="font-weight: 400;">There are several categories worth considering, such as:</span></p>
+<ul>
+<li style="font-weight: 400;">
+<strong>Throws and blankets:</strong><span style="font-weight: 400;"> Wool, chenille, or knit textures for sofas and beds.</span>
+</li>
+<li style="font-weight: 400;">
+<strong>Accent pillows:</strong><span style="font-weight: 400;"> Velvet, boucle, or faux-fur covers in neutral tones.</span>
+</li>
+<li style="font-weight: 400;">
+<strong>Layered rugs:</strong><span style="font-weight: 400;"> Small jute or wool runners for entryways and reading nooks.</span>
+</li>
+<li style="font-weight: 400;">
+<strong>Table linens:</strong><span style="font-weight: 400;"> Woven placemats and runners for dining areas still in progress.</span>
+</li>
+</ul>
+<p><span style="font-weight: 400;">Because new homeowners rarely have every room styled by winter, textile gifts fill visual gaps immediately and add warmth without requiring commitment to a permanent design direction.</span></p>
+<h3><strong>How can you choose colors and materials that work with unknown décor?</strong></h3>
+<p><span style="font-weight: 400;">Colors and materials that work with unknown décor are neutral, natural, and texture-driven rather than trend-specific or boldly patterned. Sticking to tones like cream, oatmeal, charcoal, and warm wood keeps a gift flexible across design styles.</span></p>
+<p><span style="font-weight: 400;">Safe material choices include:</span></p>
+<ul>
+<li style="font-weight: 400;">
+<strong>Natural fibers:</strong><span style="font-weight: 400;"> Cotton, linen, wool, and jute blend with most interiors.</span>
+</li>
+<li style="font-weight: 400;">
+<strong>Matte metals:</strong><span style="font-weight: 400;"> Matte brass, dark bronze, and matte black work across modern and traditional homes.</span>
+</li>
+<li style="font-weight: 400;">
+<strong>Unfinished or light wood:</strong><span style="font-weight: 400;"> Complements both minimalist and rustic aesthetics.</span>
+</li>
+</ul>
+<p><span style="font-weight: 400;">Bold prints, saturated colors, and trend-driven finishes are riskier since they can clash with a homeowner's still-developing style. Prioritizing texture over pattern is one of the most reliable ways to gift confidently without knowing the full room layout.</span></p>
+<h3><strong>What seasonal or holiday-specific gifts won't feel dated after the holidays?</strong></h3>
+<p><span style="font-weight: 400;">Seasonal or holiday-specific gifts that won't feel dated after the holidays are items rooted in natural materials, subtle scents, or year-round functionality rather than overt holiday imagery. Think evergreen wreaths made of dried botanicals, wooden candle holders, or scented candles in cedar and pine that read as "winter cozy" rather than "Christmas only."</span></p>
+<p><span style="font-weight: 400;">Given that consumers plan to spend an average of $890.49 per person this year on holiday gifts, food, decorations, and other seasonal items, according to the National Retail Federation, there's a clear appetite for décor that earns its place in the budget long-term. Avoiding items printed with holiday-specific graphics, dates, or characters keeps the gift usable well into spring. This approach turns a one-season purchase into a lasting addition to the home, which pairs naturally with permanent architectural touches like updated house numbers.</span></p>
+<h2><strong>How Can You Give Outdoor and Entryway Gifts for New Homeowners?</strong></h2>
+<div style="text-align: left;"><img src="https://cdn.shopify.com/s/files/1/0326/2541/files/outdoor-and-entryway-gift-ideas-for-new-homeowners.png?v=1795195886" alt="Woman holding a child in front of wooden double doors decorated with holiday wreaths and garlands, with vertical house numbers beside the entrance." style="margin-bottom: 16px; float: none;"></div>
+<p><span style="font-weight: 400;">Outdoor and entryway gifts add curb appeal while solving real everyday needs, from lighting a dark porch to protecting hardware against weather. The right pick depends on the home's architecture, climate, and how the entryway gets used daily.</span></p>
+<h3><strong>What front-door and porch gifts are both decorative and functional?</strong></h3>
+<p><span style="font-weight: 400;">Front-door and porch gifts that are both decorative and functional include pieces that upgrade the entry's look while solving a practical problem. Because this is often the first space a new homeowner decorates, gifts here get noticed immediately.</span></p>
+<p><span style="font-weight: 400;">Strong options include:</span></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">A modern address plaque or house numbers, which improve visibility while anchoring the entry's design.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">A weatherproof storage bench for shoes, packages, or gardening tools.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">A durable boot tray or entry mat that resists moisture and mud.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">A statement door knocker or handle set in a finish that matches the home's hardware.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">A pair of coordinated planters sized for the porch's proportions.</span></li>
+</ul>
+<p><span style="font-weight: 400;">These items work because they solve a problem the homeowner hasn't addressed yet: an unfinished, unlabeled, or cluttered entry.</span></p>
+<h3><strong>Which outdoor lighting and safety gifts are most appreciated?</strong></h3>
+<p><span style="font-weight: 400;">Outdoor lighting and safety gifts most appreciated by new homeowners are ones that improve visibility and security without requiring major installation work. New owners are often still learning where their property feels exposed after dark, so lighting upgrades tend to feel immediately useful.</span></p>
+<p><span style="font-weight: 400;">Well-received options include:</span></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Solar-powered path lights that require no wiring.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Motion-sensor floodlights for driveways, side yards, or back entrances.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">A lighted or illuminated house number that stays visible at night.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">A smart video doorbell that adds security and package monitoring.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Battery-operated lanterns for porches without existing outlets.</span></li>
+</ul>
+<p><span style="font-weight: 400;">In our experience, lighting gifts consistently rank among the highest-value, lowest-effort upgrades a new homeowner can receive, since they combine safety with instant curb appeal.</span></p>
+<h3><strong>How can you choose weather-resistant materials for different climates in the United States?</strong></h3>
+<p><span style="font-weight: 400;">Choosing weather-resistant materials for different climates in the United States requires matching the material to the region's dominant weather stress, whether that's moisture, freezing, or UV exposure. A material that performs well in Arizona may fail in coastal Florida.</span></p>
+<p><span style="font-weight: 400;">Consider these regional matches:</span></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Humid or coastal regions (Southeast, Gulf Coast): choose stainless steel or powder-coated aluminum, which resist salt corrosion and moisture damage.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Cold, snow-heavy regions (Northeast, Midwest): choose finishes rated for freeze-thaw cycles, such as sealed metal or treated wood.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">High-UV, arid regions (Southwest): choose UV-stable finishes and solid aluminum, which won't fade or warp under intense sun.</span></li>
+</ul>
+<p><span style="font-weight: 400;">Solid, recycled aluminum is a particularly reliable choice across most U.S. climates, since it resists rust, holds finish color, and requires minimal upkeep year-round. With materials matched to climate, the gift stays functional long after the holidays end.</span></p>
+<h2><strong>What Gift Ideas Work for Different Relationships With the New Homeowner?</strong></h2>
+<p><span style="font-weight: 400;">Gift ideas for new homeowners shift based on relationship closeness and context, ranging from sentimental keepsakes for family to polished, budget-conscious presents for professional contacts. The right approach depends on who you're buying for:</span></p>
+<ol>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Close family members</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Friends, coworkers, and clients</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Professional vs. personal price ranges</span></li>
+</ol>
+<h3><strong>What should you give close family members who just bought a home?</strong></h3>
+<p><span style="font-weight: 400;">You should give close family members personal, sentimental gifts that mark the milestone, such as custom house numbers engraved with the move-in date, family monograms, or personalized welcome plaques. Because family relationships allow for closer budgets and more intimate knowledge of taste, gifts can lean into customization: matching decor items, keepsake ornaments with the new address, or a curated housewarming basket. Parents, siblings, or adult children buying their first home often appreciate gifts that acknowledge the achievement itself, not just the house. A handcrafted address plaque or numbers set works well here, since it reflects lasting significance rather than a disposable gesture. Family gifts can also run higher in price, reflecting emotional closeness rather than social obligation.</span></p>
+<h3><strong>How should gifts differ for friends, coworkers, or clients who are new homeowners?</strong></h3>
+<p><span style="font-weight: 400;">Gifts for friends, coworkers, or clients differ primarily in formality and budget: friends can receive casual, personalized items, coworkers benefit from tasteful shared or individual presents within office norms, and clients require polished, brand-neutral gifts. Friends often appreciate items reflecting personal style, such as custom address numbers matched to their home's architecture. Coworkers typically fall into group-gift or modest individual-gift territory, where practical housewarming items work better than overly personal choices. Clients, especially in real estate or design, need gifts that feel premium and professional rather than promotional, avoiding heavy branding. There are several ways to calibrate tone across these relationships, such as personalization level, price point, and delivery method (shipped versus hand-delivered).</span></p>
+<h3><strong>What are appropriate gift price ranges for professional vs. personal relationships?</strong></h3>
+<p><span style="font-weight: 400;">Appropriate gift price ranges run $25 to $75 for professional relationships and $20 to $150 for personal relationships, depending on closeness. Professional gifts should stay modest, yet distinctive enough to leave an impression. Even modest professional gifts, like a custom address decal, generate measurable business value beyond the holidays. Personal gifts carry no ROI expectation and scale purely with relationship depth and budget comfort. Scaling gifts thoughtfully builds stronger referrals than one costly gesture. With prices set, thoughtful packaging and presentation come next.</span></p>
+<h2><strong>How Can Real Estate Agents, Designers, and Builders Choose Holiday Gifts for Clients?</strong></h2>
+<p><span style="font-weight: 400;">Real estate agents, designers, and builders choose holiday gifts by picking items that feel personal, premium, and useful, such as custom address plaques, curated home essentials, or subtly branded décor. This section covers timing, avoiding overly promotional gifts, and reinforcing a professional brand.</span></p>
+<h3><strong>Why is the holiday season a strategic time for client appreciation gifts?</strong></h3>
+<p><span style="font-weight: 400;">The holiday season is a strategic time for client appreciation gifts because it lands when past clients reflect on the year and stay receptive to a personal touch from the professional who helped them buy, design, or build their home. Many agents and builders close a high volume of transactions before year-end, creating a natural list of recent clients to thank. A gift sent during this window keeps the professional top of mind for referrals and repeat business heading into the new year. Unlike a generic marketing email, a physical gift arrives when recipients are already in a gift-giving mindset, making it more likely to be noticed and remembered.</span></p>
+<h3><strong>Which branded or semi-branded gifts feel premium rather than promotional?</strong></h3>
+<p><span style="font-weight: 400;">Branded or semi-branded gifts that feel premium rather than promotional are items where the branding is subtle or absent, letting craftsmanship speak instead of a logo. Overtly stamped pens or tote bags read as marketing swag and rarely earn a place in a client's home. Premium alternatives focus on quality and personalization, such as:</span></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Custom address plaques or house numbers reflecting the client's new home, not the agent's company</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Engraved door mats or key holders with a small, tasteful monogram</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Gift cards that let the client choose their own personalized home accent</span></li>
+</ul>
+<p><span style="font-weight: 400;">A discreet handwritten note does more for brand recall than a printed logo ever could.</span></p>
+<h3><strong>How can professionals use homeowner gifts to reinforce their design or service brand?</strong></h3>
+<p><span style="font-weight: 400;">Professionals can use homeowner gifts to reinforce their design or service brand by choosing pieces that reflect the same design standards they apply to client projects. A builder known for clean, contemporary construction sends a stronger signal with a modern, architect-designed house number than with a generic gift basket. Sourcing a handcrafted address plaque through a trade program, such as the one offered by Modern House Numbers, lets designers and builders extend their aesthetic into a client's home long after the project closes. This kind of gift acts as a quiet portfolio piece, visible to every visitor who walks past the front door. With brand-aligned gifts chosen, proper presentation and delivery matter just as much.</span></p>
+<h2><strong>How Do You Wrap, Present, and Deliver Holiday Gifts to New Homeowners?</strong></h2>
+<p><span style="font-weight: 400;">Wrapping, presenting, and delivering a homeowner gift well means matching packaging to the item's purpose, adding a sincere note, and choosing the right delivery method. The sections below cover creative packaging, personal notes, and shipping versus in-person delivery.</span></p>
+<h3><strong>What creative packaging ideas work well for home-related gifts?</strong></h3>
+<p><span style="font-weight: 400;">Creative packaging for home-related gifts uses materials and shapes that hint at the gift's purpose before it's even unwrapped. Kraft paper, twine, and a sprig of greenery suit rustic or farmhouse-style homes, while matte black or brushed metallic wrapping paper signals a modern aesthetic, such as for house numbers, plaques, or address signage.</span></p>
+<p><span style="font-weight: 400;">Consider these packaging approaches:</span></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Use a reusable tool box or woven basket instead of disposable gift wrap for practical items.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Wrap dimensional gifts, like house numbers, in a flat kraft mailer to protect corners during transit.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Add a small tag noting the font or finish inside, so the homeowner knows what to expect before opening.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Tuck in a mini seasonal accent, such as a pinecone or cinnamon stick, for a festive touch that still feels tasteful.</span></li>
+</ul>
+<p><span style="font-weight: 400;">Sustainable, reusable packaging also reflects thoughtfulness that mass-market wrap simply can't match.</span></p>
+<h3><strong>How can you include a thoughtful note that feels personal and sincere?</strong></h3>
+<p><span style="font-weight: 400;">A thoughtful note feels personal and sincere when it references the recipient's new home specifically, rather than using a generic holiday greeting. Mention a detail about their move, their neighborhood, or why you chose the gift for their space in particular.</span></p>
+<p><span style="font-weight: 400;">A strong note typically includes:</span></p>
+<ol>
+<li style="font-weight: 400;"><span style="font-weight: 400;">A warm opening that acknowledges the milestone of homeownership.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">One specific reason the gift was chosen for their home or style.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">A short wish for their first holiday season in the new house.</span></li>
+</ol>
+<p><span style="font-weight: 400;">Keep it brief. Two to three sentences handwritten on a card outperform a long typed message, since sincerity reads through brevity and personal handwriting far better than length.</span></p>
+<h3><strong>When is it better to ship directly versus deliver a gift in person?</strong></h3>
+<p><span style="font-weight: 400;">Shipping directly is better when the recipient lives far away, the gift is fragile, or scheduling makes an in-person visit impractical. In-person delivery is better when the gift is meant to accompany a housewarming visit or when unwrapping together adds to the experience.</span></p>
+<p><span style="font-weight: 400;">Consider these factors when deciding:</span></p>
+<ul>
+<li style="font-weight: 400;">
+<strong>Distance:</strong><span style="font-weight: 400;"> Ship items for recipients outside a reasonable driving radius.</span>
+</li>
+<li style="font-weight: 400;">
+<strong>Fragility:</strong><span style="font-weight: 400;"> Ship dimensional items, such as metal house numbers or plaques, in protective packaging designed for transit.</span>
+</li>
+<li style="font-weight: 400;">
+<strong>Timing:</strong><span style="font-weight: 400;"> Deliver in person when visiting during the holidays anyway, since it saves shipping costs and adds a personal touch.</span>
+</li>
+<li style="font-weight: 400;">
+<strong>Surprise factor:</strong><span style="font-weight: 400;"> Ship discreetly if the gift is a surprise tied to an address the recipient hasn't shared yet, coordinating delivery through a mutual contact instead.</span>
+</li>
+</ul>
+<p><span style="font-weight: 400;">Whichever method you choose, pairing quality packaging with a sincere note ensures the gift lands as intended.</span></p>
+<h2><strong>How Should You Approach Holiday Gift Ideas for New Homeowners With Modern House Numbers?</strong></h2>
+<div style="text-align: left;"><img src="https://cdn.shopify.com/s/files/1/0326/2541/files/modern-house-numbers-holiday-gifts-for-new-homeowners.jpg?v=1795195885" alt="Modern metallic house numbers displaying 4204 on a horizontal wooden privacy wall beside a succulent planter and ornamental grasses." style="margin-bottom: 16px; float: none;"></div>
+<p><span style="font-weight: 400;">The best approach to holiday gift ideas for new homeowners is choosing handcrafted, code-compliant address signage that adds lasting curb appeal instead of disposable seasonal decor. This section covers how Modern House Numbers elevates a gift and recaps the key takeaways from this guide.</span></p>
+<h3><strong>How can handcrafted house numbers, plaques, and address signage from Modern House Numbers elevate a holiday gift?</strong></h3>
+<p><span style="font-weight: 400;">Handcrafted house numbers, plaques, and address signage from Modern House Numbers elevate a holiday gift by pairing architectural design with lasting function, unlike disposable seasonal decor. Each piece is crafted from solid, recycled aluminum in Tucson, Arizona. According to the International Code Council, the International Fire Code requires address numbers to use Arabic numerals, contrast with their background, and reach a 4-inch minimum height with a ½-inch stroke width. A compliant, well-designed sign protects homeowners from code violations while boosting curb appeal. Arizona Senate Bill 1083 prohibits HOAs from banning lighted address devices that flash to signal emergencies, reflecting growing legal protection for address signage. A gift that satisfies both style and code creates a lasting first impression.</span></p>
+<h3><strong>What are the key takeaways about holiday gift ideas for the new homeowner we covered?</strong></h3>
+<p><span style="font-weight: 400;">The key takeaways about holiday gift ideas for the new homeowner are that thoughtful, lasting gifts outperform generic seasonal items and personalization matters more than price. The most successful gifts honor the home's architectural style and add lasting value. Consider these guiding principles:</span></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Prioritize function over novelty, choosing items the homeowner will use year-round rather than holiday-only decor.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Personalize thoughtfully, using the home's address, architecture, or name rather than generic monograms.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Match the gift to the relationship, keeping professional gifts polished and personal gifts sentimental.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Choose durable materials, since long-lasting gifts like handcrafted address signage reinforce curb appeal for years.</span></li>
+</ul>
+<p><span style="font-weight: 400;">A well-chosen house number or plaque checks every one of these boxes at once.</span></p>
+<p><br><br></p>
+    </div>
+    </div>
+    <div class="post-tail">
+<div class="md:flex mb-24">
+                <div class="w-full text-center md:w-1/4 p-6 md:p-0">
+                    <img loading="lazy" decoding="async" src="https://cms.modernhousenumbers.com/wp-content/uploads/2022/08/about_brandy.png"
+                         alt="Picture of the Author"
+                         class="mx-auto object-contain rounded-full"/>
+                </div>
+                <div class="w-full text-left md:w-3/4 pl-6">
+                    
+                    <span class="text-xl mb-2 text-barlow" itemprop="author" itemscope itemtype="https://schema.org/Person">brandy mclain, author</span>
+                    <p class="text-base font-light leading-tight">
+                        Brandy is an urban planner and site designer with experience at private & non-profit organizations and has been responsible for land development and regional visioning projects. She holds a Bachelor of Architecture and Master in Urban Planning from the University of Arizona. Brandy is passionate about community involvement, anything handmade and holds fond memories of learning to sew at age five. 
+                    </p>
+                    <p class="mt-6">
+                        You can learn more about Brandy on <a itemprop="url"  href="https://www.linkedin.com/in/brandymclain" title="Brandy's Linked In Profile" target="_blank">LinkedIn</a>, at <a href="https://shoutoutsocal.com/meet-rick-brandy-mclain-architect-designer-craftsman/" title="An interview with Brandy at the ShoutOut SoCal website" target="_blank">ShoutOut SoCal</a>, or at the <a href="https://sdvoyager.com/interview/exploring-life-business-with-brandy-rick-mclain-of-modern-house-numbers-modernhousenumbers-com/" title="An interview with Brandy at the San Diego Voyager website" target="_blank">San Diego Voyager</a>.
+                    </p>
+                
+                </div>
+            </div>
+<div class="my-4 text-center">
+    <div class="text-sm font-semibold uppercase">You may also be interested in:</div>
+
+    <div class="flex flex-wrap justify-center">
+
+        
+    
+        
+            
+            
+
+                <div class="sm:w-1/2 md:w-1/3 md:px-2 py-4 md:pb-8">
+    <a href="https://www.modernhousenumbers.com/blogs/news/install-large-mailbox-numbers-rural-mailboxes"><img loading="lazy" decoding="async" src="https://www.modernhousenumbers.com/cdn/shop/articles/installing-mailbox-address-numbers.jpg?crop=center&height=600&v=1797844066&width=600"
+                                     class="object-contain animated pb-4 scroll-fade"
+                                     alt="How to Install Large Mailbox Numbers on Rural Mailboxes"/></a>
+    <div class="text-grayMediumLight uppercase">
+        <div class="text-xs">12.21.26</div>
+        <!--div class="w-1/2 border-b border-grayMediumLight h-1 py-1">&nbsp;</div -->
+        <div class="my-1 text-xs text-grayMediumLight tagwrapper">
+            
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+        </div>
+    </div>
+    <h3 class="text-blogserif text-xl leading-7 font-semibold mt-4 mb-4 normal-case"><a
+                href="https://www.modernhousenumbers.com/blogs/news/install-large-mailbox-numbers-rural-mailboxes">How to Install Large Mailbox Numbers on Rural Mailboxes</a></h3>
+    <div class="text-sm">
+
+        <!--div class="text-grayMediumLight mb-2">by rick mclain</div-->
+
+        
+            <p>Installing large mailbox numbers on rural mailboxes means selecting compliant, high-visibility numbers, preparing the surface correctly, and securing them with materials rated for outdoor conditions. This guide covers USPS compliance and visibility standards, tools and materials, surface preparation, step-by-step installation, long-term maintenance, and how architect-designed numbers improve both durability and curb appeal. USPS regulations set a 1-inch minimum number height...</p>
+        
+
+        <br/><a href="https://www.modernhousenumbers.com/blogs/news/install-large-mailbox-numbers-rural-mailboxes"
+                class="text-black inline-block mt-4 bg-grayLight py-1 text-xs tracking-wide px-4 hover:text-white hover:bg-gray"
+                title="read more!">READ MORE</a>
+    </div>
+</div>
+
+                <!--1-->
+            
+        
+    
+        
+            
+            
+
+                <div class="sm:w-1/2 md:w-1/3 md:px-2 py-4 md:pb-8">
+    <a href="https://www.modernhousenumbers.com/blogs/news/best-materials-for-outdoor-mailbox-numbers"><img loading="lazy" decoding="async" src="https://www.modernhousenumbers.com/cdn/shop/articles/best-outdoor-mailbox-number-materials.jpg?crop=center&height=600&v=1797447193&width=600"
+                                     class="object-contain animated pb-4 scroll-fade"
+                                     alt="Best Materials for Outdoor Mailbox Numbers: Comparison Guide"/></a>
+    <div class="text-grayMediumLight uppercase">
+        <div class="text-xs">12.16.26</div>
+        <!--div class="w-1/2 border-b border-grayMediumLight h-1 py-1">&nbsp;</div -->
+        <div class="my-1 text-xs text-grayMediumLight tagwrapper">
+            
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+        </div>
+    </div>
+    <h3 class="text-blogserif text-xl leading-7 font-semibold mt-4 mb-4 normal-case"><a
+                href="https://www.modernhousenumbers.com/blogs/news/best-materials-for-outdoor-mailbox-numbers">Best Materials for Outdoor Mailbox Numbers: Comparison Guide</a></h3>
+    <div class="text-sm">
+
+        <!--div class="text-grayMediumLight mb-2">by rick mclain</div-->
+
+        
+            <p>Outdoor mailbox numbers are a functional exterior detail that must withstand sun, rain, temperature swings, and in some climates, salt air, while remaining legible and visually intentional. The material you choose determines how long numbers last, how much upkeep they require, and how well they complement your home's exterior. This guide covers why material selection matters, how the most common...</p>
+        
+
+        <br/><a href="https://www.modernhousenumbers.com/blogs/news/best-materials-for-outdoor-mailbox-numbers"
+                class="text-black inline-block mt-4 bg-grayLight py-1 text-xs tracking-wide px-4 hover:text-white hover:bg-gray"
+                title="read more!">READ MORE</a>
+    </div>
+</div>
+
+                <!--2-->
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+
+
+    </div>
+
+</div>
+    <div class="text-center md:text-left mb-12"><a class="post-back" href="https://www.modernhousenumbers.com/blogs/news">&laquo; BACK</a></div>
+    </div>
+  </article>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+
+      <nav class="foot-col" aria-label="Shop">
+        <h3>Shop</h3>
+        <ul>
+          <li><a href="https://www.modernhousenumbers.com/products/house-numbers-letters">Numbers + Letters</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/quick-ship">QuickShip</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/plaque">Plaques</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/restroom-signs">Restroom Signs</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/mailbox-numbers-letters">Decals</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/custom">Custom</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/gift-card">Gift Cards</a></li>
+          <li><a href="/">Trade</a></li>
+        </ul>
+      </nav>
+
+      <nav class="foot-col" aria-label="Help">
+        <h3>Help</h3>
+        <ul>
+          <li><a href="https://www.modernhousenumbers.com/pages/contact">Contact Us</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/installation">Installation</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/faqs">FAQs</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/resources">Resources</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/resources#design-guides">Design Guides</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/resources#specifications">Specifications</a></li>
+          <li><a href="https://app.modernhousenumbers.com/">Trade Portal</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/trade-program-signup">Trade Program Signup</a></li>
+        </ul>
+      </nav>
+
+      <nav class="foot-col" aria-label="About">
+        <h3>About</h3>
+        <ul>
+          <li><a href="https://www.modernhousenumbers.com/pages/our-story">Our Story</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/gallery">Gallery</a></li>
+          <li><a href="https://www.modernhousenumbers.com/blogs/news">Blog</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/sustainability">Sustainability</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/recycle-it">Recycle It</a></li>
+          <li><a href="https://cms.modernhousenumbers.com/partner/">Collaborate</a></li>
+        </ul>
+      </nav>
+
+      <div class="foot-col foot-signup">
+        <div class="foot-social">
+        <a href="https://www.instagram.com/modernhousenumbers/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.05 1.8.25 2.2.42.6.2 1 .46 1.4.9.44.43.7.83.9 1.4.17.4.37 1 .42 2.2.06 1.3.07 1.7.07 4.9s0 3.6-.07 4.9c-.05 1.2-.25 1.8-.42 2.2-.2.6-.46 1-.9 1.4-.43.44-.83.7-1.4.9-.4.17-1 .37-2.2.42-1.3.06-1.7.07-4.9.07s-3.6 0-4.9-.07c-1.2-.05-1.8-.25-2.2-.42-.6-.2-1-.46-1.4-.9-.44-.43-.7-.83-.9-1.4-.17-.4-.37-1-.42-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.9c.05-1.2.25-1.8.42-2.2.2-.6.46-1 .9-1.4.43-.44.83-.7 1.4-.9.4-.17 1-.37 2.2-.42C8.4 2.2 8.8 2.2 12 2.2zm0 5.4a4.4 4.4 0 1 0 0 8.8 4.4 4.4 0 0 0 0-8.8zm0 7.2a2.8 2.8 0 1 1 0-5.6 2.8 2.8 0 0 1 0 5.6zm5.6-7.4a1 1 0 1 1-2 0 1 1 0 0 1 2 0z"/></svg></a>
+        <a href="https://www.facebook.com/modernhousenumbers" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.25-1.5 1.55-1.5h1.65V3.6c-.29-.04-1.27-.13-2.41-.13-2.38 0-4.01 1.45-4.01 4.12V9.9H7.6V13h2.68v8h3.22z"/></svg></a>
+        <a href="https://www.pinterest.com/modernhousenumbers/" target="_blank" rel="noopener" aria-label="Pinterest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.65 19.3c-.09-.78-.17-1.98.03-2.83.18-.78 1.19-4.98 1.19-4.98s-.3-.6-.3-1.5c0-1.4.82-2.45 1.83-2.45.86 0 1.28.65 1.28 1.43 0 .87-.56 2.17-.84 3.38-.24 1.01.5 1.83 1.5 1.83 1.8 0 3.19-1.9 3.19-4.65 0-2.43-1.75-4.13-4.24-4.13-2.89 0-4.59 2.17-4.59 4.4 0 .88.34 1.81.76 2.32.08.1.1.19.07.29l-.28 1.15c-.05.18-.15.22-.34.13-1.26-.59-2.05-2.43-2.05-3.92 0-3.19 2.32-6.12 6.68-6.12 3.51 0 6.24 2.5 6.24 5.84 0 3.49-2.2 6.29-5.25 6.29-1.03 0-1.99-.53-2.32-1.17l-.63 2.4c-.23.88-.85 1.99-1.26 2.66A10 10 0 1 0 12 2z"/></svg></a>
+        <a href="https://www.houzz.com/professionals/building-supplies/modern-house-numbers-pfvwus-pf~1988483036" target="_blank" rel="noopener" aria-label="Houzz"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2h4.4v5.3L20 10.6V22h-6.9v-5.2h-2.2V22H4V2z"/></svg></a>
+        <a href="https://www.youtube.com/@modernhousenumbers" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2s-.2-1.4-.8-2c-.75-.8-1.6-.8-2-.85C16 4.2 12 4.2 12 4.2h-.01s-4 0-6.8.2c-.4.05-1.24.05-2 .85-.6.6-.79 2-.79 2S2.2 8.8 2.2 10.5v1.6c0 1.65.2 3.3.2 3.3s.19 1.4.79 2c.76.8 1.76.78 2.21.86 1.6.15 6.6.2 6.6.2s4 0 6.8-.21c.4-.05 1.25-.05 2-.85.6-.6.8-2 .8-2s.2-1.65.2-3.3v-1.6c0-1.65-.2-3.3-.2-3.3zM10 14.6V8.9l5.2 2.86L10 14.6z"/></svg></a>
+        </div>
+        <h3>Sign me up</h3>
+        <p>Get exclusive access to new products and deals. Unsubscribe at any time.</p>
+        <form method="get" action="https://www.modernhousenumbers.com/pages/trade-program-signup">
+          <label class="skip" for="foot-email">Email</label>
+          <input id="foot-email" name="email" type="email" placeholder="email" autocomplete="email" required>
+          <button type="submit">Sign up</button>
+        </form>
+      </div>
+
+    </div>
+
+    <div class="foot-legal">
+      <span>&copy; 2025 Modern House Numbers</span>
+      <span>Proudly Made in USA</span>
+      <a href="https://www.modernhousenumbers.com/policies/refund-policy">Policies</a>
+      <a href="https://www.modernhousenumbers.com/policies/privacy-policy">Privacy</a>
+      <a href="https://www.modernhousenumbers.com/pages/accessibility">Accessibility</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
