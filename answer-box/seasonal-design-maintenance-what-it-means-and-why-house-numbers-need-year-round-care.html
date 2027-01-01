@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<!--
+  REVIEW DRAFT on a copy of the Modern House Numbers blog post
+  Static replica of https://www.modernhousenumbers.com/blogs/news/seasonal-design-maintenance-what-it-means-and-why-house-numbers-need-year-round-care
+  Article copy, author box and related posts: live post, copied 2027-01-01, unchanged. Added: the answer box under the H1.
+  Change the text in mhn-font-picker/build/answer_boxes.py and run build_answer_boxes.py.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seasonal Design &amp; Maintenance: What It Means and Why House Numbers Nee</title>
+<meta name="description" content="Seasonal design and maintenance refer to the combined practice of periodically updating the look of outdoor house elements and performing regular upkeep in response to changing weather, light, and environmental conditions. In other words, it’s not just about making things look nice; it’s about adapting them to remain f">
+<link rel="canonical" href="https://www.modernhousenumbers.com/blogs/news/seasonal-design-maintenance-what-it-means-and-why-house-numbers-need-year-round-care">
+<meta name="robots" content="noindex,nofollow">
+<!-- Preview deployment: noindex so this copy never competes with the live post it replicates. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Muli:400,600,700%7CBarlow:200,300,400,500,600,700%7CLibre+Baskerville">
+<style>
+:root{
+  --ink:#393838;--orange:#f36a10;--orange-dk:#d65c0c;--line-soft:#e9e9eb;--maxw:1180px;
+  --head:Barlow,Helvetica,Arial,sans-serif;--body:Muli,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--body);font-size:16px;line-height:1.5;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+a{color:var(--ink);text-decoration:none}
+img{max-width:100%;display:block}
+.container{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+
+/* ---- header ---- */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.96);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line-soft)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:74px}
+.nav .logo img{height:38px;width:auto}
+.nav-links{display:flex;gap:1.6rem;align-items:center}
+.nav-links a{font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--ink)}
+.nav-links a:hover{color:var(--orange)}
+.nav-links a[aria-current]{color:var(--orange)}
+@media(max-width:900px){.nav-links{display:none}}
+
+
+/* ---- footer: dark, three link columns + signup, as on the live site ---- */
+.site-footer{background:#2b2b2b;color:#d9d7d4;padding:44px 0 28px;font-size:.8rem}
+.foot-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+@media(min-width:900px){.foot-grid{grid-template-columns:repeat(3,1fr) 1.4fr;gap:36px}}
+@media(max-width:620px){.foot-grid{grid-template-columns:repeat(2,1fr)}}
+.foot-col h3{font-family:var(--body);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;
+  font-weight:700;color:#fff;margin:0 0 .8rem}
+.foot-col ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.4rem}
+.foot-col a{color:#d9d7d4;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.foot-col a:hover{color:var(--orange)}
+.foot-signup p{font-size:.74rem;color:#b5b2ae;margin:0 0 .7rem}
+.foot-signup input{width:100%;padding:.5rem .6rem;border:1px solid #4a4a4a;background:#232323;
+  color:#fff;font-family:var(--body);font-size:.8rem;border-radius:0}
+.foot-signup button{margin-top:.6rem;width:100%;padding:.55rem 1rem;border:0;background:var(--orange);
+  color:#fff;font-family:var(--body);font-size:.72rem;font-weight:700;letter-spacing:.14em;
+  text-transform:uppercase;cursor:pointer}
+.foot-signup button:hover{background:var(--orange-dk)}
+.foot-social{display:flex;gap:.9rem;margin-bottom:1rem}
+.foot-social a{color:#d9d7d4}.foot-social svg{width:17px;height:17px;fill:currentColor}
+.foot-social a:hover{color:var(--orange)}
+.foot-legal{display:flex;flex-wrap:wrap;gap:1.2rem;margin-top:32px;padding-top:18px;
+  border-top:1px solid #3d3d3d;font-size:.72rem;color:#b5b2ae}
+.foot-legal a{color:#b5b2ae}.foot-legal a:hover{color:var(--orange)}
+
+
+/* ---- blog post, measured from the live post at 1280 and 375 px ---- */
+.post{font-family:var(--body);font-size:16px;line-height:1.5;color:var(--ink)}
+.post h1,.post h2,.post h3,.post p,.post ul,.post ol{margin:0;padding:0}
+.post img{display:block;max-width:100%;height:auto}
+.post-wrap{max-width:768px;margin:0 auto;padding:12px 8px 24px}
+@media(min-width:768px){.post-wrap{padding-left:48px;padding-right:48px}}
+.post-meta{color:rgba(183,182,182,.75);text-align:left}
+.post-return{color:var(--orange);margin-bottom:24px}
+.post-return a{color:var(--orange)}
+.post-date{font-size:12px;line-height:18px}
+.post-rule{width:96px;height:9px;border-bottom:1px solid rgba(183,182,182,.75)}
+.post-h1{margin:16px 0;font-family:"Libre Baskerville","Palatino Linotype",Palatino,Baskerville,Georgia,serif;
+  font-size:28.8px;font-weight:300;line-height:1.2;text-align:left;color:var(--ink)}
+@media(min-width:768px){.post-h1{font-size:35.2px}}
+.post .shopifycontent{margin-bottom:48px;font-size:18px;line-height:27px;text-align:left}
+.post .shopifycontent p{margin:0 0 16px;line-height:1.5}
+.post .shopifycontent h2{margin:24px 0 12px;font-family:var(--body);font-size:24px;font-weight:500;line-height:24px}
+.post .shopifycontent h3{margin:24px 0 48px;font-family:var(--head);font-size:24px;font-weight:700;line-height:36px;text-transform:uppercase}
+.post .shopifycontent ul{list-style:disc;margin:0 0 2em 20px}
+.post .shopifycontent ol{list-style:none}
+.post .shopifycontent img{margin-bottom:1em}
+.post .shopifycontent a,.post p a{font-weight:600;text-decoration:underline;color:var(--ink)}
+.post .shopifycontent a:hover,.post p a:hover{color:var(--orange)}
+.post-back{display:inline-block;margin-top:16px;padding:4px 16px;background:#f0f0f0;color:#000;
+  font-size:12px;line-height:18px;letter-spacing:.3px}
+.post-back:hover{background:var(--ink);color:#fff}
+
+/* ---- the theme utilities the author box and related posts use ---- */
+.post .flex{display:flex}.post .flex-wrap{flex-wrap:wrap}.post .justify-center{justify-content:center}
+.post .w-full{width:100%}.post .mx-auto{margin-left:auto;margin-right:auto}
+.post .text-left{text-align:left}.post .text-center{text-align:center}
+.post .p-6{padding:1.5rem}.post .pl-6{padding-left:1.5rem}.post .py-4{padding-top:1rem;padding-bottom:1rem}
+.post .py-1{padding-top:.25rem;padding-bottom:.25rem}.post .px-4{padding-left:1rem;padding-right:1rem}.post .pb-4{padding-bottom:1rem}
+.post .my-1{margin-top:.25rem;margin-bottom:.25rem}.post .my-4{margin-top:1rem;margin-bottom:1rem}
+.post .mt-4{margin-top:1rem}.post .mb-4{margin-bottom:1rem}.post .mt-6{margin-top:1.5rem}.post .mb-2{margin-bottom:.5rem}
+.post .mb-12{margin-bottom:3rem}.post .mb-24{margin-bottom:6rem}
+.post .text-xs{font-size:.75rem}.post .text-sm{font-size:.875rem}.post .text-base{font-size:1rem}.post .text-xl{font-size:1.25rem}
+.post .leading-7{line-height:1.75rem}.post .leading-tight{line-height:1.25}
+.post .font-light{font-weight:300}.post .font-semibold{font-weight:600}
+.post .uppercase{text-transform:uppercase}.post .normal-case{text-transform:none}.post .tracking-wide{letter-spacing:.025em}
+.post .inline-block{display:inline-block}.post .rounded-full{border-radius:9999px}.post .object-contain{object-fit:contain}
+.post .text-barlow{font-family:Barlow,Helvetica,Arial,sans-serif}
+.post .text-blogserif{font-family:"Libre Baskerville","Palatino Linotype",Palatino,Baskerville,Georgia,serif}
+.post .text-grayMediumLight{color:rgba(183,182,182,.75)}.post .text-black{color:#000}
+.post .bg-grayLight{background:#f0f0f0}
+.post .hover\:text-white:hover{color:#fff}.post .hover\:bg-gray:hover{background:var(--ink)}
+.post h3.text-blogserif a{color:var(--ink)}
+@media(min-width:640px){.post .sm\:w-1\/2{width:50%}}
+@media(min-width:768px){
+  .post .md\:flex{display:flex}.post .md\:p-0{padding:0}.post .md\:px-2{padding-left:.5rem;padding-right:.5rem}
+  .post .md\:pb-8{padding-bottom:2rem}.post .md\:w-1\/4{width:25%}.post .md\:w-3\/4{width:75%}.post .md\:w-1\/3{width:33.333333%}
+  .post .md\:text-left{text-align:left}
+}
+
+
+/* ---- phones ---- */
+.nav-mobile{display:none;position:relative}
+@media(max-width:900px){
+  .nav-mobile{display:block;flex:0 0 auto}
+  .nav-mobile summary{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 2px 0 8px;list-style:none;cursor:pointer;
+    font-size:.82rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+  .nav-mobile summary::-webkit-details-marker{display:none}
+  .nav-burger{position:relative;display:block;width:18px;height:2px;background:var(--ink)}
+  .nav-burger::before,.nav-burger::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink)}
+  .nav-burger::before{top:-6px}.nav-burger::after{top:6px}
+  .nav-mobile nav{position:absolute;right:0;top:calc(100% + 16px);z-index:70;min-width:210px;padding:6px 0;background:#fff;
+    border:1px solid var(--line-soft);box-shadow:0 10px 28px rgba(57,56,56,.14)}
+  .nav-mobile nav a{display:block;padding:13px 20px;font-size:.85rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+  .nav-mobile nav a:hover{color:var(--orange)}
+  /* The wide logo (1156 x 112) keeps its proportions and shrinks to fit beside the menu. */
+  .nav .logo{flex:1 1 auto;min-width:0;display:flex;align-items:center;min-height:44px}
+  .nav .logo img{width:auto;height:auto;max-width:100%;max-height:38px}
+}
+/* Bigger tap areas, same look. */
+.post-return a{display:inline-block;padding:12px 0;margin:-12px 0}
+.post a.bg-grayLight,.post .post-back{position:relative}
+.post a.bg-grayLight::after,.post .post-back::after{content:"";position:absolute;left:0;right:0;top:-9px;bottom:-9px}
+/* The live theme draws the author photo in a 3:2 box (312 x 208 on a phone, 168 x 112 on desktop). */
+.post .md\:flex.mb-24 img{width:100%;aspect-ratio:3/2;object-fit:contain}
+@media(max-width:620px){
+  .foot-col h3{font-size:.8rem}
+  .foot-col ul{gap:0}
+  .foot-col a{display:inline-block;padding:12px 0;font-size:.8rem}
+  /* Full-size social tap targets need the whole row, so the signup block spans both columns. */
+  .foot-signup{grid-column:1/-1}
+  .foot-signup p{font-size:.85rem}
+  .foot-signup input{min-height:44px;font-size:16px}
+  .foot-signup button{min-height:44px;font-size:.8rem}
+  .foot-social{gap:2px;margin-left:-13px}
+  .foot-social a{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px}
+  .foot-legal{gap:0 18px;font-size:.8rem}
+  .foot-legal a{display:inline-block;padding:12px 0}
+}
+
+
+/* ---- article + sticky font picker: the picker stays beside the article and stops where the article ends ---- */
+.post-wrap.has-side{max-width:1156px}
+.post-cols{display:grid;grid-template-columns:minmax(0,1fr)}
+.post-cols .mhnfp{margin:0 0 28px}
+.post-cols .shopifycontent{margin-bottom:0}
+.post .post-h1{margin:16px 0}
+.post-tail{max-width:672px;margin-top:48px}
+.post .shopifycontent h2 img{margin-top:12px}
+@media(min-width:1000px){
+  .post-cols{grid-template-columns:minmax(0,672px) 356px;column-gap:32px}
+  .post-cols .post-head{grid-column:1;grid-row:1}
+  .post-cols .shopifycontent{grid-column:1;grid-row:2}
+  .post-cols .mhnfp{grid-column:2;grid-row:1 / span 2;margin:0}
+}
+@media(min-width:1000px) and (max-width:1099px){.post-cols{column-gap:28px;grid-template-columns:minmax(0,1fr) 330px}.post-wrap.has-side{padding-left:24px;padding-right:24px}}
+.post-cols.is-top{display:block}
+.post-cols.is-top .mhnfp{margin:0 0 28px}
+
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;z-index:200;background:#fff;padding:.7rem 1rem;border:2px solid var(--orange)}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="https://www.modernhousenumbers.com" aria-label="Modern House Numbers home">
+      <img src="https://www.modernhousenumbers.com/cdn/shop/t/16/assets/logo_wide.png"
+           alt="Modern House Numbers" width="180" height="38">
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="https://www.modernhousenumbers.com/collections/all">Shop</a>
+      <a href="https://www.modernhousenumbers.com/pages/gallery">Gallery</a>
+      <a href="https://www.modernhousenumbers.com/pages/resources">Resources</a>
+      <a href="/trade">Trade</a>
+      <a href="https://www.modernhousenumbers.com/pages/our-story">About</a>
+    </nav>
+    <details class="nav-mobile">
+      <summary><span class="nav-burger" aria-hidden="true"></span>Menu</summary>
+      <nav aria-label="Mobile"><a href="https://www.modernhousenumbers.com/collections/all">Shop</a><a href="https://www.modernhousenumbers.com/pages/gallery">Gallery</a><a href="https://www.modernhousenumbers.com/pages/resources">Resources</a><a href="/trade">Trade</a><a href="https://www.modernhousenumbers.com/pages/our-story">About</a></nav>
+    </details>
+  </div>
+</header>
+
+<main id="main" class="post">
+<div class="post-wrap">
+  <article itemscope itemtype="https://schema.org/BlogPosting">
+    <div class="post-cols is-top">
+    <div class="post-head">
+      <div class="post-meta">
+        <div class="post-return">&laquo; <a href="https://www.modernhousenumbers.com/blogs/news">Return to Blog</a></div>
+        <div class="post-date">01.21.26</div>
+        <div class="post-rule"></div>
+      </div>
+      <h1 class="post-h1" itemprop="name">Seasonal Design & Maintenance: What It Means and Why House Numbers Need Year-Round Care</h1>
+    </div>
+    <div class="shopifycontent blog" itemprop="articleBody">
+<div style="background: #7C832D; color: #ffffff; text-align: center; padding: 44px 9%; margin: 0 0 2em;">
+<p style="margin: 0; line-height: 1.8; color: #ffffff;">Seasonal home exterior maintenance comes down to keeping water away from the foundation, sealing air and moisture gaps, managing trees and drainage, and catching storm or freeze damage early. House numbers need the same yearly care.</p>
+<ul style="margin: 1em auto 0; padding-left: 1.4em; max-width: 560px; text-align: left; line-height: 1.8; list-style: disc;">
+<li>Spring: wash off dirt and pollen</li>
+<li>Summer: check for fading and loose adhesive</li>
+<li>Fall: tighten hardware and trim plants</li>
+<li>Winter: clear snow and keep numbers lit</li>
+<li>All year: make sure numbers are easy to read</li>
+</ul>
+</div>
+<!--div class="text-grayMediumLight mb-2">by rick mclain</div-->
+
+                
+                <div style="text-align: left;"><img src="https://cdn.shopify.com/s/files/1/0326/2541/files/RavI8f9V.png?v=1770739274" alt="house number in snow" style="float: none;"></div>
+<p dir="ltr"><span>Seasonal design and maintenance refer to the combined practice of periodically updating the </span><span>look</span><span> of outdoor house elements and performing regular upkeep in response to changing weather, light, and environmental conditions. In other words, it’s not just about making things look nice; it’s about adapting them to remain functional, visible, and durable throughout the year.</span></p>
+<p dir="ltr"><span>House numbers may seem mundane, but they fulfill three vital roles: visibility, style, and durability. Seasonal changes challenge each of these. During winter, early dusk, snow, ice, or fog can obscure numbers; summer's intense sunlight or plentiful foliage can reduce contrast or cast shadows; monsoon or rainy seasons can lead to fading paint, rusting mounts, or water damage; autumn brings falling leaves and branches that may block numbers.</span></p>
+<p dir="ltr"><span>Why does this matter? For visibility, many emergency response teams report delays when addressing numbers are difficult to read. For example, first responders in Merritt, British Columbia, report that poorly visible address signs can delay their </span><a href="https://www.merrittherald.com/poorly-visible-address-signs-can-delay-emergency-response-say-merritt-first-responders/"><span>response times up to 10 minutes</span></a><span> because of placement, color contrast, or obstruction issues. Delays like that could be critical in emergencies. Beyond safety, visibility also affects everyday services, deliveries, postal workers, and visitors.</span></p>
+<p dir="ltr"><span>In this article, we’ll explore how to think of house numbers seasonally, from spring through winter, and offer practical design and maintenance tips to ensure your numbers stay visible, stylish, and long-lasting in all conditions.</span></p>
+<h2 dir="ltr"><span>Why Seasonal Care for House Numbers Is Important</span></h2>
+<p dir="ltr"><span>Caring for house numbers throughout the year is more than routine upkeep; it directly affects safety, emergency response, home value, and the long-term durability of your property’s exterior. Let’s look at the key reasons why seasonal care matters:</span></p>
+<h3 dir="ltr"><span>1. Safety &amp; Emergency Visibility</span></h3>
+<p dir="ltr"><span>House numbers are not just decorative; they are a lifeline in urgent situations. Emergency responders rely on visible addresses to find homes quickly. If numbers are faded, covered by plants, or poorly lit, valuable minutes can be lost. In medical or fire emergencies, even a short delay can make a critical difference.</span></p>
+<h3 dir="ltr"><span>2. Curb Appeal &amp; Home Value</span></h3>
+<p dir="ltr"><span>Seasonal maintenance also enhances curb appeal, which plays a surprisingly significant role in property value. According to a study by the University of Texas at Arlington, homes with strong curb appeal sell for an </span><a href="https://www.uta.edu/news/news-releases/2025/08/29/first-impressions-pay-curb-appeal-adds-7-percent"><span>average of 7% more</span></a><span> than similar properties with weaker exteriors. Clear, stylish, and well-maintained house numbers contribute to that first impression, signaling to buyers, guests, and neighbors that the home is cared for.</span></p>
+<h3 dir="ltr"><span>3. Longevity &amp; Durability</span></h3>
+<p dir="ltr"><span>Exposure to sun, rain, dust, or snow gradually weakens even the best-made materials. Metals may corrode, wood may warp, and paints can peel. Regular seasonal care, like cleaning, repainting, sealing, or tightening fixtures, prevents premature deterioration, helping house numbers last longer while looking sharp year-round.</span></p>
+<h3 dir="ltr"><span>4. Style &amp; Identity</span></h3>
+<p dir="ltr"><span>Finally, house numbers act as part of your home’s identity. A refreshed design each season can align with landscaping changes, festive décor, or evolving styles, ensuring that the numbers remain both functional and aesthetically pleasing. A neglected house number, by contrast, can diminish the overall appearance of the property.</span></p>
+<h2 dir="ltr"><span>Spring: Refreshing and Cleaning House Numbers</span></h2>
+<p dir="ltr"><span>After months of harsh winter weather, spring is the perfect time to refresh your house numbers. Snow, ice, and freezing temperatures often leave behind dirt, salt residue, or surface damage. A seasonal clean-up not only restores visibility but also boosts curb appeal as you prepare for longer days and more visitors. Begin with mild cleaning, then check for signs of wear and make minor updates to keep the numbers looking polished and welcoming.</span></p>
+<div style="text-align: left;"><img src="https://cdn.shopify.com/s/files/1/0326/2541/files/7Zzo2TPk.png?v=1770739338" alt="house numbers on house" style="float: none;"></div>
+<h3 dir="ltr"><span>Removing Dirt, Pollen, and Grime</span></h3>
+<p dir="ltr"><span>Begin by wiping down numbers with a soft cloth or sponge dipped in a mild cleaning solution, warm water mixed with a small amount of dish soap works well for most surfaces. Avoid harsh abrasives that can scratch metals or damage protective coatings. For brass, stainless steel, or aluminum numbers, use a non-acidic cleaner and rinse thoroughly with clean water to prevent streaking. </span></p>
+<p dir="ltr"><span>Plaques or wooden mounts can be dusted with a soft brush and then gently wiped with a damp cloth. As spring progresses, pollen often settles on outdoor fixtures, so a quick weekly wipe keeps numbers from looking dull or yellow.</span></p>
+<h3 dir="ltr"><span>Repainting or Refinishing Faded Numbers</span></h3>
+<p dir="ltr"><span>If your house numbers look faded or chipped after winter, spring is the right season for touch-ups. Start by lightly sanding the surface to remove loose paint, then apply a weather-resistant exterior paint or spray formulated explicitly for metal or wood. </span></p>
+<p dir="ltr"><span>Choose high-contrast colors, black, white, or metallic finishes, to ensure year-round visibility. For polished metals, consider applying a protective clear coat to guard against rust, moisture, and UV damage.</span></p>
+<h3 dir="ltr"><span>Updating Numbers with Seasonal Decor</span></h3>
+<p dir="ltr"><span>Spring also offers a chance to boost visibility and curb appeal with simple decor updates. Select numbers with strong color contrast against their background to make them easier to read from a distance; this improves both style and functionality. Place small planters with colorful flowers near plaques or mount numbers on decorative backplates to draw attention. </span></p>
+<p dir="ltr"><span>Backlit or illuminated numbers can also add visibility during evening hours. Seasonal touches like wreaths or trimmed greenery can complement the numbers without obstructing them, keeping your home both attractive and easy to locate.</span></p>
+<h2 dir="ltr"><span>Summer: Protecting House Numbers from Sun and Heat</span></h2>
+<p dir="ltr"><span>Summer brings intense heat to many regions, with temperatures often exceeding 40°C (104°F) in warmer climates. This prolonged exposure can cause materials to expand, adhesives to weaken, and finishes to fade. Proper seasonal care ensures that house numbers remain visible, durable, and stylish throughout the hottest months. Below are some protection tips for the summer:</span></p>
+<div style="text-align: left;"><img src="https://cdn.shopify.com/s/files/1/0326/2541/files/OS_8ds1N.jpg?v=1770739393" alt="tropical house numbers" style="float: none;"></div>
+<h3 dir="ltr"><span>Using UV-Protected Finishes</span></h3>
+<p dir="ltr"><span>UV radiation is a significant factor in the fading of exterior surfaces, contributing to approximately </span><span>40-60% of the damage</span><span>. To combat this, applying UV-protected finishes such as matte or powder-coated coatings can significantly enhance the longevity of house numbers. Powder coating, for instance, provides excellent UV resistance, preventing fading and corrosion. </span></p>
+<p dir="ltr"><span>Powder coating with UV inhibitors helps maintain color and gloss even with prolonged sunlight exposure. </span><span>A</span><span>dditionally, UV resin coatings absorb and neutralize harmful sun rays, preventing discoloration and surface breakdown.</span></p>
+<h3 dir="ltr"><span>Checking Adhesives and Hardware in Heat</span></h3>
+<p dir="ltr"><span>High temperatures can weaken adhesives, causing house numbers to loosen or detach. Industry experts note that heat can lead to adhesive failure, especially in vinyl graphics, causing components to come loose.</span></p>
+<p dir="ltr"><span>To prevent this, regularly inspect the mounting hardware and adhesives. Ensure that screws are tight and that adhesives are holding firm. In areas with extreme heat, consider using heat-resistant adhesives to maintain the integrity of the installation.</span></p>
+<h3 dir="ltr"><span>Styling with Bright and Bold Colors</span></h3>
+<p dir="ltr"><span>Summer is an excellent time to refresh the look of your house numbers with vibrant colors that contrast well with their background. Bright colors not only enhance visibility but also add a cheerful touch to your home's exterior. For instance, pairing white numbers on a dark background can make your house numbers stand out.</span></p>
+<h2 dir="ltr"><span>Fall: Preparing House Numbers for Harsh Weather</span></h2>
+<p dir="ltr"><span>As temperatures drop and autumn brings stronger winds, rain, and falling leaves, house numbers face new challenges. Debris, moisture, and early snow can obscure visibility or damage materials. Preparing your house numbers for these conditions ensures they remain legible, secure, and stylish throughout the season. </span></p>
+<div style="text-align: left;"><img src="https://cdn.shopify.com/s/files/1/0326/2541/files/D-SlNVJA.png?v=1770739438" alt="house number on modern house" style="float: none;"></div>
+<p dir="ltr"><span>Now, let’s discuss some fall season protection tips,</span></p>
+<h3 dir="ltr"><span>Clearing Debris and Leaf Build-Up</span></h3>
+<p dir="ltr"><span>Fallen leaves, twigs, and dirt can quickly accumulate around house numbers, reducing their visibility from the street. Regularly inspect numbers during fall cleanup routines and remove debris gently with a soft brush or cloth. For mounted plaques, consider using a mild detergent and water to clean accumulated grime. </span></p>
+<p dir="ltr"><span>Moreover, obscured or unreadable addresses can delay emergency responders by several minutes in adverse conditions. Keeping numbers clear is critical for safety and ensures that visitors can locate your home easily.</span></p>
+<h3 dir="ltr"><span>Inspecting Screws, Nails, and Mounting Hardware</span></h3>
+<p dir="ltr"><span>Autumn moisture can accelerate rust and corrosion in metal fixtures. Check all screws, nails, and brackets to ensure they are secure and not showing signs of wear. Tighten loose hardware and replace any corroded components. </span></p>
+<p dir="ltr"><span>For wooden mounts, examine for swelling or cracks caused by damp weather, and treat with water-resistant sealants if necessary. Conducting preventive inspections now will save on repairs in winter, when harsh weather can exacerbate problems.</span></p>
+<h3 dir="ltr"><span>Seasonal Style Ideas for Autumn Homes</span></h3>
+<p dir="ltr"><span>Fall is a great time to refresh your house numbers with warm, inviting tones. Bronze, brass, or deep copper finishes complement the autumn landscape and add a cozy aesthetic. Consider pairing numbers with seasonal décor, such as small pumpkins, lanterns, or foliage arrangements, to highlight the address while maintaining functionality. </span></p>
+<h2 dir="ltr"><span>Winter: Ensuring Visibility in Snow and Low Light</span></h2>
+<p dir="ltr"><span>Winter brings snow, freezing temperatures, and reduced daylight, all of which can obscure house numbers and reduce visibility. Seasonal care now prevents damage and keeps your home exterior looking polished throughout the colder months.</span></p>
+<h3 dir="ltr"><span>Installing Reflective or Illuminated Numbers</span></h3>
+<p dir="ltr"><span>During winter, early dusk, and snow accumulation can make house numbers hard to see. Installing reflective numbers or backlit/illuminated numbers can significantly improve visibility. Studies show that illuminated or reflective address numbers help first responders locate homes faster during low-light conditions. LED or solar-powered lights are energy-efficient options that provide visibility without complex wiring.</span></p>
+<h3 dir="ltr"><span>Preventing Ice Damage on Plaques and Signs</span></h3>
+<p dir="ltr"><span>Freezing conditions can cause materials to crack, warp, or detach. Apply weather-resistant sealants to wooden or metal mounts and ensure plaques are properly secured. For metal numbers, check for rust spots and consider anti-corrosion coatings. </span></p>
+<p dir="ltr"><span>Snow and ice buildup should be gently cleared to avoid scraping or damaging surfaces. Using durable finishes like powder-coated or UV-resistant paints also helps numbers withstand repeated freeze-thaw cycles.</span></p>
+<h3 dir="ltr"><span>Seasonal Styling with Subtle Winter Accents</span></h3>
+<div style="text-align: left;"><img src="https://cdn.shopify.com/s/files/1/0326/2541/files/lJ3x_Nk.jpg?v=1770739493" alt="house numbers on barn" style="float: none;"></div>
+<p dir="ltr"><span>Even in winter, house numbers can contribute to curb appeal. Consider subtle seasonal décor like small evergreen wreaths, metallic accents, or frosted plaques that complement the snowy landscape without obstructing visibility. Avoid decorations that hang over numbers or create shadows, as this can defeat the purpose of visibility during emergencies.</span></p>
+<h2 dir="ltr"><span>Long-Term Seasonal Maintenance Tips</span></h2>
+<p dir="ltr"><span>Ensuring your house numbers remain visible and in good condition year-round requires proactive maintenance. Here's how to keep them looking sharp and functional through all seasons.</span></p>
+<h3 dir="ltr"><span>Choosing Weather-Resistant Materials</span></h3>
+<p dir="ltr"><span>Selecting the right materials for your house numbers is crucial for durability and longevity. Consider the following options:</span></p>
+<ul>
+<li dir="ltr">
+<p dir="ltr" role="presentation"><span>Aluminum</span><span>: Lightweight, rustproof, and highly resistant to harsh weather conditions, making it ideal for long-lasting durability. Aluminum also resists warping or cracking in extreme temperatures, ensuring your numbers remain flat and readable.</span></p>
+</li>
+<li dir="ltr">
+<p dir="ltr" role="presentation"><span>Stainless Steel</span><span>: Offers a sleek, modern look and is naturally resistant to corrosion. Periodic maintenance with protective coatings prevents minor rust spots from spreading. Stainless steel retains its shine even after exposure to rain or snow, making it a reliable long-term option.</span></p>
+</li>
+<li dir="ltr">
+<p dir="ltr" role="presentation"><span>Powder-Coated Finishes</span><span>: Provide a tough protective layer that resists scratches, chips, and fading. The coating creates a barrier against UV rays, moisture, and temperature fluctuations. Powder-coated numbers maintain color intensity and are easier to clean than painted alternatives.</span></p>
+</li>
+<li dir="ltr">
+<p dir="ltr" role="presentation"><span>UV-Protected Coatings</span><span>: Essential for sunny regions to prevent fading and maintain legibility. These coatings extend the lifespan of your numbers and reduce the frequency of repainting.</span></p>
+</li>
+</ul>
+<h3 dir="ltr"><span>Scheduling Seasonal Inspections</span></h3>
+<p dir="ltr"><span>Regular inspections are essential to keep your house numbers visible and secure throughout the year. Homeowners should aim to check their numbers at least quarterly to identify fading, loose hardware, or dirt accumulation that could obscure visibility.  Before major weather events like heavy rain, wind, or snow, it’s essential to ensure numbers are clear of debris and properly mounted, which helps prevent them from being dislodged or damaged. </span></p>
+<p dir="ltr"><span>After storms, a quick assessment can catch any misalignment or corrosion before it becomes a more serious problem, saving on costly repairs. Additionally, an annual deep cleaning and touch-up of paint or finishes restores both visibility and curb appeal.</span></p>
+<h3 dir="ltr"><span>When to Replace Old or Damaged Numbers</span></h3>
+<p dir="ltr"><span>Over time, wear and tear can affect the visibility and functionality of house numbers:</span></p>
+<ul>
+<li dir="ltr">
+<p dir="ltr" role="presentation"><span>Fading</span><span>: If numbers are no longer legible due to fading, consider replacing them to maintain curb appeal and safety. Poor visibility can impact emergency response and visitor convenience. Updating faded numbers restores clarity and maintains your home’s polished look.</span></p>
+</li>
+<li dir="ltr">
+<p dir="ltr" role="presentation"><span>Rust or Corrosion</span><span>: Signs of rust or corrosion indicate that the material is deteriorating and may need replacement. Replacing corroded numbers prevents structural failure and maintains safety.</span></p>
+</li>
+<li dir="ltr">
+<p dir="ltr" role="presentation"><span>Loose or Detached Numbers</span><span>: If numbers are loose or have fallen off, it's essential to replace them promptly to ensure visibility. Reinforcing mounts with weather-resistant hardware increases longevity. Immediate replacement ensures they remain secure and readable.</span></p>
+</li>
+<li dir="ltr">
+<p dir="ltr" role="presentation"><span>Outdated Style</span><span>: Upgrading to a more modern or stylish design can enhance your home's appearance and value. Sleek designs with high-contrast finishes improve visibility and add value to your property.</span></p>
+</li>
+</ul>
+<h3 dir="ltr"><span>Additional Tips for Long-Term Maintenance</span></h3>
+<p dir="ltr"><span>To complement material selection and seasonal inspections, several additional strategies can help extend the life of your house numbers while keeping them visible and attractive year-round.</span></p>
+<ul>
+<li dir="ltr">
+<p dir="ltr" role="presentation"><span>Protective Coatings</span><span>: Apply clear sealants or UV-resistant sprays to protect numbers from environmental damage. Coatings reduce the frequency of repainting and help retain the finish for years. This also minimizes fading caused by sun, rain, or snow.</span></p>
+</li>
+<li dir="ltr">
+<p dir="ltr" role="presentation"><span>Proper Installation</span><span>: Ensure numbers are securely mounted using appropriate hardware to withstand seasonal changes. Proper installation prevents detachment and increases resistance to wind or storm damage. Always check manufacturer recommendations for best practices.</span></p>
+</li>
+<li dir="ltr">
+<p dir="ltr" role="presentation"><span>Visibility Enhancements</span><span>: Consider adding lighting, reflective elements, or backlit numbers to improve visibility during night or low-light conditions. Illuminated or reflective numbers help visitors and emergency responders locate your home quickly, and can also add a stylish aesthetic to your exterior.</span></p>
+</li>
+</ul>
+<h2 dir="ltr"><span>Seasonal Styling Ideas for Curb Appeal</span></h2>
+<p dir="ltr"><span>Enhancing your home's exterior with seasonal decor not only boosts curb appeal but also creates a welcoming atmosphere for guests and passersby. Here are some creative ideas to inspire your seasonal styling:</span></p>
+<ul>
+<li dir="ltr">
+<p dir="ltr" role="presentation"><span>Autumn Elegance</span><span>: Incorporate warm-toned planters, such as terracotta or bronze, to complement the fall foliage. Adding seasonal elements like pumpkins or gourds can enhance the autumnal feel.</span></p>
+</li>
+<li dir="ltr">
+<p dir="ltr" role="presentation"><span>Winter Warmth</span><span>: Opt for planters in shades of red or gold to evoke a festive ambiance. Incorporating evergreen plants or seasonal greenery can add texture and color during the colder months.</span></p>
+</li>
+<li dir="ltr">
+<p dir="ltr" role="presentation"><span>Spring Freshness</span><span>: Choose planters in pastel colors like soft pinks or light blues to reflect the blooming season. Pairing them with early spring flowers such as tulips or daffodils can create a vibrant and inviting entrance.</span></p>
+</li>
+<li dir="ltr">
+<p dir="ltr" role="presentation"><span>Summer Vibes</span><span>: Bright-colored planters in hues like yellow or turquoise can add a cheerful touch. Incorporating summer blooms like marigolds or petunias can enhance the lively atmosphere.</span></p>
+</li>
+</ul>
+<p dir="ltr"><span>By thoughtfully selecting and arranging planters that align with each season, you can create an inviting and aesthetically pleasing entryway that reflects the changing times of the year.</span></p>
+<div style="text-align: left;"><img src="https://cdn.shopify.com/s/files/1/0326/2541/files/k59_veQI.jpg?v=1770739562" alt="classic house numbers" style="float: none;"></div>
+<h2 dir="ltr"><span>Keep Your House Numbers Visible Year-Round</span></h2>
+<p dir="ltr"><span>Maintaining and styling your house numbers throughout the year is more than just an aesthetic choice; it directly impacts safety, visibility, and long-term durability. Seasonal care ensures that numbers remain legible in all weather conditions, from the bright summer sun to snow-covered winter evenings. Thoughtful cleaning, inspections, protective coatings, and proper installation prevent wear, rust, and fading while enhancing your home’s curb appeal.</span></p>
+<p dir="ltr"><span>For homeowners looking to combine style with resilience, exploring options from </span><a href="https://www.modernhousenumbers.com/"><span>Modern House Numbers</span></a><span> is an excellent step. Discover our full range and find the perfect house numbers to elevate your curb appeal and protect your home for every season. </span></p>
+<p dir="ltr"><span>Shop at Modern House Numbers now and find home numbers that stand out beautifully, no matter the season.</span></p>
+<h2 dir="ltr"><span>Frequently Asked Questions</span></h2>
+<h3 dir="ltr"><span>How often should I clean my house numbers?</span></h3>
+<p dir="ltr"><span>Regular cleaning is essential to maintain visibility and curb appeal. It's advisable to clean your house numbers at least once every season. However, in areas with high pollution or during winter months when snow and ice can accumulate, more frequent cleaning may be necessary.</span></p>
+<h3 dir="ltr"><span>Do metal house numbers rust in winter weather?</span></h3>
+<p dir="ltr"><span>Yes, certain metals are susceptible to corrosion in winter conditions. Materials like aluminum are resistant to rust, making them a durable choice for harsh climates. However, metals such as brass and steel may require protective coatings to prevent rusting during snowy or wet seasons.</span></p>
+<h3 dir="ltr"><span>What's the best finish for year-round durability?</span></h3>
+<p dir="ltr"><span>Powder-coated finishes are highly recommended for their durability and resistance to weather elements. These finishes provide a protective layer that helps prevent chipping, rusting, and fading, ensuring your house numbers remain intact and visually appealing throughout the year.</span></p>
+<h3 dir="ltr"><span>Should house numbers be illuminated in winter?</span></h3>
+<p dir="ltr"><span>Absolutely. Illuminated house numbers enhance visibility during the long, dark winter nights, improving safety for visitors and emergency responders. Ensure that the light source is clear of snow and ice to maintain optimal visibility.</span></p>
+<h3 dir="ltr"><span>Can seasonal decorations block house numbers?</span></h3>
+<p dir="ltr"><span>Yes, decorations like wreaths, garlands, or holiday lights can obscure house numbers. It's crucial to position decorations thoughtfully, ensuring they don't obstruct the view of your address. Regularly check that your house numbers remain visible, especially during festive seasons when decorations are abundant.</span></p>
+<h3 dir="ltr"><span>How do I protect house numbers from UV fading?</span></h3>
+<p dir="ltr"><span>To prevent fading from sun exposure, consider applying a UV-resistant clear coat over your house numbers. Additionally, choosing materials and finishes designed to withstand UV rays can help maintain the vibrancy and legibility of your address signage.</span></p>
+    </div>
+    </div>
+    <div class="post-tail">
+<div class="md:flex mb-24">
+                <div class="w-full text-center md:w-1/4 p-6 md:p-0">
+                    <img loading="lazy" decoding="async" src="https://cms.modernhousenumbers.com/wp-content/uploads/2022/08/about_rick.png"
+                         alt="Picture of the Author"
+                         class="mx-auto object-contain rounded-full"/>
+                </div>
+                <div class="w-full text-left md:w-3/4 pl-6">
+                    
+                    <span class="text-xl mb-2 text-barlow" itemprop="author" itemscope itemtype="https://schema.org/Person">rick mclain, author</span>
+                    <p class="text-base font-light leading-tight">
+                        Rick is a licensed architect at Repp McLain Design & Construction. He holds a Bachelor of Architecture from the University of Arizona and an MS from the Department of Architecture at the Massachusetts Institute of Technology (MIT). When he’s not designing and fabricating he enjoys spending time with Brandy, Jack, Avery & Taylor and restoring his grandfather’s Ford pickup truck. 
+                    </p>
+                    <p class="mt-6">
+                        You can learn more about Rick on the <a itemprop="url"  href="https://reppmclain.com/people/" title="Repp McLain team page" target="_blank">Repp McLain Website</a>, on <a href="https://www.linkedin.com/in/rickmclain" title="Rick's LinkedIn Profile" target="_blank">LinkedIn</a>, or on <a href="https://www.facebook.com/reppmclain" title="The Repp McLain Facebook Page" target="_blank">Facebook</a>.
+                    </p>
+                
+                </div>
+            </div>
+<div class="my-4 text-center">
+    <div class="text-sm font-semibold uppercase">You may also be interested in:</div>
+
+    <div class="flex flex-wrap justify-center">
+
+        
+    
+        
+            
+            
+
+                <div class="sm:w-1/2 md:w-1/3 md:px-2 py-4 md:pb-8">
+    <a href="https://www.modernhousenumbers.com/blogs/news/install-large-mailbox-numbers-rural-mailboxes"><img loading="lazy" decoding="async" src="https://www.modernhousenumbers.com/cdn/shop/articles/installing-mailbox-address-numbers.jpg?crop=center&height=600&v=1797844066&width=600"
+                                     class="object-contain animated pb-4 scroll-fade"
+                                     alt="How to Install Large Mailbox Numbers on Rural Mailboxes"/></a>
+    <div class="text-grayMediumLight uppercase">
+        <div class="text-xs">12.21.26</div>
+        <!--div class="w-1/2 border-b border-grayMediumLight h-1 py-1">&nbsp;</div -->
+        <div class="my-1 text-xs text-grayMediumLight tagwrapper">
+            
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+        </div>
+    </div>
+    <h3 class="text-blogserif text-xl leading-7 font-semibold mt-4 mb-4 normal-case"><a
+                href="https://www.modernhousenumbers.com/blogs/news/install-large-mailbox-numbers-rural-mailboxes">How to Install Large Mailbox Numbers on Rural Mailboxes</a></h3>
+    <div class="text-sm">
+
+        <!--div class="text-grayMediumLight mb-2">by rick mclain</div-->
+
+        
+            <p>Installing large mailbox numbers on rural mailboxes means selecting compliant, high-visibility numbers, preparing the surface correctly, and securing them with materials rated for outdoor conditions. This guide covers USPS compliance and visibility standards, tools and materials, surface preparation, step-by-step installation, long-term maintenance, and how architect-designed numbers improve both durability and curb appeal. USPS regulations set a 1-inch minimum number height...</p>
+        
+
+        <br/><a href="https://www.modernhousenumbers.com/blogs/news/install-large-mailbox-numbers-rural-mailboxes"
+                class="text-black inline-block mt-4 bg-grayLight py-1 text-xs tracking-wide px-4 hover:text-white hover:bg-gray"
+                title="read more!">READ MORE</a>
+    </div>
+</div>
+
+                <!--1-->
+            
+        
+    
+        
+            
+            
+
+                <div class="sm:w-1/2 md:w-1/3 md:px-2 py-4 md:pb-8">
+    <a href="https://www.modernhousenumbers.com/blogs/news/best-materials-for-outdoor-mailbox-numbers"><img loading="lazy" decoding="async" src="https://www.modernhousenumbers.com/cdn/shop/articles/best-outdoor-mailbox-number-materials.jpg?crop=center&height=600&v=1797447193&width=600"
+                                     class="object-contain animated pb-4 scroll-fade"
+                                     alt="Best Materials for Outdoor Mailbox Numbers: Comparison Guide"/></a>
+    <div class="text-grayMediumLight uppercase">
+        <div class="text-xs">12.16.26</div>
+        <!--div class="w-1/2 border-b border-grayMediumLight h-1 py-1">&nbsp;</div -->
+        <div class="my-1 text-xs text-grayMediumLight tagwrapper">
+            
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+        </div>
+    </div>
+    <h3 class="text-blogserif text-xl leading-7 font-semibold mt-4 mb-4 normal-case"><a
+                href="https://www.modernhousenumbers.com/blogs/news/best-materials-for-outdoor-mailbox-numbers">Best Materials for Outdoor Mailbox Numbers: Comparison Guide</a></h3>
+    <div class="text-sm">
+
+        <!--div class="text-grayMediumLight mb-2">by rick mclain</div-->
+
+        
+            <p>Outdoor mailbox numbers are a functional exterior detail that must withstand sun, rain, temperature swings, and in some climates, salt air, while remaining legible and visually intentional. The material you choose determines how long numbers last, how much upkeep they require, and how well they complement your home's exterior. This guide covers why material selection matters, how the most common...</p>
+        
+
+        <br/><a href="https://www.modernhousenumbers.com/blogs/news/best-materials-for-outdoor-mailbox-numbers"
+                class="text-black inline-block mt-4 bg-grayLight py-1 text-xs tracking-wide px-4 hover:text-white hover:bg-gray"
+                title="read more!">READ MORE</a>
+    </div>
+</div>
+
+                <!--2-->
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+
+
+    </div>
+
+</div>
+    <div class="text-center md:text-left mb-12"><a class="post-back" href="https://www.modernhousenumbers.com/blogs/news">&laquo; BACK</a></div>
+    </div>
+  </article>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+
+      <nav class="foot-col" aria-label="Shop">
+        <h3>Shop</h3>
+        <ul>
+          <li><a href="https://www.modernhousenumbers.com/products/house-numbers-letters">Numbers + Letters</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/quick-ship">QuickShip</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/plaque">Plaques</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/restroom-signs">Restroom Signs</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/mailbox-numbers-letters">Decals</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/custom">Custom</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/gift-card">Gift Cards</a></li>
+          <li><a href="/">Trade</a></li>
+        </ul>
+      </nav>
+
+      <nav class="foot-col" aria-label="Help">
+        <h3>Help</h3>
+        <ul>
+          <li><a href="https://www.modernhousenumbers.com/pages/contact">Contact Us</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/installation">Installation</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/faqs">FAQs</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/resources">Resources</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/resources#design-guides">Design Guides</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/resources#specifications">Specifications</a></li>
+          <li><a href="https://app.modernhousenumbers.com/">Trade Portal</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/trade-program-signup">Trade Program Signup</a></li>
+        </ul>
+      </nav>
+
+      <nav class="foot-col" aria-label="About">
+        <h3>About</h3>
+        <ul>
+          <li><a href="https://www.modernhousenumbers.com/pages/our-story">Our Story</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/gallery">Gallery</a></li>
+          <li><a href="https://www.modernhousenumbers.com/blogs/news">Blog</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/sustainability">Sustainability</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/recycle-it">Recycle It</a></li>
+          <li><a href="https://cms.modernhousenumbers.com/partner/">Collaborate</a></li>
+        </ul>
+      </nav>
+
+      <div class="foot-col foot-signup">
+        <div class="foot-social">
+        <a href="https://www.instagram.com/modernhousenumbers/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.05 1.8.25 2.2.42.6.2 1 .46 1.4.9.44.43.7.83.9 1.4.17.4.37 1 .42 2.2.06 1.3.07 1.7.07 4.9s0 3.6-.07 4.9c-.05 1.2-.25 1.8-.42 2.2-.2.6-.46 1-.9 1.4-.43.44-.83.7-1.4.9-.4.17-1 .37-2.2.42-1.3.06-1.7.07-4.9.07s-3.6 0-4.9-.07c-1.2-.05-1.8-.25-2.2-.42-.6-.2-1-.46-1.4-.9-.44-.43-.7-.83-.9-1.4-.17-.4-.37-1-.42-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.9c.05-1.2.25-1.8.42-2.2.2-.6.46-1 .9-1.4.43-.44.83-.7 1.4-.9.4-.17 1-.37 2.2-.42C8.4 2.2 8.8 2.2 12 2.2zm0 5.4a4.4 4.4 0 1 0 0 8.8 4.4 4.4 0 0 0 0-8.8zm0 7.2a2.8 2.8 0 1 1 0-5.6 2.8 2.8 0 0 1 0 5.6zm5.6-7.4a1 1 0 1 1-2 0 1 1 0 0 1 2 0z"/></svg></a>
+        <a href="https://www.facebook.com/modernhousenumbers" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.25-1.5 1.55-1.5h1.65V3.6c-.29-.04-1.27-.13-2.41-.13-2.38 0-4.01 1.45-4.01 4.12V9.9H7.6V13h2.68v8h3.22z"/></svg></a>
+        <a href="https://www.pinterest.com/modernhousenumbers/" target="_blank" rel="noopener" aria-label="Pinterest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.65 19.3c-.09-.78-.17-1.98.03-2.83.18-.78 1.19-4.98 1.19-4.98s-.3-.6-.3-1.5c0-1.4.82-2.45 1.83-2.45.86 0 1.28.65 1.28 1.43 0 .87-.56 2.17-.84 3.38-.24 1.01.5 1.83 1.5 1.83 1.8 0 3.19-1.9 3.19-4.65 0-2.43-1.75-4.13-4.24-4.13-2.89 0-4.59 2.17-4.59 4.4 0 .88.34 1.81.76 2.32.08.1.1.19.07.29l-.28 1.15c-.05.18-.15.22-.34.13-1.26-.59-2.05-2.43-2.05-3.92 0-3.19 2.32-6.12 6.68-6.12 3.51 0 6.24 2.5 6.24 5.84 0 3.49-2.2 6.29-5.25 6.29-1.03 0-1.99-.53-2.32-1.17l-.63 2.4c-.23.88-.85 1.99-1.26 2.66A10 10 0 1 0 12 2z"/></svg></a>
+        <a href="https://www.houzz.com/professionals/building-supplies/modern-house-numbers-pfvwus-pf~1988483036" target="_blank" rel="noopener" aria-label="Houzz"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2h4.4v5.3L20 10.6V22h-6.9v-5.2h-2.2V22H4V2z"/></svg></a>
+        <a href="https://www.youtube.com/@modernhousenumbers" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2s-.2-1.4-.8-2c-.75-.8-1.6-.8-2-.85C16 4.2 12 4.2 12 4.2h-.01s-4 0-6.8.2c-.4.05-1.24.05-2 .85-.6.6-.79 2-.79 2S2.2 8.8 2.2 10.5v1.6c0 1.65.2 3.3.2 3.3s.19 1.4.79 2c.76.8 1.76.78 2.21.86 1.6.15 6.6.2 6.6.2s4 0 6.8-.21c.4-.05 1.25-.05 2-.85.6-.6.8-2 .8-2s.2-1.65.2-3.3v-1.6c0-1.65-.2-3.3-.2-3.3zM10 14.6V8.9l5.2 2.86L10 14.6z"/></svg></a>
+        </div>
+        <h3>Sign me up</h3>
+        <p>Get exclusive access to new products and deals. Unsubscribe at any time.</p>
+        <form method="get" action="https://www.modernhousenumbers.com/pages/trade-program-signup">
+          <label class="skip" for="foot-email">Email</label>
+          <input id="foot-email" name="email" type="email" placeholder="email" autocomplete="email" required>
+          <button type="submit">Sign up</button>
+        </form>
+      </div>
+
+    </div>
+
+    <div class="foot-legal">
+      <span>&copy; 2025 Modern House Numbers</span>
+      <span>Proudly Made in USA</span>
+      <a href="https://www.modernhousenumbers.com/policies/refund-policy">Policies</a>
+      <a href="https://www.modernhousenumbers.com/policies/privacy-policy">Privacy</a>
+      <a href="https://www.modernhousenumbers.com/pages/accessibility">Accessibility</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
