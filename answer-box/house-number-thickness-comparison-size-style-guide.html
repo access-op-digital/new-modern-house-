@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<!--
+  REVIEW DRAFT on a copy of the Modern House Numbers blog post
+  Static replica of https://www.modernhousenumbers.com/blogs/news/house-number-thickness-comparison-size-style-guide
+  Article copy, author box and related posts: live post, copied 2027-01-01, unchanged. Added: the answer box under the H1.
+  Change the text in mhn-font-picker/build/answer_boxes.py and run build_answer_boxes.py.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>House Number Thickness Comparison: Size &amp; Style Guide</title>
+<meta name="description" content="Compare house number thickness by size, material, and style. Learn what works for curb appeal, floating mounts, HOA rules, and custom metal numbers.">
+<link rel="canonical" href="https://www.modernhousenumbers.com/blogs/news/house-number-thickness-comparison-size-style-guide">
+<meta name="robots" content="noindex,nofollow">
+<!-- Preview deployment: noindex so this copy never competes with the live post it replicates. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Muli:400,600,700%7CBarlow:200,300,400,500,600,700%7CLibre+Baskerville">
+<style>
+:root{
+  --ink:#393838;--orange:#f36a10;--orange-dk:#d65c0c;--line-soft:#e9e9eb;--maxw:1180px;
+  --head:Barlow,Helvetica,Arial,sans-serif;--body:Muli,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--body);font-size:16px;line-height:1.5;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+a{color:var(--ink);text-decoration:none}
+img{max-width:100%;display:block}
+.container{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+
+/* ---- header ---- */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.96);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line-soft)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:74px}
+.nav .logo img{height:38px;width:auto}
+.nav-links{display:flex;gap:1.6rem;align-items:center}
+.nav-links a{font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--ink)}
+.nav-links a:hover{color:var(--orange)}
+.nav-links a[aria-current]{color:var(--orange)}
+@media(max-width:900px){.nav-links{display:none}}
+
+
+/* ---- footer: dark, three link columns + signup, as on the live site ---- */
+.site-footer{background:#2b2b2b;color:#d9d7d4;padding:44px 0 28px;font-size:.8rem}
+.foot-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+@media(min-width:900px){.foot-grid{grid-template-columns:repeat(3,1fr) 1.4fr;gap:36px}}
+@media(max-width:620px){.foot-grid{grid-template-columns:repeat(2,1fr)}}
+.foot-col h3{font-family:var(--body);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;
+  font-weight:700;color:#fff;margin:0 0 .8rem}
+.foot-col ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.4rem}
+.foot-col a{color:#d9d7d4;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.foot-col a:hover{color:var(--orange)}
+.foot-signup p{font-size:.74rem;color:#b5b2ae;margin:0 0 .7rem}
+.foot-signup input{width:100%;padding:.5rem .6rem;border:1px solid #4a4a4a;background:#232323;
+  color:#fff;font-family:var(--body);font-size:.8rem;border-radius:0}
+.foot-signup button{margin-top:.6rem;width:100%;padding:.55rem 1rem;border:0;background:var(--orange);
+  color:#fff;font-family:var(--body);font-size:.72rem;font-weight:700;letter-spacing:.14em;
+  text-transform:uppercase;cursor:pointer}
+.foot-signup button:hover{background:var(--orange-dk)}
+.foot-social{display:flex;gap:.9rem;margin-bottom:1rem}
+.foot-social a{color:#d9d7d4}.foot-social svg{width:17px;height:17px;fill:currentColor}
+.foot-social a:hover{color:var(--orange)}
+.foot-legal{display:flex;flex-wrap:wrap;gap:1.2rem;margin-top:32px;padding-top:18px;
+  border-top:1px solid #3d3d3d;font-size:.72rem;color:#b5b2ae}
+.foot-legal a{color:#b5b2ae}.foot-legal a:hover{color:var(--orange)}
+
+
+/* ---- blog post, measured from the live post at 1280 and 375 px ---- */
+.post{font-family:var(--body);font-size:16px;line-height:1.5;color:var(--ink)}
+.post h1,.post h2,.post h3,.post p,.post ul,.post ol{margin:0;padding:0}
+.post img{display:block;max-width:100%;height:auto}
+.post-wrap{max-width:768px;margin:0 auto;padding:12px 8px 24px}
+@media(min-width:768px){.post-wrap{padding-left:48px;padding-right:48px}}
+.post-meta{color:rgba(183,182,182,.75);text-align:left}
+.post-return{color:var(--orange);margin-bottom:24px}
+.post-return a{color:var(--orange)}
+.post-date{font-size:12px;line-height:18px}
+.post-rule{width:96px;height:9px;border-bottom:1px solid rgba(183,182,182,.75)}
+.post-h1{margin:16px 0;font-family:"Libre Baskerville","Palatino Linotype",Palatino,Baskerville,Georgia,serif;
+  font-size:28.8px;font-weight:300;line-height:1.2;text-align:left;color:var(--ink)}
+@media(min-width:768px){.post-h1{font-size:35.2px}}
+.post .shopifycontent{margin-bottom:48px;font-size:18px;line-height:27px;text-align:left}
+.post .shopifycontent p{margin:0 0 16px;line-height:1.5}
+.post .shopifycontent h2{margin:24px 0 12px;font-family:var(--body);font-size:24px;font-weight:500;line-height:24px}
+.post .shopifycontent h3{margin:24px 0 48px;font-family:var(--head);font-size:24px;font-weight:700;line-height:36px;text-transform:uppercase}
+.post .shopifycontent ul{list-style:disc;margin:0 0 2em 20px}
+.post .shopifycontent ol{list-style:none}
+.post .shopifycontent img{margin-bottom:1em}
+.post .shopifycontent a,.post p a{font-weight:600;text-decoration:underline;color:var(--ink)}
+.post .shopifycontent a:hover,.post p a:hover{color:var(--orange)}
+.post-back{display:inline-block;margin-top:16px;padding:4px 16px;background:#f0f0f0;color:#000;
+  font-size:12px;line-height:18px;letter-spacing:.3px}
+.post-back:hover{background:var(--ink);color:#fff}
+
+/* ---- the theme utilities the author box and related posts use ---- */
+.post .flex{display:flex}.post .flex-wrap{flex-wrap:wrap}.post .justify-center{justify-content:center}
+.post .w-full{width:100%}.post .mx-auto{margin-left:auto;margin-right:auto}
+.post .text-left{text-align:left}.post .text-center{text-align:center}
+.post .p-6{padding:1.5rem}.post .pl-6{padding-left:1.5rem}.post .py-4{padding-top:1rem;padding-bottom:1rem}
+.post .py-1{padding-top:.25rem;padding-bottom:.25rem}.post .px-4{padding-left:1rem;padding-right:1rem}.post .pb-4{padding-bottom:1rem}
+.post .my-1{margin-top:.25rem;margin-bottom:.25rem}.post .my-4{margin-top:1rem;margin-bottom:1rem}
+.post .mt-4{margin-top:1rem}.post .mb-4{margin-bottom:1rem}.post .mt-6{margin-top:1.5rem}.post .mb-2{margin-bottom:.5rem}
+.post .mb-12{margin-bottom:3rem}.post .mb-24{margin-bottom:6rem}
+.post .text-xs{font-size:.75rem}.post .text-sm{font-size:.875rem}.post .text-base{font-size:1rem}.post .text-xl{font-size:1.25rem}
+.post .leading-7{line-height:1.75rem}.post .leading-tight{line-height:1.25}
+.post .font-light{font-weight:300}.post .font-semibold{font-weight:600}
+.post .uppercase{text-transform:uppercase}.post .normal-case{text-transform:none}.post .tracking-wide{letter-spacing:.025em}
+.post .inline-block{display:inline-block}.post .rounded-full{border-radius:9999px}.post .object-contain{object-fit:contain}
+.post .text-barlow{font-family:Barlow,Helvetica,Arial,sans-serif}
+.post .text-blogserif{font-family:"Libre Baskerville","Palatino Linotype",Palatino,Baskerville,Georgia,serif}
+.post .text-grayMediumLight{color:rgba(183,182,182,.75)}.post .text-black{color:#000}
+.post .bg-grayLight{background:#f0f0f0}
+.post .hover\:text-white:hover{color:#fff}.post .hover\:bg-gray:hover{background:var(--ink)}
+.post h3.text-blogserif a{color:var(--ink)}
+@media(min-width:640px){.post .sm\:w-1\/2{width:50%}}
+@media(min-width:768px){
+  .post .md\:flex{display:flex}.post .md\:p-0{padding:0}.post .md\:px-2{padding-left:.5rem;padding-right:.5rem}
+  .post .md\:pb-8{padding-bottom:2rem}.post .md\:w-1\/4{width:25%}.post .md\:w-3\/4{width:75%}.post .md\:w-1\/3{width:33.333333%}
+  .post .md\:text-left{text-align:left}
+}
+
+
+/* ---- phones ---- */
+.nav-mobile{display:none;position:relative}
+@media(max-width:900px){
+  .nav-mobile{display:block;flex:0 0 auto}
+  .nav-mobile summary{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 2px 0 8px;list-style:none;cursor:pointer;
+    font-size:.82rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+  .nav-mobile summary::-webkit-details-marker{display:none}
+  .nav-burger{position:relative;display:block;width:18px;height:2px;background:var(--ink)}
+  .nav-burger::before,.nav-burger::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink)}
+  .nav-burger::before{top:-6px}.nav-burger::after{top:6px}
+  .nav-mobile nav{position:absolute;right:0;top:calc(100% + 16px);z-index:70;min-width:210px;padding:6px 0;background:#fff;
+    border:1px solid var(--line-soft);box-shadow:0 10px 28px rgba(57,56,56,.14)}
+  .nav-mobile nav a{display:block;padding:13px 20px;font-size:.85rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+  .nav-mobile nav a:hover{color:var(--orange)}
+  /* The wide logo (1156 x 112) keeps its proportions and shrinks to fit beside the menu. */
+  .nav .logo{flex:1 1 auto;min-width:0;display:flex;align-items:center;min-height:44px}
+  .nav .logo img{width:auto;height:auto;max-width:100%;max-height:38px}
+}
+/* Bigger tap areas, same look. */
+.post-return a{display:inline-block;padding:12px 0;margin:-12px 0}
+.post a.bg-grayLight,.post .post-back{position:relative}
+.post a.bg-grayLight::after,.post .post-back::after{content:"";position:absolute;left:0;right:0;top:-9px;bottom:-9px}
+/* The live theme draws the author photo in a 3:2 box (312 x 208 on a phone, 168 x 112 on desktop). */
+.post .md\:flex.mb-24 img{width:100%;aspect-ratio:3/2;object-fit:contain}
+@media(max-width:620px){
+  .foot-col h3{font-size:.8rem}
+  .foot-col ul{gap:0}
+  .foot-col a{display:inline-block;padding:12px 0;font-size:.8rem}
+  /* Full-size social tap targets need the whole row, so the signup block spans both columns. */
+  .foot-signup{grid-column:1/-1}
+  .foot-signup p{font-size:.85rem}
+  .foot-signup input{min-height:44px;font-size:16px}
+  .foot-signup button{min-height:44px;font-size:.8rem}
+  .foot-social{gap:2px;margin-left:-13px}
+  .foot-social a{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px}
+  .foot-legal{gap:0 18px;font-size:.8rem}
+  .foot-legal a{display:inline-block;padding:12px 0}
+}
+
+
+/* ---- article + sticky font picker: the picker stays beside the article and stops where the article ends ---- */
+.post-wrap.has-side{max-width:1156px}
+.post-cols{display:grid;grid-template-columns:minmax(0,1fr)}
+.post-cols .mhnfp{margin:0 0 28px}
+.post-cols .shopifycontent{margin-bottom:0}
+.post .post-h1{margin:16px 0}
+.post-tail{max-width:672px;margin-top:48px}
+.post .shopifycontent h2 img{margin-top:12px}
+@media(min-width:1000px){
+  .post-cols{grid-template-columns:minmax(0,672px) 356px;column-gap:32px}
+  .post-cols .post-head{grid-column:1;grid-row:1}
+  .post-cols .shopifycontent{grid-column:1;grid-row:2}
+  .post-cols .mhnfp{grid-column:2;grid-row:1 / span 2;margin:0}
+}
+@media(min-width:1000px) and (max-width:1099px){.post-cols{column-gap:28px;grid-template-columns:minmax(0,1fr) 330px}.post-wrap.has-side{padding-left:24px;padding-right:24px}}
+.post-cols.is-top{display:block}
+.post-cols.is-top .mhnfp{margin:0 0 28px}
+
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;z-index:200;background:#fff;padding:.7rem 1rem;border:2px solid var(--orange)}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="https://www.modernhousenumbers.com" aria-label="Modern House Numbers home">
+      <img src="https://www.modernhousenumbers.com/cdn/shop/t/16/assets/logo_wide.png"
+           alt="Modern House Numbers" width="180" height="38">
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="https://www.modernhousenumbers.com/collections/all">Shop</a>
+      <a href="https://www.modernhousenumbers.com/pages/gallery">Gallery</a>
+      <a href="https://www.modernhousenumbers.com/pages/resources">Resources</a>
+      <a href="/trade">Trade</a>
+      <a href="https://www.modernhousenumbers.com/pages/our-story">About</a>
+    </nav>
+    <details class="nav-mobile">
+      <summary><span class="nav-burger" aria-hidden="true"></span>Menu</summary>
+      <nav aria-label="Mobile"><a href="https://www.modernhousenumbers.com/collections/all">Shop</a><a href="https://www.modernhousenumbers.com/pages/gallery">Gallery</a><a href="https://www.modernhousenumbers.com/pages/resources">Resources</a><a href="/trade">Trade</a><a href="https://www.modernhousenumbers.com/pages/our-story">About</a></nav>
+    </details>
+  </div>
+</header>
+
+<main id="main" class="post">
+<div class="post-wrap">
+  <article itemscope itemtype="https://schema.org/BlogPosting">
+    <div class="post-cols is-top">
+    <div class="post-head">
+      <div class="post-meta">
+        <div class="post-return">&laquo; <a href="https://www.modernhousenumbers.com/blogs/news">Return to Blog</a></div>
+        <div class="post-date">06.08.26</div>
+        <div class="post-rule"></div>
+      </div>
+      <h1 class="post-h1" itemprop="name">House Number Thickness Comparison: Size & Style Guide</h1>
+    </div>
+    <div class="shopifycontent blog" itemprop="articleBody">
+<div style="background: #7C832D; color: #ffffff; text-align: center; padding: 44px 9%; margin: 0 0 2em;">
+<p style="margin: 0; line-height: 1.8; color: #ffffff;">House numbers should have a minimum stroke width of 0.5 inches to meet common U.S. building codes, while material depth typically ranges from 1/8 inch to 1 inch depending on the style.</p>
+<ul style="margin: 1em auto 0; padding-left: 1.4em; max-width: 560px; text-align: left; line-height: 1.8; list-style: disc;">
+<li>Metal plaques: 1/16 to 1/4 inch thick</li>
+<li>Formed plastic numbers: 1/2 inch to 3 inches deep</li>
+<li>Floating look: 0.5 to 1 inch standoffs add a shadow line</li>
+<li>Thicker numbers: easier to see from the street</li>
+<li>Thinner numbers: a slim, modern look</li>
+</ul>
+</div>
+<!--div class="text-grayMediumLight mb-2">by rick mclain</div-->
+
+                
+                <div style="text-align: left;"><img src="https://cdn.shopify.com/s/files/1/0326/2541/files/modern-house-numbers-thickness-style-comparison.jpg?v=1780936993" alt="Modern house numbers installed on a pink wall with one number held before mounting" style="float: none;"></div>
+<p dir="ltr"><span>House number thickness is the measured depth of each numeral from its front face to its rear mounting surface, determining how far a character projects outward from a wall. That single dimension shapes durability, installation method, code compliance, and the visual weight a number carries from the street.</span></p>
+<p dir="ltr"><span>This guide covers what thickness means and how it is measured, standard options across metal, wood, and plastic, how depth affects appearance and installation, the factors that should drive your selection, and how customization and maintenance connect to long-term performance.</span></p>
+<p dir="ltr"><span>Thickness is not just a measurement; it is a structural and design variable. Even minimal projection, as confirmed by ADA tactile signage standards, changes how a character reads. Thicker profiles resist warping in freeze-thaw climates and coastal salt environments, while thinner flat-cut options suit minimalist facades with smooth surfaces.</span></p>
+<p dir="ltr"><span>Standard options range from etched metal plaques at 1/16 inch to formed plastic numbers reaching 3 inches in depth, with acrylic flat-cut formats spanning seven incremental thicknesses between 1/8 inch and 1 inch. The right choice depends on material, number height, and style intent.</span></p>
+<p dir="ltr"><span>Design and installation are directly linked. Floating numbers mounted on standoffs of 0.5 to 1 inch require sufficient letter depth to accept hardware cleanly, and bold or oversized styles demand proportionally greater thickness to avoid a visually fragile appearance.</span></p>
+<p dir="ltr"><span>Customization resolves what off-the-shelf products cannot, allowing precise control over depth, profile, finish, and font to match both your home's architecture and any applicable HOA or fire code requirements.</span></p>
+<h2 dir="ltr"><span>What Does "Thickness" Mean for House Numbers?</span></h2>
+<p dir="ltr"><span>Thickness in house numbers refers to the measured depth of the numeral from its front face to its back, determining how far each character projects from the mounting surface. The following sections cover how that measurement is taken and why it matters for durability and visibility.</span></p>
+<h3 dir="ltr"><span>How Is the Thickness of House Numbers Measured?</span></h3>
+<p dir="ltr"><span>The thickness of house numbers is measured as the dimensional depth of the character, from the front face to the rear mounting surface. In signage, the term "gauge" specifically describes the thickness of sheet metal used to form a letter or number. For precise readings on smaller dimensions, industry practice recommends using a micrometer or consulting a specialized design analyst. Thickness is distinct from height and width; it is the single dimension that defines how much a number projects outward from a wall.</span></p>
+<h3 dir="ltr"><span>Why Is Thickness Important for Durability and Visibility?</span></h3>
+<div style="text-align: left;"><img src="https://cdn.shopify.com/s/files/1/0326/2541/files/thick-black-house-numbers-exterior-visibility.jpg?v=1780936993" alt="Thick black house numbers mounted on a white exterior wall for strong visibility" style="float: none;"></div>
+<p dir="ltr"><span>Thickness is important for house numbers because it directly influences structural strength, weather resistance, and legibility from a distance. Thicker material resists bending, warping, and impact, which matters most in climates with temperature swings or coastal salt exposure. According to the U.S. Access Board, ADA signage standards require tactile characters to be raised a minimum of 1/32 inch above their background, confirming that even minimal projection affects readability. The University at Buffalo's Center for Inclusive Design and Environmental Access notes that character height carries the greatest impact on read distance, and thickness reinforces that visual presence by creating shadow contrast that makes numbers pop from the curb.</span></p>
+<h2 dir="ltr"><span>What Are Standard Thickness Options for House Numbers?</span></h2>
+<p dir="ltr"><span>Standard thickness options for house numbers vary by material, ranging from thin flat-cut sheets to bold dimensional forms. The sections below cover common thicknesses for metal, wood, and plastic numbers, and how style influences these specifications.</span></p>
+<h3 dir="ltr"><span>Which Thicknesses Are Common for Metal, Wood, and Plastic House Numbers?</span></h3>
+<p dir="ltr"><span>The thicknesses common for metal, wood, and plastic house numbers differ significantly by material. According to MetalPlaques.com, etched metal plaques in stainless steel are manufactured in standard thicknesses of 1/16 inch, 1/8 inch, and 1/4 inch. Aluminum sign faces for exterior applications are specified at 2 mm (0.090 inch), while plastic house numbers can reach up to 3 inches in depth for bold dimensional impact. Common thickness ranges by material include:</span></p>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Metal (stainless steel):</span><span> 1/16 inch, 1/8 inch, and 1/4 inch</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Aluminum sheet faces:</span><span> 2 mm (0.090 inch)</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Formed plastic:</span><span> 1/2 inch to 3 inches</span></p>
+</li>
+</ul>
+<p dir="ltr"><span>Because approximately 60% of newly built U.S. single-family homes belong to HOAs, thickness choices may also need to align with community signage guidelines.</span></p>
+<h3 dir="ltr"><span>How Does Thickness Vary Between Modern and Traditional Styles?</span></h3>
+<p dir="ltr"><span>Thickness varies between modern and traditional styles primarily in proportion and visual weight. Modern styles favor slim, flat profiles, typically 1/4 inch or less, that create clean architectural lines against a façade. Traditional styles often use greater depth for a more ornate, substantial appearance. According to the U.S. Access Board, stroke thickness in ADA-compliant visual signage must fall between 10% and 30% of character height, a proportion principle that translates naturally into style-conscious residential design. Thicker strokes read as bold and traditional; thinner strokes read as refined and contemporary.</span></p>
+<h2 dir="ltr"><span>How Does House Number Thickness Affect Appearance and Design?</span></h2>
+<p dir="ltr"><span>House number thickness directly shapes how a home's address reads visually, from close up and from the street. The two sections below cover how thickness creates dimensional effects and how it drives curb-side readability.</span></p>
+<h3 dir="ltr"><span>Can Thickness Create a 3D or Floating Effect?</span></h3>
+<div style="text-align: left;"><img src="https://cdn.shopify.com/s/files/1/0326/2541/files/dimensional-house-numbers-wood-post-3d-effect.jpg?v=1780936993" alt="Dimensional house numbers mounted on a wood post creating a raised shadow effect" style="float: none;"></div>
+<p dir="ltr"><span>Yes, thickness can create a 3D or floating effect, and it is one of the most impactful design decisions a homeowner can make. Thicker numbers project further from the wall surface, casting natural shadows that add depth and dimensionality to a flat façade. Floating house numbers are frequently installed with standoffs measuring between 0.5 to 1 inch, which enhances this shadow effect on modern surfaces. Numbers with minimal depth read as flat and understated, while those with greater projection command visual attention. For contemporary homes, this floating effect is widely regarded as one of the most effective ways to add architectural character without a major design intervention.</span></p>
+<h3 dir="ltr"><span>Does Thickness Influence Visual Impact from the Curb?</span></h3>
+<p dir="ltr"><span>Thickness influences visual impact from the curb by adding shadow, mass, and presence that flat numbers cannot achieve. Thicker numbers catch light differently across the day, making them more readable as viewing angles shift. According to the University at Buffalo's Center for Inclusive Design and Environmental Access, character height carries the greatest impact on read distance, but depth and shadow contrast also reinforce legibility under varying light conditions. Numbers that project boldly from the wall surface stand out against complex exterior textures such as brick, stone, or board-and-batten siding, whereas thin numbers can visually disappear. For maximum street presence, pairing adequate number height with meaningful depth is the most reliable design approach.</span></p>
+<h2 dir="ltr"><span>How Does Number Thickness Impact Installation Methods?</span></h2>
+<div style="text-align: left;"><img src="https://cdn.shopify.com/s/files/1/0326/2541/files/floating-metal-house-numbers-stud-installation.jpg?v=1780936993" alt="Floating metal house numbers being installed with threaded studs on a wood wall" style="float: none;"></div>
+<p dir="ltr"><span>Number thickness directly determines which mounting techniques work, what hardware is required, and how much wall preparation is needed. The sections below cover the best mounting methods by thickness and whether thicker numbers add installation complexity.</span></p>
+<h3 dir="ltr"><span>What Mounting Techniques Are Best for Different Thicknesses?</span></h3>
+<p dir="ltr"><span>The mounting techniques best suited for different thicknesses depend on the number's depth, weight, and surface contact area. Thin numbers, such as flat-cut metal or acrylic at 1/8 inch to 1/4 inch, typically mount flush with adhesive tape or short threaded studs. Thicker numbers, ranging from 3/8 inch to 1 inch or more, require longer standoff hardware drilled into the wall to bear the added weight and depth. Floating installations use standoffs measuring 0.5 to 1 inch to create a shadow effect on modern facades. According to Zip Sign Letters, stainless steel mounting studs for signage are available in 3/16 inch diameter with a 10-24 thread specification, a common standard for dimensional number installations.</span></p>
+<h3 dir="ltr"><span>Are Thicker House Numbers Easier or Harder to Install?</span></h3>
+<p dir="ltr"><span>Thicker house numbers are generally harder to install than thin or flat options, though the added steps are manageable with proper preparation. Greater depth adds weight, which demands secure anchoring into wall studs or masonry rather than surface-only adhesion. Drilling precise, aligned pilot holes becomes more critical since misaligned standoffs are visible on bold dimensional numbers. However, thicker numbers often include more mounting surface area, which can make alignment templates more effective. Modern House Numbers includes personalized drilling templates and step-by-step installation instructions with every order, reducing the complexity of installing dimensional numbers regardless of thickness.</span></p>
+<h2 dir="ltr"><span>What Factors Should You Consider When Choosing House Number Thickness?</span></h2>
+<p dir="ltr"><span>The key factors to consider when choosing house number thickness include your local climate, material durability, and any regulatory or HOA requirements. The sections below cover how weather exposure and local rules each shape the right thickness decision.</span></p>
+<h3 dir="ltr"><span>How Do Climate and Exposure Affect Thickness Choices?</span></h3>
+<div style="text-align: left;"><img src="https://cdn.shopify.com/s/files/1/0326/2541/files/thick-outdoor-house-numbers-weather-exposure.jpg?v=1780936993" alt="Thick outdoor house numbers mounted on weathered metal slats for exterior durability" style="float: none;"></div>
+<p dir="ltr"><span>Climate and exposure affect thickness choices by determining how much structural integrity a house number needs to resist long-term weathering. Coastal environments introduce salt spray, while freeze-thaw cycles in colder climates expand and contract materials repeatedly. Thinner profiles in these conditions are more vulnerable to corrosion, warping, and surface degradation. For coastal or deicing salt exposure, Types 304 and 316 stainless steel are the standard architectural grades, with 316 providing superior corrosion resistance according to research published on ResearchGate by materials specialist Catherine Houska. In harsh climates, choosing thicker, denser materials adds meaningful protection. A thicker profile is not just a visual upgrade in high-exposure settings; it is a structural safeguard that directly extends the lifespan of your address signage.</span></p>
+<h3 dir="ltr"><span>Should Local Regulations or HOA Rules Influence Your Decision?</span></h3>
+<p dir="ltr"><span>Yes, local regulations and HOA rules should absolutely influence your thickness decision, particularly because they often set minimum size and visibility standards that indirectly constrain material choices. The NFPA 1 Fire Code mandates house numbers be a minimum of 4 inches in height for emergency service visibility, and the NYC Administrative Code requires a minimum stroke width of 1/2 inch. Approximately 60% of recently built single-family houses in the U.S. belong to HOAs, according to the Journal of Urban Economics, and many of these associations regulate address signage details beyond height alone. Thinner numbers in non-compliant materials may fail HOA approval, requiring costly replacements.</span></p>
+<h2 dir="ltr"><span>How Do Size and Style Preferences Influence the Right Thickness Choice?</span></h2>
+<p dir="ltr"><span>Size and style both directly shape the ideal thickness for house numbers. The following sections cover how large number sizes and distinct design aesthetics each call for specific thickness decisions.</span></p>
+<h3 dir="ltr"><span>What Thickness Complements Large House Numbers?</span></h3>
+<p dir="ltr"><span>Large house numbers perform best with proportionally greater thickness. The U.S. Access Board notes that stroke thickness for uppercase characters should fall between 10% and 30% of character height, meaning a 6-inch number works best with a stroke depth of 0.6 to 1.8 inches. Thinner profiles on oversized numbers can look visually fragile against a large facade, undermining the architectural statement the size is meant to create. For numbers above 5 inches tall, a minimum depth of 3/8 inch is the practical baseline.</span></p>
+<h3 dir="ltr"><span>Does a Sleek or Bold Style Require a Specific Thickness?</span></h3>
+<p dir="ltr"><span>Sleek and bold styles do require different thickness approaches. A sleek, minimalist design benefits from a thinner profile, typically 1/8 inch to 1/4 inch, which keeps the visual line clean and unobtrusive. Bold or industrial styles demand more physical presence: fabricated dimensional stainless steel letters, for example, are typically constructed with a minimum depth of 0.5 inches to achieve the substantial 3D character that bold designs require. According to the Whole Building Design Guide, exterior signage film must maintain a minimum thickness of 0.08 mm, confirming that even the thinnest decorative layers carry regulated minimums. Matching thickness to style intent is not merely aesthetic preference; it directly determines whether a design reads as intentional or inconsistent.</span></p>
+<h2 dir="ltr"><span>How Do Customizable Options Allow for the Ideal Thickness &amp; Style Match?</span></h2>
+<p dir="ltr"><span>Customizable options allow for an ideal thickness and style match by giving homeowners precise control over depth, profile, and finish. The sections below cover available custom thickness ranges and how professional guidance simplifies the selection process.</span></p>
+<h3 dir="ltr"><span>What Custom Thicknesses Are Available for Made-to-Order House Numbers?</span></h3>
+<p dir="ltr"><span>The custom thicknesses available for made-to-order house numbers span a wide range to suit virtually any architectural style or mounting preference. According to ARCAT specifications, flat cut acrylic letters for signage are available in seven standard thicknesses: 1/8 inch (3 mm), 3/16 inch (4.8 mm), 1/4 inch (6 mm), 3/8 inch (9.5 mm), 1/2 inch (13 mm), 3/4 inch (19 mm), and 1 inch (25 mm). This range covers everything from slim, flush-mounted profiles to substantial dimensional numbers with strong visual presence. Thinner options suit minimalist facades, while deeper profiles add shadow and architectural weight to bolder exteriors.</span></p>
+<h3 dir="ltr"><span>How Can Professionals Help You Select the Best Thickness?</span></h3>
+<p dir="ltr"><span>Professionals can help you select the best thickness by matching depth to your home's scale, material, and mounting surface. Modern House Numbers brings architect-designed expertise to every order, helping customers evaluate how thickness interacts with font choice, number height, and façade finish. A professional eye catches details that are easy to overlook: a number that reads well at 3/8 inch on a smooth stucco wall may look underwhelming on a heavily textured stone surface. That kind of applied design judgment is what separates a well-chosen number from one that simply fits.</span></p>
+<h2 dir="ltr"><span>What Maintenance and Longevity Considerations Relate to House Number Thickness?</span></h2>
+<p dir="ltr"><span>Maintenance and longevity requirements vary by material type and surface profile. Thicker numbers in durable materials generally outlast thin alternatives, while surface geometry affects cleaning ease and weather resistance.</span></p>
+<h3 dir="ltr"><span>Is It Easier to Clean or Maintain Thicker Numbers?</span></h3>
+<p dir="ltr"><span>Thicker numbers are not inherently easier to clean, but their surface geometry directly influences maintenance effort. Flat-faced thick numbers with smooth profiles wipe down quickly. Numbers with deep recesses, shadow gaps, or textured returns trap debris and moisture, requiring more attention. Slim, flat profiles offer the least surface area for buildup, making them the lowest-maintenance option for homeowners who prefer minimal upkeep. For numbers mounted with standoffs, cleaning the gap between the number and wall adds a step that thin flush-mounted numbers avoid. Material matters as much as thickness: sealed aluminum and stainless steel resist staining and require only occasional wiping, regardless of depth.</span></p>
+<h3 dir="ltr"><span>Does Thickness Affect Protection Against Weather or Corrosion?</span></h3>
+<p dir="ltr"><span>Thickness affects protection against weather and corrosion primarily through material volume and alloy grade, not depth alone. Thicker metal numbers contain more material mass, which slows surface degradation over time. However, alloy selection outweighs raw thickness: according to research by Catherine Houska published on ResearchGate, Types 304 and 316 stainless steel are the standard grades for exterior architectural applications, with 316 providing superior corrosion resistance in coastal or deicing salt environments. Aluminum numbers benefit similarly from anodizing or powder coating, which seals the surface regardless of thickness. Thin numbers made from premium-grade materials will consistently outlast thicker numbers made from inferior stock in harsh outdoor conditions.</span></p>
+<h2 dir="ltr"><span>How Should You Approach House Number Thickness and Style Selection with Modern House Numbers?</span></h2>
+<p dir="ltr"><span>Approaching house number thickness and style selection requires balancing code compliance, design intent, and material choice. The sections below cover made-to-order customization and key article takeaways.</span></p>
+<h3 dir="ltr"><span>Can Made-to-Order Customization from Modern House Numbers Help You Find the Perfect Thickness and Style?</span></h3>
+<p dir="ltr"><span>Yes, made-to-order customization from Modern House Numbers can help you find the perfect thickness and style. Every product is handcrafted to order in Tucson, Arizona, by an architect-founded team that understands how addressing details shape a home's overall design language.</span></p>
+<p dir="ltr"><span>As architect Anand Sheth notes, selecting house numbers is an essential design decision that mirrors the individuality of the homeowner. Modern House Numbers translates that principle directly into product: customers choose from multiple font styles and finish options, with each piece precision-crafted from solid, recycled, ⅜" thick aluminum. Floating installations using 2-inch studs create shadow depth on modern façades, a detail the team accounts for in every order. This level of specification is difficult to replicate with off-the-shelf alternatives, making made-to-order the most reliable path to a result that fits both your home and your vision.</span></p>
+<h3 dir="ltr"><span>What Are the Key Takeaways About House Number Thickness Comparison: Size &amp; Style Guide We Covered?</span></h3>
+<p dir="ltr"><span>The key takeaways about house number thickness are that material, size, style, compliance, and installation method all interact to determine the right choice for your home.</span></p>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Thickness drives durability and depth:</span><span> Heavier gauges, a term defined in signage design as a measurement of sheet metal thickness, offer greater structural integrity and visual presence.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Code compliance sets a minimum baseline:</span><span> The NFPA 1 Fire Code mandates a minimum 4-inch character height for emergency service visibility, establishing the floor for any selection.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Style and installation are linked:</span><span> Floating numbers using standoffs of 0.5 to 1 inch require sufficient letter depth to accept mounting hardware cleanly.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Customization closes the gap:</span><span> Made-to-order products let you match thickness, font, and finish precisely to your architectural style.</span></p>
+</li>
+</ul>
+<p dir="ltr"><span>Modern House Numbers brings together architect-level design expertise and handcrafted production to make every one of these decisions straightforward and confident.</span></p>
+<p> </p>
+    </div>
+    </div>
+    <div class="post-tail">
+<div class="md:flex mb-24">
+                <div class="w-full text-center md:w-1/4 p-6 md:p-0">
+                    <img loading="lazy" decoding="async" src="https://cms.modernhousenumbers.com/wp-content/uploads/2022/08/about_rick.png"
+                         alt="Picture of the Author"
+                         class="mx-auto object-contain rounded-full"/>
+                </div>
+                <div class="w-full text-left md:w-3/4 pl-6">
+                    
+                    <span class="text-xl mb-2 text-barlow" itemprop="author" itemscope itemtype="https://schema.org/Person">rick mclain, author</span>
+                    <p class="text-base font-light leading-tight">
+                        Rick is a licensed architect at Repp McLain Design & Construction. He holds a Bachelor of Architecture from the University of Arizona and an MS from the Department of Architecture at the Massachusetts Institute of Technology (MIT). When he’s not designing and fabricating he enjoys spending time with Brandy, Jack, Avery & Taylor and restoring his grandfather’s Ford pickup truck. 
+                    </p>
+                    <p class="mt-6">
+                        You can learn more about Rick on the <a itemprop="url"  href="https://reppmclain.com/people/" title="Repp McLain team page" target="_blank">Repp McLain Website</a>, on <a href="https://www.linkedin.com/in/rickmclain" title="Rick's LinkedIn Profile" target="_blank">LinkedIn</a>, or on <a href="https://www.facebook.com/reppmclain" title="The Repp McLain Facebook Page" target="_blank">Facebook</a>.
+                    </p>
+                
+                </div>
+            </div>
+<div class="my-4 text-center">
+    <div class="text-sm font-semibold uppercase">You may also be interested in:</div>
+
+    <div class="flex flex-wrap justify-center">
+
+        
+    
+        
+            
+            
+
+                <div class="sm:w-1/2 md:w-1/3 md:px-2 py-4 md:pb-8">
+    <a href="https://www.modernhousenumbers.com/blogs/news/install-large-mailbox-numbers-rural-mailboxes"><img loading="lazy" decoding="async" src="https://www.modernhousenumbers.com/cdn/shop/articles/installing-mailbox-address-numbers.jpg?crop=center&height=600&v=1797844066&width=600"
+                                     class="object-contain animated pb-4 scroll-fade"
+                                     alt="How to Install Large Mailbox Numbers on Rural Mailboxes"/></a>
+    <div class="text-grayMediumLight uppercase">
+        <div class="text-xs">12.21.26</div>
+        <!--div class="w-1/2 border-b border-grayMediumLight h-1 py-1">&nbsp;</div -->
+        <div class="my-1 text-xs text-grayMediumLight tagwrapper">
+            
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+        </div>
+    </div>
+    <h3 class="text-blogserif text-xl leading-7 font-semibold mt-4 mb-4 normal-case"><a
+                href="https://www.modernhousenumbers.com/blogs/news/install-large-mailbox-numbers-rural-mailboxes">How to Install Large Mailbox Numbers on Rural Mailboxes</a></h3>
+    <div class="text-sm">
+
+        <!--div class="text-grayMediumLight mb-2">by rick mclain</div-->
+
+        
+            <p>Installing large mailbox numbers on rural mailboxes means selecting compliant, high-visibility numbers, preparing the surface correctly, and securing them with materials rated for outdoor conditions. This guide covers USPS compliance and visibility standards, tools and materials, surface preparation, step-by-step installation, long-term maintenance, and how architect-designed numbers improve both durability and curb appeal. USPS regulations set a 1-inch minimum number height...</p>
+        
+
+        <br/><a href="https://www.modernhousenumbers.com/blogs/news/install-large-mailbox-numbers-rural-mailboxes"
+                class="text-black inline-block mt-4 bg-grayLight py-1 text-xs tracking-wide px-4 hover:text-white hover:bg-gray"
+                title="read more!">READ MORE</a>
+    </div>
+</div>
+
+                <!--1-->
+            
+        
+    
+        
+            
+            
+
+                <div class="sm:w-1/2 md:w-1/3 md:px-2 py-4 md:pb-8">
+    <a href="https://www.modernhousenumbers.com/blogs/news/best-materials-for-outdoor-mailbox-numbers"><img loading="lazy" decoding="async" src="https://www.modernhousenumbers.com/cdn/shop/articles/best-outdoor-mailbox-number-materials.jpg?crop=center&height=600&v=1797447193&width=600"
+                                     class="object-contain animated pb-4 scroll-fade"
+                                     alt="Best Materials for Outdoor Mailbox Numbers: Comparison Guide"/></a>
+    <div class="text-grayMediumLight uppercase">
+        <div class="text-xs">12.16.26</div>
+        <!--div class="w-1/2 border-b border-grayMediumLight h-1 py-1">&nbsp;</div -->
+        <div class="my-1 text-xs text-grayMediumLight tagwrapper">
+            
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+
+                
+            
+        </div>
+    </div>
+    <h3 class="text-blogserif text-xl leading-7 font-semibold mt-4 mb-4 normal-case"><a
+                href="https://www.modernhousenumbers.com/blogs/news/best-materials-for-outdoor-mailbox-numbers">Best Materials for Outdoor Mailbox Numbers: Comparison Guide</a></h3>
+    <div class="text-sm">
+
+        <!--div class="text-grayMediumLight mb-2">by rick mclain</div-->
+
+        
+            <p>Outdoor mailbox numbers are a functional exterior detail that must withstand sun, rain, temperature swings, and in some climates, salt air, while remaining legible and visually intentional. The material you choose determines how long numbers last, how much upkeep they require, and how well they complement your home's exterior. This guide covers why material selection matters, how the most common...</p>
+        
+
+        <br/><a href="https://www.modernhousenumbers.com/blogs/news/best-materials-for-outdoor-mailbox-numbers"
+                class="text-black inline-block mt-4 bg-grayLight py-1 text-xs tracking-wide px-4 hover:text-white hover:bg-gray"
+                title="read more!">READ MORE</a>
+    </div>
+</div>
+
+                <!--2-->
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+        
+            
+            
+        
+    
+
+
+    </div>
+
+</div>
+    <div class="text-center md:text-left mb-12"><a class="post-back" href="https://www.modernhousenumbers.com/blogs/news">&laquo; BACK</a></div>
+    </div>
+  </article>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+
+      <nav class="foot-col" aria-label="Shop">
+        <h3>Shop</h3>
+        <ul>
+          <li><a href="https://www.modernhousenumbers.com/products/house-numbers-letters">Numbers + Letters</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/quick-ship">QuickShip</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/plaque">Plaques</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/restroom-signs">Restroom Signs</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/mailbox-numbers-letters">Decals</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/custom">Custom</a></li>
+          <li><a href="https://www.modernhousenumbers.com/products/gift-card">Gift Cards</a></li>
+          <li><a href="/">Trade</a></li>
+        </ul>
+      </nav>
+
+      <nav class="foot-col" aria-label="Help">
+        <h3>Help</h3>
+        <ul>
+          <li><a href="https://www.modernhousenumbers.com/pages/contact">Contact Us</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/installation">Installation</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/faqs">FAQs</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/resources">Resources</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/resources#design-guides">Design Guides</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/resources#specifications">Specifications</a></li>
+          <li><a href="https://app.modernhousenumbers.com/">Trade Portal</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/trade-program-signup">Trade Program Signup</a></li>
+        </ul>
+      </nav>
+
+      <nav class="foot-col" aria-label="About">
+        <h3>About</h3>
+        <ul>
+          <li><a href="https://www.modernhousenumbers.com/pages/our-story">Our Story</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/gallery">Gallery</a></li>
+          <li><a href="https://www.modernhousenumbers.com/blogs/news">Blog</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/sustainability">Sustainability</a></li>
+          <li><a href="https://www.modernhousenumbers.com/pages/recycle-it">Recycle It</a></li>
+          <li><a href="https://cms.modernhousenumbers.com/partner/">Collaborate</a></li>
+        </ul>
+      </nav>
+
+      <div class="foot-col foot-signup">
+        <div class="foot-social">
+        <a href="https://www.instagram.com/modernhousenumbers/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.05 1.8.25 2.2.42.6.2 1 .46 1.4.9.44.43.7.83.9 1.4.17.4.37 1 .42 2.2.06 1.3.07 1.7.07 4.9s0 3.6-.07 4.9c-.05 1.2-.25 1.8-.42 2.2-.2.6-.46 1-.9 1.4-.43.44-.83.7-1.4.9-.4.17-1 .37-2.2.42-1.3.06-1.7.07-4.9.07s-3.6 0-4.9-.07c-1.2-.05-1.8-.25-2.2-.42-.6-.2-1-.46-1.4-.9-.44-.43-.7-.83-.9-1.4-.17-.4-.37-1-.42-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.9c.05-1.2.25-1.8.42-2.2.2-.6.46-1 .9-1.4.43-.44.83-.7 1.4-.9.4-.17 1-.37 2.2-.42C8.4 2.2 8.8 2.2 12 2.2zm0 5.4a4.4 4.4 0 1 0 0 8.8 4.4 4.4 0 0 0 0-8.8zm0 7.2a2.8 2.8 0 1 1 0-5.6 2.8 2.8 0 0 1 0 5.6zm5.6-7.4a1 1 0 1 1-2 0 1 1 0 0 1 2 0z"/></svg></a>
+        <a href="https://www.facebook.com/modernhousenumbers" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.25-1.5 1.55-1.5h1.65V3.6c-.29-.04-1.27-.13-2.41-.13-2.38 0-4.01 1.45-4.01 4.12V9.9H7.6V13h2.68v8h3.22z"/></svg></a>
+        <a href="https://www.pinterest.com/modernhousenumbers/" target="_blank" rel="noopener" aria-label="Pinterest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.65 19.3c-.09-.78-.17-1.98.03-2.83.18-.78 1.19-4.98 1.19-4.98s-.3-.6-.3-1.5c0-1.4.82-2.45 1.83-2.45.86 0 1.28.65 1.28 1.43 0 .87-.56 2.17-.84 3.38-.24 1.01.5 1.83 1.5 1.83 1.8 0 3.19-1.9 3.19-4.65 0-2.43-1.75-4.13-4.24-4.13-2.89 0-4.59 2.17-4.59 4.4 0 .88.34 1.81.76 2.32.08.1.1.19.07.29l-.28 1.15c-.05.18-.15.22-.34.13-1.26-.59-2.05-2.43-2.05-3.92 0-3.19 2.32-6.12 6.68-6.12 3.51 0 6.24 2.5 6.24 5.84 0 3.49-2.2 6.29-5.25 6.29-1.03 0-1.99-.53-2.32-1.17l-.63 2.4c-.23.88-.85 1.99-1.26 2.66A10 10 0 1 0 12 2z"/></svg></a>
+        <a href="https://www.houzz.com/professionals/building-supplies/modern-house-numbers-pfvwus-pf~1988483036" target="_blank" rel="noopener" aria-label="Houzz"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2h4.4v5.3L20 10.6V22h-6.9v-5.2h-2.2V22H4V2z"/></svg></a>
+        <a href="https://www.youtube.com/@modernhousenumbers" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2s-.2-1.4-.8-2c-.75-.8-1.6-.8-2-.85C16 4.2 12 4.2 12 4.2h-.01s-4 0-6.8.2c-.4.05-1.24.05-2 .85-.6.6-.79 2-.79 2S2.2 8.8 2.2 10.5v1.6c0 1.65.2 3.3.2 3.3s.19 1.4.79 2c.76.8 1.76.78 2.21.86 1.6.15 6.6.2 6.6.2s4 0 6.8-.21c.4-.05 1.25-.05 2-.85.6-.6.8-2 .8-2s.2-1.65.2-3.3v-1.6c0-1.65-.2-3.3-.2-3.3zM10 14.6V8.9l5.2 2.86L10 14.6z"/></svg></a>
+        </div>
+        <h3>Sign me up</h3>
+        <p>Get exclusive access to new products and deals. Unsubscribe at any time.</p>
+        <form method="get" action="https://www.modernhousenumbers.com/pages/trade-program-signup">
+          <label class="skip" for="foot-email">Email</label>
+          <input id="foot-email" name="email" type="email" placeholder="email" autocomplete="email" required>
+          <button type="submit">Sign up</button>
+        </form>
+      </div>
+
+    </div>
+
+    <div class="foot-legal">
+      <span>&copy; 2025 Modern House Numbers</span>
+      <span>Proudly Made in USA</span>
+      <a href="https://www.modernhousenumbers.com/policies/refund-policy">Policies</a>
+      <a href="https://www.modernhousenumbers.com/policies/privacy-policy">Privacy</a>
+      <a href="https://www.modernhousenumbers.com/pages/accessibility">Accessibility</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
